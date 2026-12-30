@@ -19,7 +19,7 @@ The 424 lines the first check left alone have been checked once, not twice. If y
 
 | | |
 |---|---|
-| `data/commits.tsv` | UTC time, repository, author field, short hash, subject line. 1,318 rows, from the GitHub API on 31 December 2026 (Korea), covering the public repositories we created in 2026 |
+| `data/commits.tsv` | UTC time, repository, author field, short hash, subject line. 1,318 rows, from the GitHub API on 31 December 2026 (Korea), covering the public repositories we created in 2026, except one fork and this one |
 | `data/gemma-on-the-sentence.json` | the key sentence, given to Gemma ten times with no context |
 | `tools/` | the Gemma worker and the two scripts that called it |
 | `build.py` | `data/` to `docs/data.js`. Fails if a Korean line has no English, or a correction points at a line that doesn't exist |
