@@ -22,8 +22,8 @@ const DECOYS = ['0a84a231', 'c88fd42a', '36c4605f', '111410ee', '173c8871']
 const steps = {
   start() {
     show(`<div class="card"><h1>This is our 2026. You can’t read it yet.</h1>
-      <p>1,318 lines of public work by one person in Korea and the AI they work with. Most of it is in Korean.</p>
-      <p>Learn one word. In about a minute you will read a whole line of it without a translator.</p>
+      <p>1,318 lines of public work, July to December, by one person in Korea, the AI they work with, and a bot that runs their workflows. Most of it is in Korean.</p>
+      <p>Learn one word. In about a minute you will read a piece of it without a translator.</p>
       <button class="go" data-to="word">Teach me the word</button></div>`)
     document.body.classList.remove('lesson')
   },
@@ -61,7 +61,9 @@ const steps = {
   after(right) {
     show(`<p class="sentence" lang="ko"><span class="w1">정정</span>을 <span class="w1">정정</span><span class="w2">했다</span></p>
       <h1>“Corrected the correction.”</h1>
-      <p>${right === true ? 'You read that yourself. ' : ''}It is a real commit.</p>
+      <p>${right === true ? 'You read that yourself. ' : ''}It is how a real commit begins. Here is all of it:</p>
+      <p class="whole" lang="ko">${ink(bySha['7af79e67'][4])}</p>
+      <p class="meta">${esc(best(bySha['7af79e67']))}</p>
       <p>One of our corrections had said we broke a rule. It was wrong. The rule was written that same day, after the work was done, so there had been nothing to break. The commit takes the confession back, and says why:</p>
       <blockquote>“Punish yourself with a rule that didn’t exist yet, and you create, for whoever reads this later, an incident that never happened.”</blockquote>
       <p class="meta">Translated from <a href="${link(bySha['7af79e67'])}">commit 7af79e67</a>, co-signed by Claude. If we keep one line of 2026, it is this one.</p>
