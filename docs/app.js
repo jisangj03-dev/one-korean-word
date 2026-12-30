@@ -117,7 +117,7 @@ function exhibit() {
   const ko = uniq(r => r[5]), one = uniq(r => r[6]), back = uniq(r => r[6] && r[6].length > 1 && best(r) === r[5]), two = uniq(r => r[6] && r[6].length > 1)
   return `<p>Gemma 4, Google’s open model, translated ${ko} different Korean lines. Then Claude checked them and changed ${one}. Some of the reasons:</p>
     <ul class="slips">${SLIPS.map(([k, a, b, why]) => `<li><b lang="ko">${k}</b><p><s>${a}</s><br>${b}</p><p class="meta">${why}</p></li>`).join('')}</ul>
-    <p>Then a fresh Claude checked the corrections. ${two - back} needed fixing again. ${back} had corrected a line that was never wrong, so Gemma’s version went back in.</p>
+    <p>Then two fresh Claudes checked the corrections. ${two - back} needed fixing again. ${back} had corrected a line that was never wrong, so Gemma’s version went back in.</p>
     <p>We corrected the correction, again. Every version is still here, struck through in order. That was Claude checking Claude, and no person has gone through all of it, so some of it is still wrong. If you read Korean, <a href="https://github.com/jisangj03-dev/one-korean-word/issues/new">correct us</a>.</p>`
 }
 function buildArchive() {
@@ -143,7 +143,7 @@ function draw() {
   let prev = '', html = '', n = 0
   for (const [d, rs] of days) {
     if (n++ >= limit) break
-    if (!word && !q && prev && prev < '2026-11-11' && d > '2026-12-14') html += `<p class="silence">11 November to 14 December. Nothing public.</p>`
+    if (!word && !q && prev && prev < '2026-11-11' && d > '2026-12-14') html += `<p class="silence">11 November to 14 December. Nothing on the main branches.</p>`
     html += `<div class="day"><h3>${day(d)}<small>${rs.length} line${rs.length > 1 ? 's' : ''}</small></h3><ul>${rs.map(r => {
       const t = esc(r[4]), m = word && word[0] !== '#' ? t.replaceAll(word, `<b class="w1">${word}</b>`) : ink(r[4])
       return `<li><button class="l" ${korean(r[4]) ? 'lang="ko"' : ''} data-sha="${r[3]}" aria-expanded="false">${m}</button></li>` }).join('')}</ul></div>`
