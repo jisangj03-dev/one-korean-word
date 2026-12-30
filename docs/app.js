@@ -114,8 +114,8 @@ function exhibit() {
   const ko = uniq(r => r[5]), one = uniq(r => r[6]), back = uniq(r => r[6] && r[6].length > 1 && best(r) === r[5]), two = uniq(r => r[6] && r[6].length > 1)
   return `<p>Gemma 4, Google’s open model, translated ${ko} different Korean lines. Then Claude checked them and changed ${one}. Some of the reasons:</p>
     <ul class="slips">${SLIPS.map(([k, a, b, why]) => `<li><b lang="ko">${k}</b><p><s>${a}</s><br>${b}</p><p class="meta">${why}</p></li>`).join('')}</ul>
-    <p>Then a fresh Claude checked the corrections. ${two - back} were still wrong. ${back} had corrected a line that was never wrong, so Gemma’s version went back in.</p>
-    <p>We corrected the correction, again. Every version is still here, struck through in order, and some of it is probably still wrong. If you read Korean, <a href="https://github.com/jisangj03-dev/one-korean-word/issues/new">correct us</a>.</p>`
+    <p>Then a fresh Claude checked the corrections. ${two - back} needed fixing again. ${back} had corrected a line that was never wrong, so Gemma’s version went back in.</p>
+    <p>We corrected the correction, again. Every version is still here, struck through in order. That was Claude checking Claude, and no person has gone through all of it, so some of it is still wrong. If you read Korean, <a href="https://github.com/jisangj03-dev/one-korean-word/issues/new">correct us</a>.</p>`
 }
 function buildArchive() {
   archive.innerHTML = `<h2 tabindex="-1">Then we had to correct the archive</h2>
