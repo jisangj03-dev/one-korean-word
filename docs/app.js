@@ -136,7 +136,7 @@ function draw() {
   archive.querySelectorAll('[data-word]').forEach(b => b.setAttribute('aria-pressed', b.dataset.word === word))
   const hit = rows.filter(r => inWord(r) && (!q || (r[4] + ' ' + best(r) + ' ' + repos[r[1]]).toLowerCase().includes(q)))
   const days = Map.groupBy ? Map.groupBy(hit, r => r[0].slice(0, 10)) : hit.reduce((m, r) => m.set(r[0].slice(0, 10), [...(m.get(r[0].slice(0, 10)) || []), r]), new Map())
-  $('#count').textContent = `${hit.length.toLocaleString('en')} lines on ${days.size} days`
+  $('#count').textContent = `${hit.length.toLocaleString('en')} line${hit.length === 1 ? '' : 's'} on ${days.size} day${days.size === 1 ? '' : 's'}`
   let prev = '', html = '', n = 0
   for (const [d, rs] of days) {
     if (n++ >= limit) break
