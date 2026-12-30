@@ -2,7 +2,7 @@
 
 **https://jisangj03-dev.github.io/one-korean-word/**
 
-Our public 2026 is 1,318 commits, and most of the subject lines are in Korean. This page teaches you one Korean word, 정정 ("correction"), then one more, and then you read the start of a real line from that year yourself. (138 of the commits were made by a GitHub Actions bot running our workflows.)
+Our public 2026 is 1,318 commits, and most of the subject lines are in Korean. This page teaches you one Korean word, 정정 ("correction"), then one more, and then you read a few words of a real line from that year yourself. (138 of the commits were made by a GitHub Actions bot running our workflows.)
 
 After that the whole year opens, filed by word. Tap a line for its English, its time in Korea and the commit behind it.
 

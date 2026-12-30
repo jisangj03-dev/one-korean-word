@@ -61,7 +61,7 @@ const steps = {
   after(right) {
     show(`<p class="sentence" lang="ko"><span class="w1">정정</span>을 <span class="w1">정정</span><span class="w2">했다</span></p>
       <h1>“Corrected the correction.”</h1>
-      <p>${right === true ? 'You read that yourself. ' : ''}It is how a real commit begins. Here is all of it:</p>
+      <p>${right === true ? 'You read that yourself. ' : ''}Those words are in a real commit, right after its label. Here is all of it:</p>
       <p class="whole" lang="ko">${ink(bySha['7af79e67'][4])}</p>
       <p class="meta">${esc(best(bySha['7af79e67']))}</p>
       <p>One of our corrections had said we broke a rule. It was wrong. The rule was written that same day, after the work was done, so there had been nothing to break. Part of this commit takes the confession back, and says why:</p>
@@ -90,7 +90,7 @@ stage.addEventListener('click', e => {
     ? `${day(r[0])}<dl class="slip"><dt>It said</dt><dd class="was">${hit[0]}</dd><dt>It was</dt><dd>${hit[1]}</dd></dl>`
     : `No <span lang="ko">정정</span> here. This one says: ${esc(best(r))}`}</div>`)
   if (hit) found.add(s)
-  $('#tally').innerHTML = found.size < 3 ? `${found.size} of 3 found.` : `All three. You are reading Korean. <br><button class="go" data-to="did" style="margin-top:1rem">One more word</button>`
+  $('#tally').innerHTML = found.size < 3 ? `${found.size} of 3 found.` : `All three. That word is yours now. <br><button class="go" data-to="did" style="margin-top:1rem">One more word</button>`
 })
 stage.addEventListener('submit', e => {
   e.preventDefault()
