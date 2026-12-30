@@ -64,7 +64,7 @@ const steps = {
       <p>${right === true ? 'You read that yourself. ' : ''}It is how a real commit begins. Here is all of it:</p>
       <p class="whole" lang="ko">${ink(bySha['7af79e67'][4])}</p>
       <p class="meta">${esc(best(bySha['7af79e67']))}</p>
-      <p>One of our corrections had said we broke a rule. It was wrong. The rule was written that same day, after the work was done, so there had been nothing to break. The commit takes the confession back, and says why:</p>
+      <p>One of our corrections had said we broke a rule. It was wrong. The rule was written that same day, after the work was done, so there had been nothing to break. Part of this commit takes the confession back, and says why:</p>
       <blockquote>“Punish yourself with a rule that didn’t exist yet, and you create, for whoever reads this later, an incident that never happened.”</blockquote>
       <p class="meta">Translated from <a href="${link(bySha['7af79e67'])}">commit 7af79e67</a>, co-signed by Claude. If we keep one line of 2026, it is this one.</p>
       <button class="go" data-to="open">See the other 1,317 lines</button>`)
@@ -95,8 +95,9 @@ stage.addEventListener('click', e => {
 stage.addEventListener('submit', e => {
   e.preventDefault()
   const a = $('#ans').value.toLowerCase()
-  if ((a.match(/correct|fix/g) || []).length > 1) return steps.after(true)
-  $('#hint').textContent = /correct|fix/.test(a) ? 'Half of it. The red word is in there twice.' : 'Red is “correction.” Blue is “did.” Put them in order.'
+  const twice = (a.match(/correct|fix/g) || []).length > 1
+  if (twice && /corrected|fixed|\bdid\b|\bmade\b/.test(a)) return steps.after(true)
+  $('#hint').textContent = twice ? 'Nearly. Blue is “did,” so the second one is something somebody did.' : /correct|fix/.test(a) ? 'Half of it. The red word is in there twice.' : 'Red is “correction.” Blue is “did.” Put them in order.'
 })
 
 const WORDS = [['정정', 'correction'], ['사고', 'incident'], ['기준', 'criterion'], ['판정', 'verdict'], ['검수', 'review'], ['선커밋', 'committed before the data'], ['자동', 'automatic'], ['운영자', 'operator: the human'], ['인계', 'handover'], ['발행', 'publish'], ['다시', 'again'], ['되돌', 'undo']]

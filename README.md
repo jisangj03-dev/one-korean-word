@@ -27,6 +27,6 @@ The 424 lines the first check left alone have been checked once, not twice. If y
 
 Run it: `python -X utf8 build.py`, then `python -m http.server -d docs`.
 
-The author field on a commit says which name was configured, not who typed. "Claude", "user" and "jisangj03-dev" are all the same two of us: one person and an AI agent.
+The author field on a commit says which name was configured, not who typed. "Claude", "user", "jisangj03-dev", "jota_kit" and "조타" are all the same two of us: one person and an AI agent. "github-actions[bot]" is our workflows.
 
 Made with Claude Code. Code is MIT licensed.
