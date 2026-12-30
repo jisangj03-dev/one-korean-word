@@ -1,0 +1,3304 @@
+{
+"#05 컨테이너 수지 발행: 적컨 방향 복원(2022-2024) + 초과분 분해 + #02·#04 정정 + README 등재": [
+[
+"#05 container balance published: restore loaded-container direction (2022-2024) + decompose excess + #02·#04 corrections + list in README",
+"Korean 적컨 left untranslated"
+]
+],
+"보고서 #06 발행: §1·§3 회장 작성 + README 허브 등재(6편) + #05 후속 링크·TODO·인수인계 갱신": [
+[
+"report #06 published: §1·§3 written by chairman + listed in README hub (6 reports) + #05 follow-up link·TODO·handover update",
+"'parts' is wrong for report count"
+]
+],
+"docs(STATUS): v5.0 중복 스캔 결과 반영 + FACTS 미등재 실측 세분": [
+[
+"docs(STATUS): reflect v5.0 duplicate scan results + break down measurements of items not registered in FACTS",
+"unreadable"
+]
+],
+"feat(anchor): 정지선 앵커를 검사로 + v5.0 확정 후속 정리": [
+[
+"feat(anchor): turn stop-line anchors into checks + follow-up cleanup after v5.0 finalized",
+"unreadable word order"
+]
+],
+"docs(publish): #07 발행 - 허브 등재 6편 -> 7편": [
+[
+"docs(publish): #07 published - reports listed on hub 6 -> 7",
+"'episodes' is wrong sense"
+]
+],
+"docs(검수): #07 운영자 검수 기록 - 추첨 48/124": [
+[
+"docs(review): #07 operator review record - random draw 48/124",
+"'drawing' misread as picture"
+]
+],
+"fix(review): 추첨을 결정론으로 - 시드 = 보고서 파일명 + 날짜": [
+[
+"fix(review): make the random draw deterministic - seed = report filename + date",
+"unreadable"
+]
+],
+"docs(STATUS): 0.7 이 예측하지 못한 증가 경로 - 자기 정정 이력": [
+[
+"docs(STATUS): a growth path that 0.7 did not predict - self-correction history",
+"subject '0.7' and negation lost"
+]
+],
+"docs: 선커밋 기준 이탈 기록 + 낡은 기술 정정": [
+[
+"docs: record deviation from criterion committed in advance + correct outdated description",
+"기술 means description, not technology"
+]
+],
+"analysis: #04 게이트 4종 통과(모집단 ocCt=1·소수 앵커·_10 기록 전환)": [
+[
+"analysis: #04 passes all 4 gates (population ocCt=1·decimal anchors·_10 switched to record)",
+"'4 types pass' garbled"
+]
+],
+"#05 주제검증: 프로브 D·E 결과 기입 — V1 미완(2/4) 판정 유보, IPA 원시 xlsx 2건 보존": [
+[
+"#05 topic verification: probe D·E results entered — V1 incomplete (2/4), verdict deferred, 2 raw IPA xlsx files preserved",
+"'2 cases' should be files"
+]
+],
+"#05 2023 전체방향 확보→적컨 3개년 복원(V5 전부통과), 소스이질성 기록, V1 3/4": [
+[
+"#05 2023 all directions secured → 3-year loaded-container series restored (V5 all pass), source heterogeneity recorded, V1 3/4",
+"Korean 적컨 left untranslated"
+]
+],
+"#05 §4 최종판정: 후보① 조건부 채택(V5 3개년 성립, 2025 방향별 미공개·소스이질성 조건, V1 이탈기록)": [
+[
+"#05 §4 final verdict: candidate ① conditionally adopted (V5 holds over 3 years; conditions: 2025 by-direction data unpublished·source heterogeneity; V1 deviation recorded)",
+"garbled conditions"
+]
+],
+"docs(STATUS): 「말과 데이터」 운영자 반려 - 영문 라운드 실측 10/10 임자 있음": [
+[
+"docs(STATUS): operator rejects 「Words and Data」 - English round measured, 10/10 already taken",
+"Korean left; 'has owner' means taken"
+]
+],
+"docs(STATUS): 영문 최종 후보 10 - 21건 실측, 15건 임자 있음, 빈 자리 10": [
+[
+"docs(STATUS): 10 final English candidates - 21 measured, 15 already taken, 10 open slots",
+"'seats' and 'owner' wrong sense"
+]
+],
+"docs(STATUS): Stet 탈락 + 결 ㄱ의 장점이 우리 실측으로 무효가 됐다": [
+[
+"docs(STATUS): Stet eliminated + the advantage of the G-style direction was voided by our own measurement",
+"Korean 결 ㄱ garbled"
+],
+[
+"docs(STATUS): Stet eliminated + the advantage of the first naming style (option A) was voided by our own measurement",
+"결 ㄱ is a list label (first option), not letter G"
+]
+],
+"docs(STATUS): 브랜드 이름 확정 - 「Vidimus · 비디무스」": [
+[
+"docs(STATUS): brand name confirmed - 「Vidimus」",
+"Korean left"
+]
+],
+"feat(env): check_browser.py - 크롬 「연결 안 됨」을 원인별로 가른다": [
+[
+"feat(env): check_browser.py - distinguishes Chrome 「not connected」 by cause",
+"'separates Chrome' misleading"
+],
+[
+"feat(env): check_browser.py - separates Chrome 「not connected」 by cause",
+"The first translation was right. Correction withdrawn."
+]
+],
+"docs: 사고 41·42 - 일반화가 자기 데이터에 깨졌고, 권한을 또 자기 판정했다": [
+[
+"docs: incidents 41·42 - the generalization broke on its own data, and it again ruled on its own permission",
+"self-judged permission garbled"
+]
+],
+"docs: 사고 43 - 고쳐 세운 일반화가 또 깨졌다 + §3-7 이탈 기록을 제자리에": [
+[
+"docs: incident 43 - the corrected generalization broke again + §3-7 deviation record moved to its proper place",
+"'departure' wrong sense"
+]
+],
+"feat(pages): _config.yml 신설 - 스포크 머리가 저장소 슬러그였다": [
+[
+"feat(pages): add _config.yml - the spoke page header was the repository slug",
+"'spoke head' unreadable"
+]
+],
+"docs(STATUS): 크롬 복구 + 발행 사이트 실물 확인 결과": [
+[
+"docs(STATUS): Chrome recovery + results of checking the live published site",
+"'actual object' unreadable"
+]
+],
+"docs: 사고 42 처분 정정 - 이탈은 「한 건」이 아니었다": [
+[
+"docs: incident 42 disposition corrected - the deviation was not just 「one case」",
+"'departure' wrong sense"
+]
+],
+"feat: 브랜드 이름 확정 + 파일럿 계측기 + 무역 게이트 + 부인문 시제 보강": [
+[
+"feat: brand name finalized + pilot measuring instrument + trade gate + strengthen tense of disclaimer sentence",
+"'denial sentence' wrong sense"
+]
+],
+"fix(probe): 실패를 「막힘」과 「요청이상」으로 가른다 + 스키마 프로브 신설": [
+[
+"fix(probe): distinguish failures as 「blocked」 vs 「bad request」 + add schema probe",
+"'divide failure into anomaly' unclear"
+],
+[
+"fix(probe): divide failure into 「blockage」 and 「request anomaly」 + create schema probe",
+"The first translation was right. Correction withdrawn."
+]
+],
+"선커밋: 무역 라인 게이트 ①~⑤ - 값을 보기 전에 쓴다": [
+[
+"committed in advance: trade line gates ①~⑤ - written before seeing values",
+"unreadable"
+]
+],
+"feat(trade): 관세청 수출입실적 수집·판정 - 선커밋 창 2024-12~2026-07": [
+[
+"feat(trade): Korea Customs Service import/export data collection·verdict - window 2024-12~2026-07 committed in advance",
+"said commit preceded the window"
+]
+],
+"docs: 2026-08-25 진단 세션 - 용어 정정·V4 이름 정정·Pages 확인 종결·rename 금지 확정": [
+[
+"docs: 2026-08-25 diagnosis session - terminology correction, V4 name correction, Pages check closed, no-rename rule finalized",
+"'rename prohibition' stiff, unclear"
+],
+[
+"docs: 2026-08-25 diagnosis session - terminology correction, V4 name correction, Pages confirmation concluded, rename prohibition finalized",
+"The first translation was right. Correction withdrawn."
+]
+],
+"feat(report08): 본문 완성 - 인천항 20개월 전 구간 수입 우위 (검수 대기)": [
+[
+"feat(report08): body completed - Incheon Port import-dominant across all 20 months (awaiting review)",
+"'20 months ago' is wrong"
+]
+],
+"feat(chart): #08 차트 2종 - 신고액 대비 + 수입÷수출 배율 20개월": [
+[
+"feat(chart): 2 #08 charts - declared value comparison + import÷export ratio over 20 months",
+"'vs reported amount', 'scale' wrong"
+]
+],
+"docs: 판정 회신 3건 + 사고 38 - 선커밋에 못 지킬 말을 넣지 않는다": [
+[
+"docs: 3 verdict replies + incident 38 - do not put promises that cannot be kept into an advance commit",
+"'38 incident' garbled"
+]
+],
+"docs(STATUS): 유사 산업군 브랜드 25건 실물 조사 반영 + 후보 결 5개로": [
+[
+"docs(STATUS): reflect real-world survey of 25 brands in similar industries + down to 5 candidate naming styles",
+"'textures' wrong sense"
+],
+[
+"docs(STATUS): reflect real-world survey of 25 brands in similar industries + candidate naming styles now 5",
+"A fifth style was added; not narrowed down"
+]
+],
+"docs(STATUS): 브랜드 이름 방향 확정 - 결 ㅁ(서술구형)": [
+[
+"docs(STATUS): brand name direction confirmed - style M (descriptive phrase type)",
+"'texture' wrong sense"
+],
+[
+"docs(STATUS): brand name direction confirmed - style E, the fifth option (descriptive phrase type)",
+"ㅁ is the fifth list label, not letter M"
+]
+],
+"docs(STATUS): 결 ㅁ 2라운드 - 한자어 병렬형. 참고 형식은 창작과비평·문학과지성": [
+[
+"docs(STATUS): style M round 2 - parallel Sino-Korean words. Reference models are Changbi · Moonji",
+"'texture' wrong sense"
+],
+[
+"docs(STATUS): style E (fifth option) round 2 - parallel Sino-Korean words. Reference models are Changbi · Moonji",
+"ㅁ is the fifth list label, not letter M"
+]
+],
+"docs: 브랜드 이름 확정 - 「말과 데이터」 / words-and-data": [
+[
+"docs: brand name confirmed - 「Words and Data」 / words-and-data",
+"Korean left"
+]
+],
+"docs(STATUS): Claude.ai 운영 블록 정본 기록 + v5.1 대조 8건": [
+[
+"docs(STATUS): record authoritative Claude.ai operations block + 8 comparisons with v5.1",
+"operations block, not operator"
+]
+],
+"fix(정지선): 허브 저장소에 push 2층이 없었다 - 도구가 관할 목록을 든다": [
+[
+"fix(stop line): hub repository lacked push layer 2 - the tool holds the list of what it governs",
+"'2nd floor' wrong sense"
+]
+],
+"docs: 추인 C·D 확정 - 존치 / 신규는 라인 단위. #08 이탈 해소": [
+[
+"docs: ratification of C·D confirmed - keep / new items are handled per line. #08 deviation resolved",
+"'new is line unit' garbled"
+],
+[
+"docs: ratification of C·D confirmed - C means keep, D means new items go per line. #08 deviation resolved",
+"Two separate rulings merged into one"
+]
+],
+"feat(정지선): push 차단 2층 - 기전을 「경로」에서 「대리 여부」로 옮긴다": [
+[
+"feat(stop line): push blocking layer 2 - move the mechanism from \"path\" to \"whether acting by proxy\"",
+"'2nd floor' wrong sense"
+]
+],
+"feat(정지선): 조항↔기전 대조표를 생성으로 만든다 - 짝을 손으로 안 적는다": [
+[
+"feat(stop line): generate the clause ↔ mechanism mapping table - pairs are not written by hand",
+"'via generation' garbled"
+]
+],
+"feat(미리보기): push 전에 실물을 볼 수 있게 한다 - 그 경로가 두 군데 깨져 있었다": [
+[
+"feat(preview): make the real thing viewable before push - that path was broken in two places",
+"one path, two breaks"
+]
+],
+"docs(검수 시트): push 직전 판으로 갱신 - 「이전」 화면은 지금 어디에도 없다": [
+[
+"docs(review sheet): updated to the version just before push - the \"previous\" screen no longer exists anywhere",
+"'plate' wrong sense"
+]
+],
+"docs(STATUS): 내일 「이어서 일하자」 한 마디로 서게 만든다": [
+[
+"docs(STATUS): make it ready so that just saying \"let's continue\" tomorrow gets going",
+"meaning garbled"
+]
+],
+"feat(pre-push): 난간 ⑥⑦ — 붙이기만 하면 하필 허브 push 때 안 돈다": [
+[
+"feat(pre-push): guardrails ⑥⑦ — merely attaching them means they don't run precisely when the hub is pushed",
+"'rotate' wrong sense"
+]
+],
+"fix(신선도): 「낡았다」가 낡음이 아니었다 — 터진 것을 판정으로 읽고 있었다": [
+[
+"fix(freshness): \"stale\" was not staleness — a crash was being read as a verdict",
+"'burst' and 'oldness' wrong"
+]
+],
+"fix(콘솔): 같은 처지가 열 개 더 있었다 — 그리고 개시 검사가 그것을 가리고 있었다": [
+[
+"fix(console): ten more were in the same situation — and the startup check was hiding it",
+"'commencement inspection' unreadable"
+]
+],
+"docs(FACTS): 미등재 96건을 0으로 — 발행본 8편 전부 PASS": [
+[
+"docs(FACTS): unregistered items from 96 to 0 — all 8 published reports PASS",
+"reads as 96 items removed to 0"
+]
+],
+"fix(린터): 대장이 같은 숫자의 다른 양을 둘 다 담는다": [
+[
+"fix(linter): the ledger holds both of two different quantities that share the same number",
+"meaning garbled"
+]
+],
+"docs: 사고 63·64·65 · 대장 미등재 항목을 닫는다": [
+[
+"docs: incidents 63·64·65 · close items not registered in the ledger",
+"'unlisted ledger items' misleading"
+]
+],
+"docs(STATUS): 사이트 2차 개편과 렌더 수단을 반입 - 미해결 1건이 닫혔다": [
+[
+"docs(STATUS): bring in second site redesign and rendering method - 1 unresolved item closed",
+"'2nd reorganization' garbled"
+]
+],
+"feat(프로브): NLIC 항만별 통계를 열었다 - 연안 축이 있고 0이 아니다. 그러나 맞대지 않는다": [
+[
+"feat(probe): opened NLIC statistics by port - there is a coastal axis and it is not 0. But we do not set them side by side",
+"'it does not align' wrong"
+]
+],
+"fix(링크): 실물을 눌러 보는 모드 — 소스 판정은 사이트에 대한 진술이 아니었다": [
+[
+"fix(link): a mode that actually clicks the live site — a source-code verdict was not a statement about the site",
+"'physical mode of pressing' unreadable"
+]
+],
+"feat(인천): 404 지면 — 없는 주소가 GitHub 기본 「Page not found」로 떨어지고 있었다": [
+[
+"feat(Incheon): 404 page — non-existent addresses were falling to the GitHub default 「Page not found」",
+"'404 ground' wrong sense"
+]
+],
+"feat(링크): --live-url — SITES 밖의 실물(측심)을 주소로 눌러 본다": [
+[
+"feat(link): --live-url — click through the live site (Cheuksim) outside SITES by its address",
+"'press the physical' unreadable"
+]
+],
+"docs(STATUS): 검수 시트를 6차로 갱신한다 - 단면도 실물을 옮겼다": [
+[
+"docs(STATUS): update review sheet to 6th round - carried over the actual cross-section drawing",
+"'moved actual object' unreadable"
+]
+],
+"feat(#09 선커밋): 원천이 2022~가 아니라 2005~였다 - 값을 받기 전에 기준을 건다": [
+[
+"feat(#09 committed in advance): source data went back to 2005~, not 2022~ - set criteria before receiving values",
+"Korean left; 'origin' wrong sense"
+]
+],
+"feat(#09): 2005~2021 을 수집해 선커밋 기준으로 판정했다 - V3·V4 가 FAIL 이다": [
+[
+"feat(#09): collected 2005~2021 and judged against criteria committed in advance - V3·V4 are FAIL",
+"Korean left"
+]
+],
+"feat(#09 발행본): 시계열 17년 연장 - V3·V4 가 FAIL 인 채로 싣는다": [
+[
+"feat(#09 published version): time series extended by 17 years - published with V3·V4 still FAIL",
+"Korean left; 'load while' unreadable"
+]
+],
+"docs(정정): 틀린 문장이 아직 네 자리에 더 있었다": [
+[
+"docs(correction): the wrong sentence still remained in four more places",
+"said four different wrong sentences"
+]
+],
+"feat(셈 검사): 손으로 고친 수가 한 라운드 만에 또 어긋났다 - 장치로 막는다": [
+[
+"feat(count check): hand-corrected numbers went wrong again after just one round - block it with a device",
+"'calculation' wrong; stiff garble"
+]
+],
+"feat(세션 개시): 목록을 손으로 들지 않는다 - 찾아서 전부 돈다": [
+[
+"feat(session start): don't keep the list by hand - find and run them all",
+"'rotate' wrong sense"
+]
+],
+"fix(수치 규율): 발행용 반올림값이 판정 기준이 돼 있었다 - 근거가 된 달이 그 기준에 걸린다": [
+[
+"fix(numeric discipline): a rounded publication value had become the verdict criterion - the month it was based on fails that criterion",
+"'being the verdict', 'hits' garbled"
+]
+],
+"feat(터미널): 공표자료의 계층을 되살린다 - 우리가 눌러 없앴던 것이다": [
+[
+"feat(terminal): restore the hierarchy of the official published data - we had flattened it away",
+"'pressed and removed' unreadable"
+]
+],
+"feat(지면): /berths/ - 인천항 컨테이너 안벽을 같은 자로 놓는다": [
+[
+"feat(page): /berths/ - measure Incheon Port container quays with the same ruler",
+"same ruler, not same position"
+]
+],
+"feat(검사): 생성물 신선도 난간 + 두 번째 시설 소스를 실제로 쳐 본다": [
+[
+"feat(check): freshness guardrail for generated files + actually query the second facility source",
+"'product freshness railing' wrong"
+]
+],
+"docs: 사고 61·62 · [미확인] 둘을 「봤고 어디서 막혔는지 안다」로 올린다": [
+[
+"docs: incidents 61·62 · upgrade two [unconfirmed] items to \"looked, and know where it got blocked\"",
+"no 'bring in'; meaning garbled"
+]
+],
+"feat(#10 선커밋): 17년을 월 단위로 내려간다 - 그리고 이 선커밋이 #09 보다 약하다는 것을 적는다": [
+[
+"feat(#10 committed in advance): drill 17 years down to monthly - and note that this advance commit is weaker than #09's",
+"Korean left"
+]
+],
+"fix(#10 선커밋): W4 의 문면이 동어반복이었다 - 값을 보기 전에 고치고 그 사실을 적는다": [
+[
+"fix(#10 committed in advance): the wording of W4 was a tautology - fixed before seeing values, and noted that fact",
+"Korean left"
+]
+],
+"feat(#10 판정): 204개월을 전부 판정한다 - 그리고 게이트가 반올림 경계에서 나를 멈춰 세웠다": [
+[
+"feat(#10 verdict): judge all 204 months - and the gate stopped me at a rounding boundary",
+"Korean left"
+]
+],
+"feat(#10 판정결과): 204개월 전부를 판정했다 - W1 PASS · W2·W3·W4 FAIL": [
+[
+"feat(#10 verdict results): judged all 204 months - W1 PASS · W2·W3·W4 FAIL",
+"Korean left"
+]
+],
+"fix(정지선 표): 판정 스크립트 둘이 가드로 등록돼 있었다 - 표지를 뗀다": [
+[
+"fix(stop-line table): two verdict scripts were registered as guards - remove the marker",
+"Korean left; 'sign' wrong"
+]
+],
+"docs(STATUS): 축을 공개로 돌린다 - A 를 비우고 병목을 B-1 하나로 좁힌다": [
+[
+"docs(STATUS): turn the focus to going public - empty A and narrow the bottleneck to B-1 alone",
+"'turn axis to public' unclear"
+]
+],
+"fix(검사 장치): 선언을 검사하고 실물을 안 보는 자리가 셋이었다 - 둘을 닫는다": [
+[
+"fix(check tooling): three places checked the declaration without looking at the real thing - close two of them",
+"Korean left"
+]
+],
+"docs(챗 검수): 챗 지식이 v5.1 인 원인을 특정했다 - 운영블록이 스스로 v5.1 을 정본이라 선언한다": [
+[
+"docs(chat review): identified why the chat's knowledge is v5.1 - the operations block itself declares v5.1 authoritative",
+"Korean left; garbled"
+]
+],
+"fix(검수 도구): 공개를 막던 것은 운영자 시간이 아니라 깨진 도구였다 - review_pick 이 죽었다": [
+[
+"fix(review tool): what blocked going public was not operator time but a broken tool - review_pick had died",
+"Korean left"
+]
+],
+"feat(첫 화면): 252개월을 건다 - 데이터를 내건 곳이 데이터를 안 보여 주고 있었다": [
+[
+"feat(main screen): put up 252 months - the place that advertised data was not showing the data",
+"'bet' is wrong sense"
+]
+],
+"fix(STATUS): 108 을 112 로 고친다 - 손에 든 수는 손에 든 그 순간부터 낡는다": [
+[
+"fix(STATUS): correct 108 to 112 - a number you hold goes stale the moment you hold it",
+"unreadable"
+]
+],
+"fix(레이아웃 주석): 링크 검사기가 주석 속 속성 리터럴을 링크로 읽던 것 — 풀어 씀": [
+[
+"fix(layout comment): link checker was reading attribute literals inside comments as links — rewritten in plain words",
+"'expanded' wrong sense"
+]
+],
+"feat(인천 지면 5차): 첫 화면 계보 타임라인 · 표 이름(aria-labelledby)·머리 scope · 인쇄 에뮬레이션 확인 — STATUS 미해결 둘을 고쳐 적음": [
+[
+"feat(Incheon page 5th): first screen lineage timeline · table name (aria-labelledby) · header scope · print emulation check — rewrote two unresolved STATUS items",
+"'genealogy' wrong sense"
+]
+],
+"chore(마감): 렌더 기준선 2026-09-07 절(push 뒤 대조 셋) · STATUS 착수점 · check_links 가 스크립트·주석 속 href 를 안 센다(인수시험 3건)": [
+[
+"chore(wrap-up): render baseline 2026-09-07 section (three comparisons after push) · STATUS starting point · check_links does not count href in scripts/comments (3 acceptance tests)",
+"'deadline', 'contrast set' wrong"
+]
+],
+"feat(개명): 브랜드 = 측심(Sounding) — Vidimus · 비디무스 폐기 [운영자 선언 · 지침 v6.3]. 제호·추 기호·파비콘·터치 아이콘·OG(측심 카드)·설정·푸터·소개·CITATION · 강조색 측심 팔레트 · vidimus.css → sounding.css · 발행본 본문 불변": [
+[
+"feat(rename): brand = Cheuksim (Sounding) — Vidimus scrapped [operator declaration · guideline v6.3]. masthead·plumb-weight symbol·favicon·touch icon·OG (Cheuksim card)·settings·footer·about·CITATION · accent color Cheuksim palette · vidimus.css → sounding.css · published report bodies unchanged",
+"'subtitle symbol' wrong; duplicated Vidimus"
+]
+],
+"feat(인천 첫 화면·지면): 애플 대조 점검 격차 넷 마감 — 중앙 정렬 히어로 타일 · 행동 유도 짝(알약+›) · 절 여백 확대 · 긴 표 머리 행 부유(가로 스크롤 추종)": [
+[
+"feat(Incheon first screen·pages): close four gaps from Apple comparison check — center-aligned hero tile · call-to-action pair (pill+›) · wider section spacing · sticky long-table header row (follows horizontal scroll)",
+"'contrast', 'deadline' wrong sense"
+]
+],
+"docs(작업기록): 측심 장단점 보고 정정(무게는 도구 셈 오류) · 아이콘 WebP · 최신 배지 · 운영자 손 목록": [
+[
+"docs(work log): correct Cheuksim pros and cons report (weight figure was a tool counting error) · icon WebP · latest badge · operator's manual task list",
+"'weight is tool count error' unclear"
+]
+],
+"docs: 「100점」 마감 경위 — 더 찾아 고친 일곱 · 안 한 것과 근거 · 최종 성적표 · 못 잰 것": [
+[
+"docs: how the 「100 points」 finishing went — seven more found and fixed · things not done and why · final report card · what couldn't be measured",
+"'closing process' wrong sense"
+]
+],
+"docs: 측심 배포됨(운영자 결정 · 정지선 1회 예외) · 로그인 벽 실측 · #08·#09 표기 행을 「검수 미수행」으로": [
+[
+"docs: Cheuksim deployed (operator decision · one-time stop line exception) · login wall measured · #08·#09 notation rows changed to 「review not performed」",
+"'1 exception' unclear; broken quote"
+]
+],
+"docs: 인천 push 는 권한 계층이 막음 — #08·#09 표기 행 원상 복구 · 지침 분량 트리거 켜짐": [
+[
+"docs: Incheon push is blocked by the permission layer — #08·#09 notation rows restored · guideline size trigger turned on",
+"'hierarchy' wrong sense"
+]
+],
+"docs(#08·#09): 표기 행 — 발행 결정은 운영자, 통독·대조는 아직 미수행(§2.2-3·5) · 운영자 지시 push 앞": [
+[
+"docs(#08·#09): notation rows — publish decision is the operator's, read-through and comparison not yet done (§2.2-3·5) · ahead of the operator-instructed push",
+"'before operator instruction' reversed meaning"
+]
+],
+"docs: 「Push 해」 — 권한 계층 세 번째 거부 · 표기 행은 push 전제(98be47e)": [
+[
+"docs: 「Push it」 — third refusal by the permission layer · notation rows are a precondition for push (98be47e)",
+"'hierarchy' wrong; broken quote"
+],
+[
+"docs: 「Push it」 — third refusal by the permission layer · notation rows presuppose the push (98be47e)",
+"Dependency reversed: rows assume the push happens"
+]
+],
+"feat(인천 Pages): 자체 레이아웃 — 발행본 아홉 편의 그릇을 측심과 같은 결로": [
+[
+"feat(Incheon Pages): custom layout — container for the nine published reports in the same style as Cheuksim",
+"'vessel', 'texture' wrong sense"
+]
+],
+"feat: 조사 출처 경계(§3-12) · 전역/저장소 한 장 · 기준선 안내 · 표식 상시 검사 · #10 지위": [
+[
+"feat: boundary for research sources (§3-12) · global/repository one-pager · baseline notice · always-on marker check · #10 status",
+"'mark constant inspection' wrong"
+]
+],
+"feat(도구·지침): 32차 — 도구 다섯 실측 설치 · 지침 §0-6(외부 지시문의 지위) · 사고 112": [
+[
+"feat(tools·guidelines): round 32 — five tools measured and installed · guideline §0-6 (status of external instructions) · incident 112",
+"'install measurements' wrong"
+]
+],
+"docs(도구): 그래피파이 동일성 · 선커밋 해시 대조 — 위임의 의심 둘을 닫는다": [
+[
+"docs(tools): Graphify identity · advance-commit hash comparison — closing two doubts about delegated work",
+"선커밋 is not pre-commit hook"
+]
+],
+"fix(지시문 자리): 플러그인 명령 15 · 에이전트 4 가 안 보이고 있었다 — 63 → 82": [
+[
+"fix(instruction slots): 15 plugin commands · 4 agents were not visible — 63 → 82",
+"numbers read as labels"
+]
+],
+"feat(표식): 이미지·PDF 156개를 세기만 하던 것을 연다 — 경계를 안 무르고": [
+[
+"feat(markers): open up 156 images·PDFs that were only being counted — without relaxing the boundary",
+"meaning garbled"
+]
+],
+"docs(선커밋): G6 효용 — 「없었으면 안 남았을 커밋이 있는가」": [
+[
+"docs(committed in advance): G6 utility — \"is there a commit that would not have remained without it\"",
+"선커밋 is not pre-commit"
+]
+],
+"docs(도구): 닫음 — 남긴 셋 · 처분 셋(2,234 MB) · 사람 손 한 묶음 · 지시문 자리 80": [
+[
+"docs(tools): closed out — three kept · three disposed of (2,234 MB) · one batch of manual tasks · instruction slots 80",
+"'left' and 'position' wrong"
+]
+],
+"docs(선커밋): Agent-Reach 판정 기준 — 판정 전에 박는다": [
+[
+"docs(committed in advance): Agent-Reach verdict criterion — fixed before the verdict",
+"선커밋 is not pre-commit"
+]
+],
+"feat(표식·가시성): C2PA 를 열었다 · 좁힘이 경로째 빼던 것을 고쳤다 · Agent-Reach 판정": [
+[
+"feat(markers·visibility): opened C2PA · fixed the narrowing that was excluding whole paths · Agent-Reach verdict",
+"meaning reversed"
+]
+],
+"docs: 사고 92 · STATUS 13차(측심 관할 · A-1 닫힘 · 9/6 앞 상태) · 작업기록": [
+[
+"docs: incident 92 · STATUS round 13 (Cheuksim jurisdiction · A-1 closed · state before 9/6) · work log",
+"'9/6 front state' wrong"
+]
+],
+"docs(STATUS·기준선·작업기록): 2026-09-06 라운드 — 인천 레이아웃 · 측심 마감 2차 · B-6 포인터화 · 새 렌더 지문": [
+[
+"docs(STATUS·baseline·work log): 2026-09-06 round — Incheon layout · Cheuksim wrap-up 2nd · B-6 turned into pointer · new render fingerprint",
+"'criterion', 'deadline' wrong"
+]
+],
+"docs(STATUS·작업기록): 배포 전 최종점검 — 측심 원격 인증 무응답(토큰 만료 의심 · 미확인) · 크레딧 0 · 운영자 선행 둘": [
+[
+"docs(STATUS·work log): final check before deployment — Cheuksim remote authentication unresponsive (suspected token expiry · unconfirmed) · credit 0 · two operator prerequisites",
+"'operator preceding two' unreadable"
+]
+],
+"docs(STATUS·사고기록·작업기록): 사고 94 — 인수인계가 가리킨 A-2 는 #10 W4 가 이미 닫은 축 · 착수점 「아니면 멈춘다」 · 상한 이관 한 번 더": [
+[
+"docs(STATUS·incident log·work log): incident 94 — A-2 named by the handover is an axis already closed by #10 W4 · starting point \"or else stop\" · one more transfer for the size limit",
+"'transfer upper limit' wrong"
+]
+],
+"feat(인천 지면 2차): 보고서 머리 정보 패널(결론 행 강조) · 마스트헤드 브랜드 기호 · 스크롤 리빌(감속 모션 존중) · README 「사용 기술」을 검증 방식에 합침": [
+[
+"feat(Incheon page 2nd): report header info panel (conclusion row highlighted) · masthead brand symbol · scroll reveal (respects reduced motion) · merge README \"Technologies Used\" into verification method",
+"'deceleration motion' wrong term"
+]
+],
+"docs: 참조 파손 건수를 실측으로 정정 — 「24건」은 손으로 센 편집 횟수였다": [
+[
+"docs: correct the broken-reference count to the measured value — 「24」 was the number of edits counted by hand",
+"실측 mistranslated as 'Cheuksim'"
+]
+],
+"feat(채널): 발행 파이프라인 — 폰에서 한 줄, 승인 한 마디로 게시까지": [
+[
+"feat(channel): publishing pipeline — from one line on the phone to posting with one word of approval",
+"Korean left in prefix"
+]
+],
+"fix(채널): 붙여넣기에서 전사를 없앤다 — 「그런」이 「그럵」으로 나간 사고와 그 대조 결함": [
+[
+"fix(channel): remove retyping from pasting — the incident where 「geureon」 went out as the typo 「geureop」, and the flaw in its comparison check",
+"Korean left"
+],
+[
+"fix(channel): remove retyping from pasting — the incident where 「geureon」 went out as the typo 「geureok」, and the flaw in its comparison check",
+"럵 ends in a k sound, not p"
+]
+],
+"fix(채널): 카드 규칙 확정 — 위치가 아니라 「입력 순서」다 · li-01 낡을 값 제거": [
+[
+"fix(channel): card rule finalized — it goes by 「input order」, not position · remove a value in li-01 that will go stale",
+"'old value' wrong"
+]
+],
+"docs(채널): 한 달 전 게시물의 편수 — 안 고친다. 그 판단을 규칙으로 내린다": [
+[
+"docs(channel): report count in a month-old post — not fixing it. Turn that judgment into a rule",
+"'number of posts' wrong"
+]
+],
+"feat(채널): 기고 문의 메일 수치 한 벌 · 채널 유형 email 추가": [
+[
+"feat(channel): one set of figures for contribution inquiry email · add channel type email",
+"Korean left in prefix"
+]
+],
+"docs(도구): 도입 판정 기준 선커밋 — 실물을 보기 전에 적는다": [
+[
+"docs(tools): adoption verdict criterion committed in advance — written before seeing the actual thing",
+"Korean left"
+]
+],
+"feat(도구): 16건 검토 — 설치 2 · 지움 1 · 보류 5 · 안 함 8": [
+[
+"feat(tools): review of 16 — installed 2 · removed 1 · on hold 5 · not adopted 8",
+"Korean left"
+]
+],
+"docs(도구): G5 개정 선커밋 — 금지 축에서 가시성 축으로": [
+[
+"docs(tools): G5 revision committed in advance — from a prohibition axis to a visibility axis",
+"Korean left"
+]
+],
+"feat(가시성): 세션 지시문 자리 상시 장치 + 설치 전 기준선": [
+[
+"feat(visibility): permanent device for session instruction slots + pre-installation baseline",
+"'directive position' wrong"
+]
+],
+"feat(도구): G5 가시성 축 재판정 — Agent-Reach PASS · 보류 5건 전부 확정": [
+[
+"feat(tools): G5 re-verdict on visibility axis — Agent-Reach PASS · all 5 on-hold items finalized",
+"Korean left"
+]
+],
+"docs(STATUS·작업기록)·tools(site_qa): 인수인계 — 착수점을 2026-09-07 상태로(판별 URL 개명 반영 · 미리보기 --site .) · 헤드리스 검사 도구 넷을 저장소로": [
+[
+"docs(STATUS·work log)·tools(site_qa): handover — set starting point to 2026-09-07 state (reflects rename of identification URL · preview --site .) · move four headless check tools into the repository",
+"'verdict URL' wrong"
+]
+],
+"docs(STATUS·사고기록·작업기록): 18차 마감 — A-4~A-7 닫힘 · 사고 95(검사 도구의 기본 팔레트) · B-10 신설": [
+[
+"docs(STATUS·incident log·work log): round 18 wrap-up — A-4~A-7 closed · incident 95 (check tool's default palette) · B-10 added",
+"'18th deadline' wrong"
+]
+],
+"fix(인천 지면·첫 화면): 표기 절의 생성 주체 문단 제거(v6.2) · 줄표 전부 제거 · 404·소개의 없는 절 참조 → 실제 앵커 · #01 주석을 대장 값으로": [
+[
+"fix(Incheon pages·first screen): remove notation-section paragraph on who generated it (v6.2) · remove all dashes · references to non-existent sections in 404·about → real anchors · #01 comment set to ledger value",
+"references to missing sections garbled"
+]
+],
+"feat(check_site_facts): 부두 몫 셋을 대장에서 찾는다 · 자료 창 하나(DATA_WINDOW ↔ 대장 최신 단월 ↔ 사이트 단월 문구) — 대장에 23.4%·11.3% 등재": [
+[
+"feat(check_site_facts): find three pier shares in the ledger · one data window (DATA_WINDOW ↔ ledger's latest month ↔ site's monthly text) — registered 23.4%·11.3% in ledger",
+"대장 is ledger, not master"
+]
+],
+"docs(STATUS·사고기록·작업기록): 19차 — 인수인계 자동화(사고 96) · 측심·인천 지면 전수 마감 결과 · 사고 97(워크플로가 세션 한도에 죽었다) · 장치 절 둘 압축 이관": [
+[
+"docs(STATUS·incident log·work log): round 19 — handover automation (incident 96) · Cheuksim·Incheon full page review results · incident 97 (workflow died at session limit) · compress and move two sections on devices",
+"'19th', 'device clauses' unclear"
+]
+],
+"docs(작업기록·STATUS)·analysis(session_snapshot): 2차 실측 결과(대비 203곳 AA · 밝은 테마 장 이동 바) · 스냅샷 md 에 Bash 편집 안내": [
+[
+"docs(work log·STATUS)·analysis(session_snapshot): second measurement results (contrast AA in 203 places · light theme chapter navigation bar) · Bash editing note in snapshot md",
+"대비 is contrast; 'device move bar'"
+]
+],
+"docs(STATUS): 상한 정정 — 42,009 B 로 넘은 채 커밋된 것을 줄인다(사고 31 계열 · 실측치 갱신)": [
+[
+"docs(STATUS): size limit correction — trim what was committed while over it at 42,009 B (incident 31 series · measurement updated)",
+"meaning reversed"
+]
+],
+"docs(STATUS·사고기록·작업기록): 20차 — 공개 둘은 그대로 운영자 손 · STATUS 이관 장치 등재(35종) · 착수점 3) 압축 · 취소선 블록 여섯 이관(장치가 옮겼다) · 사고 98·99": [
+[
+"docs(STATUS·incident log·work log): round 20 — two publications still in operator's hands · STATUS transfer device registered (35 kinds) · compress starting point 3) · move six strikethrough blocks (moved by the device) · incidents 98·99",
+"'two public ones' unreadable"
+]
+],
+"docs(측심): 열 편이 됐다 — 밖에서 확인 · 토큰 수명 관측 셋째": [
+[
+"docs(Cheuksim): now ten reports — verified from outside · third token lifespan observation",
+"'ten pieces became' garbled"
+]
+],
+"fix(#11): 정정 — 「합계 부호 6번 바뀐다」가 틀렸다 (바뀐 횟수 5 · 구간 6 · 사고 117)": [
+[
+"fix(#11): correction — \"the total changes sign 6 times\" was wrong (5 changes · 6 intervals · incident 117)",
+"'sum sign' garbled"
+]
+],
+"feat(#12): 건다 — README 목록·계보에 올리고 셈 검사를 같은 커밋에서 닫는다": [
+[
+"feat(#12): put it up — add to README list·lineage and close the count check in the same commit",
+"'hang' wrong sense"
+]
+],
+"docs: #12 를 걸었다 · li-05 를 세웠다 (li-03 은 덮지 않았다)": [
+[
+"docs: put up #12 · set up li-05 (did not overwrite li-03)",
+"'hung', 'cover' wrong sense"
+]
+],
+"docs(48차): 측심 X-CHECK 위임문 점검 — 관찰 셋 재확인, README #12 220 정의 보강": [
+[
+"docs(48th): Cheuksim X-CHECK delegation note check — three observations re-confirmed, README #12 definition of 220 reinforced",
+"misread delegation note and observations"
+]
+],
+"docs(49차): 통합 위임 처리 — 검토 3 채움, 채널 기록 정합, mail-01 닫음·mail-02 세움": [
+[
+"docs(49th): integrated delegation handled — review 3 filled in, channel records reconciled, mail-01 closed · mail-02 opened",
+"garbled processing and record consistency"
+]
+],
+"docs(50차): 커넥터스가 수기로 바꿔 왔다 — 마감 9/23, 사실 뼈대를 세웠다": [
+[
+"docs(50th): Connectors had changed it by hand — deadline 9/23, laid out the factual skeleton",
+"wrong subject; 'factual' dropped"
+],
+[
+"docs(50th): Connectors came back asking for a first-person essay instead — deadline 9/23, laid out the factual skeleton",
+"수기 is personal essay here, not by hand"
+]
+],
+"docs(50차 이어서): 위임이 내 기록 셋을 정정했다 — 마감 출처·답장 여부·비공개 경계": [
+[
+"docs(50th continued): the delegation corrected three of my records — deadline source · whether a reply was sent · private boundary",
+"'record set' misreads three records"
+]
+],
+"fix(session_snapshot): 개시 검사가 자기 턴을 「끊김」으로 읽지 않는다 — CLAUDE_CODE_SESSION_ID 로 이 세션의 턴을 가른다(사고 98) · 인수시험 넷": [
+[
+"fix(session_snapshot): the opening check no longer reads its own turn as \"cut off\" — tells this session's turns apart with CLAUDE_CODE_SESSION_ID (incident 98) · four acceptance tests",
+"'넷' is four, not 'net'"
+]
+],
+"feat(status_archive): STATUS 이관 장치 — 취소선 표제 블록을 작업기록으로 원문 그대로, 원장 한 줄 · boot_check 는 LF 기준으로 재고 개시 검사에 --check 를 든다": [
+[
+"feat(status_archive): STATUS transfer tool — struck-through heading blocks moved verbatim to the work log, one line in the ledger · boot_check measures on an LF basis and runs --check in the opening check",
+"measuring and strikethrough headings garbled"
+]
+],
+"fix(render_preview): 발행본 그림을 `images/` 에도 둔다 — 평평한 주소로 직접 열면 본문 그림이 전부 404 였다(첫 화면 경로에선 살아 크롤이 못 봤다 · 실물 Jekyll 은 무관)": [
+[
+"fix(render_preview): also put published-copy images in `images/` — opening directly at the flat address gave 404 for every body image (they worked via the home-page path, so the crawl missed it · real Jekyll unaffected)",
+"meaning of last clauses garbled"
+]
+],
+"docs(STATUS·사고기록·작업기록): 「너가 배포해」 턴 마감 — 사고 100(B-1 의 검수 게이트는 낡은 문장이었다 · push 를 막는 것은 없다) · 착수점 「조건 둘」→「순서 하나」 · 이관 원문": [
+[
+"docs(STATUS·incident log·work log): closing the \"you deploy it\" turn — incident 100 (B-1's review gate was an outdated sentence · nothing blocks push) · starting point \"two conditions\" → \"one ordering\" · original text transferred",
+"'order' misread; turn closing garbled"
+]
+],
+"feat(권한·docs): 22차 — 인천 push·측심 배포 완료 · 운영자 위임으로 push·deploy 권한 개통(프로젝트 deny 비움 · hook_stopline 이 VIDIMUS_PUSH_OK env 를 읽는다 · 인수시험 4건) · check_links 인수시험 고정물을 임시 파일로(실물 push 로 낡았다) · STATUS 이관 셋(B-1·B-2·B-9) · 사고 101(토큰이 대화록에) · CLAUDE.md 정지선 문단": [
+[
+"feat(permissions·docs): 22nd — Incheon push · Cheuksim deployment done · push/deploy permissions opened by operator delegation (project deny emptied · hook_stopline reads the VIDIMUS_PUSH_OK env · 4 acceptance tests) · check_links acceptance test fixture moved to a temp file (it went stale after a real push) · three STATUS transfers (B-1·B-2·B-9) · incident 101 (token in the chat transcript) · CLAUDE.md stop-line paragraph",
+"'dialogue', 'got old' wrong senses"
+]
+],
+"docs(작업기록): 작은 탭 영역 2 → 재측정 0(오탐) 정정": [
+[
+"docs(work log): correction — 2 small tap targets → 0 on re-measurement (false positive)",
+"tap targets misread as tab area"
+]
+],
+"feat(자율 운영): 23차 — Claude Code 구성 실측·재구성 (지침 v6.4)": [
+[
+"feat(autonomous operation): 23rd — Claude Code setup measured and reorganized (guidelines v6.4)",
+"garbled 'actual measurement'"
+]
+],
+"feat(지침): v7.0 규제 해제 — 승인 게이트·형식 규정·도구 지정·사문 조항을 걷는다": [
+[
+"feat(guidelines): v7.0 deregulation — removes approval gates · format rules · tool mandates · dead-letter clauses",
+"'사문' is dead letter, not private"
+]
+],
+"docs(50차 이어서 2): 정정을 정정했다 — 넷 중 둘은 저장소가 이미 답을 들고 있었다": [
+[
+"docs(50th continued 2): corrected the correction — for two of the four, the repository already had the answer",
+"unreadable"
+]
+],
+"docs(50차 닫음): 초고 v0 이 안 와서 멈췄다 — 받는 즉시 돌 순서를 박았다": [
+[
+"docs(50th closed): stopped because draft v0 never arrived — fixed the steps to run as soon as it does",
+"garbled"
+]
+],
+"채팅: 진행 방식 — 저장소 변경은 claude/ 브랜치 → PR, 댓글 교정은 올린 세션이 (jota PR #18 ②)": [
+[
+"chat: working method — repository changes go claude/ branch → PR, comment corrections by the session that posted them (jota PR #18 ②)",
+"sentence unreadable"
+]
+],
+"feat: 측심 주간 물동량 루틴 2회차 — 공컨 비율 12개월 추이 단면": [
+[
+"feat: Cheuksim weekly cargo volume routine, 2nd run — cross-section of the 12-month empty-container ratio trend",
+"stiff word order obscures meaning"
+],
+[
+"feat: Cheuksim weekly cargo volume routine 2nd round — empty container ratio 12-month trend cross-section",
+"The first translation was right. Correction withdrawn."
+]
+],
+"채팅 검수: README #13 제목 맞춤": [
+[
+"Chat review: matched README #13 title",
+"'alignment' wrong sense"
+],
+[
+"Chat review: README #13 title alignment",
+"The first translation was right. Correction withdrawn."
+]
+],
+"4번 축(물류단지) 원천 확인 · 판정 기준 선커밋": [
+[
+"4th axis (logistics complexes) source data check · verdict criteria committed in advance",
+"'source verification' misreads source data"
+]
+],
+"주소→좌표 변환 판정 기준 선커밋 (데이터 0건 시점)": [
+[
+"Address→coordinate conversion verdict criteria committed in advance (at 0 data records)",
+"'0 data point' misleading"
+],
+[
+"Address→Coordinate conversion verdict criterion commit made before the data (at 0 data point)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"주소→좌표 변환 기반: 도로명주소 API 캐시 모듈 · 인천 창고 목록 정제 · 키 안내": [
+[
+"Address→coordinate conversion groundwork: road-name address API cache module · Incheon warehouse list cleanup · key guide",
+"'based on' wrong sense"
+]
+],
+"주간물동량: 링크드인 초안 첫 140자 대비·변화 숫자 + 끝 질문 한 줄 (li-06 157 vs li-07 8시간 2 근거)": [
+[
+"Weekly cargo volume: LinkedIn draft first 140 characters as comparison/change numbers + one closing question line (basis: li-06 157 vs li-07 2 at 8 hours)",
+"contrast misread as compared to draft"
+]
+],
+"측심 창고 축: 공개 초안 reports/물류창고.md · 정제 재현(444/454) · 좌표 개발 키 짧은 길 · li-08 초안": [
+[
+"Cheuksim warehouse axis: public draft reports/[logistics warehouse].md · cleanup reproduced (444/454) · shortcut for the coordinate development key · li-08 draft",
+"Korean left; 'short path' misread"
+]
+],
+"3번 축 후보 비교 · 후보 A(관세청 시도별 품목별) 판정 기준 선커밋 — 수집 0건 시점": [
+[
+"3rd axis candidate comparison · Candidate A (Korea Customs Service, by province and item) verdict criteria committed in advance — at 0 records collected",
+"'collection point' wrong"
+]
+],
+"#13 3번 축 첫 편: 인천 품목별 수출입 — I1 집중 PASS · I2 차량 PASS · I3 방향 FAIL (2025-09~2026-08)": [
+[
+"#13 first 3rd-axis piece: Incheon imports/exports by item — I1 concentration PASS · I2 vehicles PASS · I3 direction FAIL (2025-09~2026-08)",
+"'focus' and vehicle sense wrong"
+]
+],
+"docs(채널): mail-01 을 사람 손 앞까지 밀었다 — 막힌 자리 둘을 대기열이 든다": [
+[
+"docs(channel): pushed mail-01 up to the point needing a human — the queue lists the two blocked spots",
+"unreadable; Korean left"
+]
+],
+"chore(전역): B-12 를 닫는다 — ruflo 가 남긴 전역 지시문을 지웠다": [
+[
+"chore(global): close B-12 — deleted the global instructions left by ruflo",
+"Korean left"
+]
+],
+"docs(채널): mail-01 — 본문이 안 와서 보류로 내린다 · 관세청 문단은 뺐다": [
+[
+"docs(channel): mail-01 — put on hold because the body text did not arrive · removed the Korea Customs Service paragraph",
+"Korean left"
+]
+],
+"docs(채널): mail-01 — 본문 파일이 지정 경로에 없다(두 번째) · 제목은 확정했다": [
+[
+"docs(channel): mail-01 — body file is not at the specified path (second time) · title finalized",
+"Korean left"
+]
+],
+"docs(채널): mail-01 이 전문이 됐다 — 표기 문단 한 곳을 §2.2 로 고쳤다": [
+[
+"docs(channel): mail-01 is now the full text — fixed one notation paragraph to §2.2",
+"Korean left"
+]
+],
+"feat(대기열): 게시 지면이 없는 채널 — 1:1 서신에 가짜 주소를 넣지 않는다": [
+[
+"feat(queue): channel with no publishing page — don't put a fake address in one-to-one correspondence",
+"Korean left"
+]
+],
+"docs(STATUS): mail-01 이 나갔다 · B-13 이 닫혔다 · 판정 지면의 근거를 지면에 적었다": [
+[
+"docs(STATUS): mail-01 went out · B-13 closed · recorded the basis of the verdict page on the page",
+"Korean left"
+]
+],
+"feat(채널): 링크드인 스페셜 한 장 — 파는 것이 수치가 아니라 방식이라 차트가 그렇게 섰다": [
+[
+"feat(channel): LinkedIn Special one-pager — what's sold is the method, not the figures, so the chart was built that way",
+"Korean left"
+]
+],
+"docs(채널): 링크드인 스페셜 문면 정본 — 모집단 한 자리를 붙였다": [
+[
+"docs(channel): master text of the LinkedIn Special — added one mention of the population",
+"Korean left; 'position' wrong"
+]
+],
+"docs: 밖에서 다시 쟀다 — 탭 FAIL 0 · 배포 착지 · 리빌은 감속 모션에서도 뜬다": [
+[
+"docs: re-measured from outside — tab FAIL 0 · deployment landed · reveal also appears under reduced motion",
+"reveal/reduced motion mistranslated"
+],
+[
+"docs: re-measured from outside — tap targets FAIL 0 · deployment landed · reveal also appears under reduced motion",
+"탭 means tap target size, not tab"
+]
+],
+"feat(장치): 공유 카드의 선언 ↔ 실물 — check_site_facts 7번": [
+[
+"feat(check): share card declaration ↔ actual file — check_site_facts #7",
+"'physical' wrong sense"
+]
+],
+"docs(STATUS): 40차 — 공유 카드의 선언과 실물이 갈려 있었다": [
+[
+"docs(STATUS): 40th — the share card's declaration and the actual file had diverged",
+"'physical' wrong sense"
+]
+],
+"docs(선커밋): #11 주제검증 — 항 전체에서 터미널 층으로 내려간다": [
+[
+"docs(committed in advance): #11 topic verification — going down from the whole port to the terminal level",
+"'floor' and 'subject' wrong sense"
+]
+],
+"feat(#11): 터미널 층 판정 — T1·T2 PASS · T3·T4 FAIL · 부두 평면 도해": [
+[
+"feat(#11): terminal-level verdict — T1·T2 PASS · T3·T4 FAIL · pier plan diagram",
+"'floor' wrong sense"
+]
+],
+"fix(도판): 스페셜 한 장이 #10 을 네 줄 드는데 표지가 없었다": [
+[
+"fix(figure): the Special one-pager spends four lines on #10 but had no marker",
+"tense and 'cover' garbled"
+]
+],
+"docs(절차): 선커밋 앞에 대장을 두고, 창을 수집기 기본값에 안 맡긴다 (사고 114)": [
+[
+"docs(procedure): put a ledger before the advance commit, and don't leave the window to the collector's default (incident 114)",
+"'대장' is ledger, not captain"
+]
+],
+"feat(#11): 건다 — 측심 목록·README 에 올리고, 셈 검사가 죽은 지면을 세고 있었다": [
+[
+"feat(#11): put it up — added to the Cheuksim list · README, and the count check was counting a dead page",
+"'hanging' wrong sense"
+]
+],
+"docs(선커밋): #12 주제검증 — 창을 되찾는다 · 터미널 층을 41개월로": [
+[
+"docs(committed in advance): #12 topic verification — reclaiming the window · terminal level over 41 months",
+"'floor' wrong sense"
+]
+],
+"feat(#12): 창 41개월을 받아 냈다 — 39개월 수집 · #11 파일은 안 건드렸다": [
+[
+"feat(#12): obtained the 41-month window — 39 months collected · #11 files untouched",
+"garbled 'months of window'"
+]
+],
+"refactor(허브): 없앤다 — 지운 것 여섯 · 돌린 것 여섯 (사고 115·116)": [
+[
+"refactor(hub): remove — six deleted · six redirected (incident 115·116)",
+"'돌린' is not 'reverted'"
+]
+],
+"전면 개편 판정 기준 선커밋 + 개편 전 기준선(53502fb)": [
+[
+"Full redesign verdict criteria committed in advance + pre-redesign baseline (53502fb)",
+"'reorganization' means redesign"
+]
+],
+"개편용 도구 도입 판정(버전 고정·외부 요청 검수)": [
+[
+"Verdict on adopting redesign tools (version pinned · external requests reviewed)",
+"meaning reversed: verdict about adoption"
+]
+],
+"위임문: 도구는 도입 판정 문서 버전 그대로": [
+[
+"Delegation note: tools exactly at the versions in the adoption verdict document",
+"'introduction' wrong sense"
+]
+],
+"측심 개편 준비: 도구 설치·실행 시험 + 검사 장치 클라우드 정비": [
+[
+"Cheuksim redesign prep: tool install · run tests + cloud cleanup of check tools",
+"'reorganization', 'maintenance' wrong"
+],
+[
+"Cheuksim redesign prep: tool install · run tests + check tools made ready for the cloud",
+"정비 means fitting tools for cloud, not cleanup"
+]
+],
+"개편 전 캡처 8장 (공개 화면 · Actions 러너가 찍음)": [
+[
+"8 pre-redesign screenshots (public screens · taken by the Actions runner)",
+"'captures before reorganization' unclear"
+]
+],
+"기록: 사고 118 · 작업기록 51차 · STATUS 갱신 · 판정 문서 Lighthouse 행 / 캡처가 리빌 블록을 깨운 뒤 찍게": [
+[
+"Record: incident 118 · work log 51st · STATUS update · verdict document Lighthouse row / capture only after waking the reveal blocks",
+"reveal mistranslated as rebuild"
+]
+],
+"A-2: channel_queue --check 클라우드 안전화(사고 119) · 채널 규칙에 instagram·threads 추가": [
+[
+"A-2: make channel_queue --check safe in the cloud (incident 119) · add instagram·threads to channel rules",
+"'stabilization' wrong"
+]
+],
+"channel_queue: 머리 문서를 raw 문자열로(SyntaxWarning '\\`' 제거)": [
+[
+"channel_queue: make the header docstring a raw string (removes SyntaxWarning '\\`')",
+"'head document' is docstring"
+]
+],
+"A-4: 보고서 ② 층 위젯 — 원시 CSV 로 범위·보기 바꾸기(공컨 방향·규격·터미널·품목) + 계열 CSV 내려받기": [
+[
+"A-4: report ② layer widget — switch range and view from raw CSV (empty-container direction · size · terminal · item) + series CSV download",
+"'empty space' wrong: empty containers"
+]
+],
+"A-7 준비: 공개 사이트 실물 점검 워크플로(지면 응답 · PMTiles range · Cloudflare 비컨 · Lighthouse 실물 · 권장 감점 항목 이름)": [
+[
+"A-7 prep: live check workflow for the public site (page responses · PMTiles range · Cloudflare beacon · live Lighthouse · names of recommended deduction items)",
+"'physical' wrong sense"
+],
+[
+"A-7 prep: live check workflow for the public site (page responses · PMTiles range · Cloudflare beacon · live Lighthouse · names of items losing points under Best Practices)",
+"권장 is the Lighthouse Best Practices category"
+]
+],
+"A-6: 자리표 질의 2회 — 면·시설 태그만 · 남항·공항은 좁은 범위(1회에 길·상점이 섞였다)": [
+[
+"A-6: placemark query, 2nd round — area/facility tags only · narrow bounds for South Port and airport (round 1 mixed in roads and shops)",
+"'길' is roads, not length"
+]
+],
+"실물 점검 결과 — live-check 워크플로": [
+[
+"Live check results — live-check workflow",
+"'physical inspection' wrong sense"
+]
+],
+"글꼴 두 안(?type=serif · Noto Serif KR 700 · lab 빌드에만) · 비교 쌍 7개 · 전체 페이지 = 스크롤 이어 찍기 · 문서 §7(기준별·해도 바탕·장면 부품·글꼴·밤 해도 설계)": [
+[
+"Two font options (?type=serif · Noto Serif KR 700 · lab build only) · 7 comparison pairs · full page = scroll-stitched capture · document §7 (by criterion · nautical chart background · scene parts · fonts · night chart design)",
+"'해도' is nautical chart"
+]
+],
+"지도 캡션 데이터셋 이름(ETOPO 2022 v1 15s) · 문서 §7.2 를 세 번째 실행 결과(15″ · 393줄)로": [
+[
+"Map caption dataset name (ETOPO 2022 v1 15s) · document §7.2 updated to the third run's results (15″ · 393 lines)",
+"meaning of 'as third result' garbled"
+]
+],
+"위임문 — 디자인 확장 상태표 마감(비교 28장 · 남은 일 여섯)": [
+[
+"Delegation note — design expansion status table wrap-up (28 comparison shots · six tasks left)",
+"'mandate' and 'pages' wrong"
+]
+],
+"인천 앞바다 등심선 · 육지 실루엣 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json · 땅·길은 OSM ODbL)": [
+[
+"Incheon offshore contour lines · land silhouette — bathy workflow (original source · license text in bathy_incheon.json · land and roads are OSM ODbL)",
+"'license original text is' garbled"
+]
+],
+"제목 명조 확정(토큰 하나) · 지도에 숨 쉬는 달·흐름선(개념선) · 등심선 정리 393→69줄 · 닫힌 고리 단순화 버그": [
+[
+"Title Myeongjo font finalized (one token) · breathing moon and flow lines (conceptual) on the map · depth contours trimmed 393→69 lines · closed-loop simplification bug",
+"contour cleanup unclear"
+],
+[
+"Title Myeongjo font finalized (one token) · map dots that pulse month by month, plus flow lines (conceptual) · depth contours trimmed 393→69 lines · closed-loop simplification bug",
+"달 is month, not moon; dots pulse with monthly throughput"
+]
+],
+"최종본 마무리 — 홈 인천→서울 한 장면(땅·고속도로 실루엣 · 화면 비율 맞춤) · 우리 면 조작 녹화(mp4) · 문서 §8": [
+[
+"Final version wrap-up — home Incheon→Seoul single scene (land · highway silhouette · fit to aspect ratio) · recording of our pages being operated (mp4) · document §8",
+"'surface manipulation' unreadable"
+]
+],
+"선박 입출항 원천 구조 확인 워크플로(수동 · 항만·선종 이름과 개수만 · 키 안 찍음)": [
+[
+"Workflow to check ship arrival/departure source data structure (manual · only port and ship type names and counts · key not printed)",
+"'key not captured' wrong"
+]
+],
+"선박 원천 확인 — 이 파일이 바뀐 push 로 한 번 돈다(수동 실행은 main 에 있어야 한다)": [
+[
+"Ship source data check — runs once on the push that changed this file (manual runs require it on main)",
+"garbled condition"
+]
+],
+"위임문 — 공개 직전 위임: PR 쌓기·남은 순서·다음 한 걸음": [
+[
+"Delegation note — handover just before going public: stacked PRs · remaining order · next step",
+"'release delegation' and mandate wrong"
+]
+],
+"선박 원천 확인 — XML 로 읽고 항만·선종·입항 척수 · 2020-01 까지 거슬러 본다": [
+[
+"Ship source data check — read as XML; port · ship type · number of arrivals · looking back to 2020-01",
+"'traces back' garbled"
+]
+],
+"위임문 — 10/14 정체성 전환 뒤 순서 · 아직 안 한 말 다듬기 PR 지시 원문 요약 (#42)": [
+[
+"Delegation note — order of work after the 10/14 identity change · summary of the original instruction for the PR polishing not-yet-said wording (#42)",
+"unreadable"
+],
+[
+"Delegation note — order of work after the 10/14 identity change · summary of the original instructions for the wording-polish PR, not yet done (#42)",
+"The PR is not yet done; wording is not unsaid"
+]
+],
+"수요예측 실험실 방법론 선커밋 — 대상 계열·모델 B(계절 나이브)·M1(×12개월 성장비)·덧붙이기만 원장·채점·폐기 (첫 예측 전)": [
+[
+"Demand forecasting lab methodology committed in advance — target series · model B (seasonal naive) · M1 (×12-month growth ratio) · append-only ledger · scoring · retirement (before first forecast)",
+"'affiliates', 'only addition' wrong"
+]
+],
+"수요예측 실험실 첫 예측 — 기준월 2026-08 → 09·10·11월(B·M1) · 덧붙이기만 원장 · CI 검사": [
+[
+"Demand forecasting lab first forecast — base month 2026-08 → 09·10·11 (B·M1) · append-only ledger · CI check",
+"'only addition' and 'criterion' wrong"
+]
+],
+"정체성 전환 정본 개정 두 줄 — 사이트 이름 측심 유지 · 소개 연락처(LinkedIn + Gmail, 평문 금지 · 실제 값은 §5-4 PR)": [
+[
+"Two-line revision to the identity change master text — keep the site name Cheuksim · contact on the introduction (LinkedIn + Gmail, no plain text · actual values in §5-4 PR)",
+"'authentic text' wrong sense"
+]
+],
+"정체성 전환 정본 개정 ③ — 커리어 성공 기준 최소 5건(jota 12주 게이트와 통일) · 세는 범위·출처 채널": [
+[
+"Identity change master text revision ③ — career success criterion at least 5 cases (unified with jota 12-week gate) · counting scope · source channels",
+"'authentic text' wrong sense"
+]
+],
+"개정 ③ — 재검토 문턱 1~4건은 세션 추론이라 결정과 갈라 적음": [
+[
+"Revision ③ — the 1–4 case re-review threshold is session inference, so recorded separately from the decision",
+"meaning completely wrong"
+]
+],
+"수요예측 실험실 시험 지면 — 원장·적중 기록·만든 사람 노트(lab/ · 구조·데이터·로직)": [
+[
+"Demand forecasting lab test page — ledger · hit record · maker's note (lab/ · structure·data·logic)",
+"'test paper' wrong sense"
+]
+],
+"디자인 위임 — 기준 사이트 8곳 수치 추출(design-lab · 원리·수치만)": [
+[
+"Design delegation — extract figures from 8 reference sites (design-lab · principles and figures only)",
+"'criterion sites' wrong"
+]
+],
+"디자인 시스템 「해도」 시안 — 토큰(studio.css) · Studio 레이아웃 · lab/ds 3면(홈·맥주 게임·지도) · 시험 · 비교 쌍 지원": [
+[
+"Design system \"nautical chart\" draft — tokens (studio.css) · Studio layout · 3 lab/ds pages (home · beer game · map) · tests · comparison pair support",
+"'해도' and '면' mistranslated"
+]
+],
+"기준 사이트 수치 추출 결과(색·글꼴·크기만) — design-lab 워크플로": [
+[
+"Reference site figure extraction results (color · font · size only) — design-lab workflow",
+"'criterion site' wrong"
+]
+],
+"디자인 위임 — 시안 3면 ↔ 기준 사이트 나란히 캡처(추출은 끔)": [
+[
+"Design delegation — side-by-side captures of 3 draft pages ↔ reference sites (extraction off)",
+"'sides' and 'criterion' wrong"
+]
+],
+"작업기록: CI Lighthouse 원인을 브라우저로 잘못 짚은 경위": [
+[
+"Work log: how the cause of the CI Lighthouse failure was wrongly pinned on the browser",
+"sense reversed: blamed the browser"
+]
+],
+"개편 정본: 착수 전 확인된 사실(안전망·기준선 실측·Higgsfield는 로컬 몫)": [
+[
+"Redesign master document: facts confirmed before starting (safety net · measured baseline · Higgsfield is the local side's job)",
+"adds 'Cheuksim'; 'reorganization' wrong"
+]
+],
+"개편 확장 선커밋: 성공·폐기 기준 12~31 · 도구 판정 §v2 · 도구 탐색 표 · 디자인 브리프 · 범위 확장(무역·유통 경계 폐기)": [
+[
+"Redesign expansion committed in advance: success/discard criteria 12~31 · tool verdict §v2 · tool survey table · design brief · scope expansion (trade/distribution boundary dropped)",
+"Korean left"
+]
+],
+"측심 개편 1단계: Jekyll → Astro · 계산기 v2 · 사람별 입구 · 신뢰·출처 대장 · 배포 워크플로": [
+[
+"Cheuksim redesign phase 1: Jekyll → Astro · calculator v2 · entry point per audience · trust/source ledger · deployment workflow",
+"'reorganization', 'entrance' wrong"
+]
+],
+"check_private: 공개가 설계인 식별자 목록(값 하나 · Cloudflare 분석 비컨 · 개편 기준 17) + selftest 두 줄": [
+[
+"check_private: list of identifiers that are public by design (one value · Cloudflare analytics beacon · redesign criterion 17) + two selftest lines",
+"'disclosure is design' garbled"
+]
+],
+"개편 기준 11: 항공화물 축 원천 확인·판정 기준 선커밋(Q1 환적 · Q2 노선 집중 · Q3 수출 방향 교차) — 데이터는 아직 안 봤다": [
+[
+"Redesign criterion 11: air cargo axis source data check · verdict criteria committed in advance (Q1 transshipment · Q2 route concentration · Q3 export direction cross) — data not seen yet",
+"Korean left"
+]
+],
+"히어로 영상 웹판(1080/720·포스터) — media-fetch 워크플로가 받아 다시 누름": [
+[
+"Hero video web version (1080/720 · poster) — fetched and re-compressed by the media-fetch workflow",
+"'pressed again' means re-compressed"
+]
+],
+"히어로 영상 다시 누르기(1600 2.3MB · 960 1.3MB · 포스터 srcset 720w 51KB) · 모바일 가림막·AI 표기 자리 · media-fetch 는 fetch.json 변경에만": [
+[
+"Re-compressed hero video (1600 2.3MB · 960 1.3MB · poster srcset 720w 51KB) · mobile scrim · AI label spot · media-fetch runs only on fetch.json changes",
+"'pressing again' means re-compressing"
+]
+],
+"CI: astro check 가 public/(복사한 maplibre 등)까지 형 검사해 메모리 초과 — src 만 보게": [
+[
+"CI: astro check was type-checking even public/ (copied maplibre etc.) and ran out of memory — check only src",
+"awkward causation, garbled"
+],
+[
+"CI: astro check performs type check up to public/(copied maplibre etc.) causing memory overflow — only look at src",
+"The first translation was right. Correction withdrawn."
+]
+],
+"측심 개편 2단계: 3D 지도 구조판(PMTiles 내장·deck.gl·시간축) + 셀러 물류비 몬테카를로": [
+[
+"Cheuksim redesign phase 2: 3D map structure version (built-in PMTiles · deck.gl · time axis) + seller logistics cost Monte Carlo",
+"'plate' wrong sense"
+]
+],
+"기준 24: 전 지면 바닥글 뉴스레터 구독 = 물류로그 beehiiv(UTM 붙임 · /go/newsletter.html 로 클릭 셈) — 2026-10-12 선장님 지정": [
+[
+"Criterion 24: newsletter subscription in every page footer = logistics log beehiiv (with UTM · clicks counted via /go/newsletter.html) — designated by the Captain 2026-10-12",
+"'counted by clicking' wrong"
+],
+[
+"Criterion 24: newsletter subscription in every page footer = the Mullyolog beehiiv (with UTM · clicks counted via /go/newsletter.html) — designated by the Captain 2026-10-12",
+"물류로그 is the newsletter brand name"
+]
+],
+"A-6: 3D 지도 자리표 — 신항·국제여객부두·공항화물 OSM(ODbL) 중심점 · 남항 개략 유지": [
+[
+"A-6: 3D map placemarks — New Port · International Passenger Terminal · airport cargo OSM (ODbL) centroids · South Port kept approximate",
+"'placeholder' and 'outline' wrong"
+]
+],
+"운영 문서를 공개 지면에서 뺀다 — docs 허용 목록 · 빌드 검사 · 저장소 원문 링크": [
+[
+"Remove operations documents from public pages — docs allowlist · build check · repository source links",
+"'operator documents' wrong sense"
+]
+],
+"옛 PR #20 의 세션 준비 훅(PEP 668) 이식 · 보고서 위젯 시험의 마지막 달을 데이터에서 읽기": [
+[
+"Port the session setup hook from old PR #20 (PEP 668) · report widget test reads the last month from data",
+"'preparation' and order garbled"
+]
+],
+"자동 커밋 워크플로 셋(media-fetch·live-check·places-fetch)에 관문 — 설정 파일이 main 과 다를 때만 · push 전 rebase": [
+[
+"Gate on the three auto-commit workflows (media-fetch·live-check·places-fetch) — only when config file differs from main · rebase before push",
+"'commit workflow set' garbled"
+]
+],
+"Revert \"3D 지도 자리표 후보(OSM · ODbL) — places-fetch 워크플로가 Overpass 에서 찾음\"": [
+[
+"Revert \"3D map placemark candidates (OSM · ODbL) — found in Overpass by the places-fetch workflow\"",
+"'placeholder' wrong"
+]
+],
+"예약 수집 — 응답이 지난번과 같으면 manifest 줄을 안 건드린다(수집 시각만 바뀐 PR 0) (#37)": [
+[
+"Scheduled collection — if the response matches last time, leave manifest lines untouched (0 PRs that only change collection time) (#37)",
+"'changed PR 0' unreadable"
+]
+],
+"측심 정체성 전환 — 정체성 한 장 + 1차 콘텐츠 판정 기준 선커밋 (2026-10-14) (#38)": [
+[
+"Cheuksim identity change — identity one-pager + first content verdict criteria committed in advance (2026-10-14) (#38)",
+"'identity one sheet' unclear"
+]
+],
+"맥주 게임(채찍효과 체험) — 규칙 데이터·엔진·lab 지면·시험 (정체성 전환 정본 §3-1) (#40)": [
+[
+"Beer game (bullwhip effect experience) — rule data · engine · lab page · tests (identity change master text §3-1) (#40)",
+"'authentic text' wrong sense"
+]
+],
+"STATUS 인계 — 맥주 게임 = 측심 세션 몫(1차 #40 머지 · 남은 일) (#39)": [
+[
+"STATUS handover — beer game belongs to the Cheuksim session (first #40 merged · remaining work) (#39)",
+"'session share' wrong sense"
+]
+],
+"디자인 시스템 문서 「해도」 — 방향·이유 · 기준 사이트 8곳별 가져온 것 · 토큰(색 대비 실측) · 쓰지 않을 것": [
+[
+"Design system document \"nautical chart\" — direction · reasons · what was taken from each of 8 reference sites · tokens (measured color contrast) · what not to use",
+"'해도' and 'criterion sites' wrong"
+]
+],
+"시안 지도 — 신호색 점(신항)이 첫 화면 안에 들게 지도 높이를 화면에 맞춤 · 제목 균형 줄바꿈": [
+[
+"Draft map — fit map height to the screen so the signal-color dot (New Port) is within the first screen · balanced title line breaks",
+"신항 is New Port"
+]
+],
+"비교 캡처 — 합성 이미지 풀림을 기다리고 한 번 더 찍기 · 실패한 쌍을 요약에 적기": [
+[
+"Comparison capture — wait for the composited image to settle and shoot once more · list failed pairs in the summary",
+"'unbind' wrong sense"
+],
+[
+"Comparison capture — wait for the composited image to finish decoding and shoot once more · list failed pairs in the summary",
+"풀림 means image decoding, not settling"
+]
+],
+"지도 픽셀 판정 시험 · 맥주 게임 첫 장면을 만지자마자 움직이는 그림으로": [
+[
+"Map pixel verdict test · make the beer game's first scene an image that moves as soon as touched",
+"slightly garbled 'change to'"
+],
+[
+"Map pixel verdict test · change beer game first scene to a moving image as soon as touched",
+"The first translation was right. Correction withdrawn."
+]
+],
+"시안 지도 렌더 수리 — 글자 층이 스타일 전체를 무효로 만들던 것 · 비교 캡처에 WebGL 소프트웨어 인자": [
+[
+"Draft map rendering fix — the text layer had invalidated the whole style · WebGL software flag in comparison capture",
+"unreadable"
+]
+],
+"홈 첫 문장을 숫자에 맞춰 낮춤 · 선 그림에 최고·최저 달 · 비교 캡처에 전체 페이지": [
+[
+"Toned down the home first sentence to match the numbers · highest/lowest months on the line chart · full page in comparison capture",
+"'달' is month, not moon"
+]
+],
+"위임문 — 디자인 「해도」 확정 뒤 확장 순서와 상태(70% 멈춤 대비)": [
+[
+"Delegation note — expansion order and status after the design \"nautical chart\" was finalized (in case of a 70% stop)",
+"'대비' means in case of"
+]
+],
+"지도를 해도처럼 — 등심선(옅게 · 있을 때만) · 테두리 위경도 눈금(분 단위 흑백 막대) · 데이터 숫자를 수심 표기처럼 기울임": [
+[
+"Map styled like a nautical chart — depth contours (faint · only if present) · lat/lon border ticks (black-and-white minute bars) · data numbers italicized like depth soundings",
+"'해도' and depth notation unclear"
+]
+],
+"등심선 다듬기(Chaikin 2회 · 보기용) · 더 고운 격자 후보(ETOPO 2022 15″ · GEBCO_2020 · SRTM15+) · 503 재시도 · 맥주 게임 좁은 화면 그림 높이": [
+[
+"Smoothed depth contours (Chaikin ×2 · display only) · finer grid candidates (ETOPO 2022 15″ · GEBCO_2020 · SRTM15+) · 503 retry · beer game image height on narrow screens",
+"awkward noun chain unreadable"
+],
+[
+"Refine contour lines (Chaikin 2 times · for viewing) · finer grid candidates (ETOPO 2022 15″ · GEBCO_2020 · SRTM15+) · 503 retry · beer game narrow screen image height",
+"The first translation was right. Correction withdrawn."
+]
+],
+"장면 부품 체계 · 콘텐츠 목록 하나 · 해도 홈(스크롤 주홍 선) · 자라는 노트 · 모든 차트에 갱신일·출처·CSV": [
+[
+"Scene component system · single content list · nautical chart home (vermilion scroll line) · growing note · update date · source · CSV on every chart",
+"'해도' is nautical chart"
+]
+],
+"CI Lighthouse — 공개 지면 13 · 1회(작업 시간 40분 안 · 3회 중앙값은 출고 검사가 잰다)": [
+[
+"CI Lighthouse — 13 public pages · 1 run (within 40 min job time · the 3-run median is measured by the release check)",
+"'surface', 'release review' wrong"
+]
+],
+"STATUS 지금 상태(정체성 전환 공개 직전 · 머지 순서) · 작업기록 10-14 밤 경위": [
+[
+"STATUS current state (just before identity change goes public · merge order) · work log, events of the night of 10-14",
+"garbled timing"
+]
+],
+"사고 122(검수 그림 orphan 브랜치에 저장소 사본 커밋 · 정리 커밋으로 처분) · 위임문 마감 갱신(#49 열림 · 남은 것 · 다음 한 걸음)": [
+[
+"Incident 122 (repository copy committed to the review-image orphan branch · resolved with a cleanup commit) · delegation note wrap-up update (#49 open · remaining · next step)",
+"direction reversed; 'deadline' wrong"
+]
+],
+"CI qa 빨강 고침 — astro check ts(5076)(Studio.astro 의 ?? 와 || 에 괄호) · 출고 검사 시험의 lab 판정을 산출물로(CI 는 빌드에만 SOUNDING_LAB=1)": [
+[
+"CI qa red fix — astro check ts(5076) (parentheses around ?? and || in Studio.astro) · release check test judges lab by build output (CI sets SOUNDING_LAB=1 only for build)",
+"lab verdict clause garbled"
+]
+],
+"CI qa 빨강 고침(2) — 따라가기 단계 판정을 스크롤마다 직접(화면 한가운데 줄) · IntersectionObserver 콜백이 느린 CI 에서 늦거나 빠져 단계가 안 넘어갔다 · 라벨 시험은 꼬리표 전환(0.5초)을 최대 3초 기다림 · CPU 6배 감속에서 두 폭 9단계 확인": [
+[
+"CI qa red fix (2) — follow-along step judged directly on each scroll (screen's middle line) · the IntersectionObserver callback was late or missing on slow CI so steps didn't advance · label test waits up to 3s for tag transition (0.5s) · 9 steps checked at two widths with 6x CPU slowdown",
+"steps didn't advance; 'check' garbled"
+]
+],
+"공공누리 확인 워크플로 — 「미확인」 7곳의 공식 제공 화면(공공데이터포털 상세 · 해양수산부 게시판)에서 이용허락범위·공공누리 유형을 읽어 온다(세션은 막힌 호스트 · Actions 에서)": [
+[
+"KOGL check workflow — reads the permission scope · KOGL type from the official provision pages of the 7 \"unconfirmed\" items (Public Data Portal details · Ministry of Oceans and Fisheries board) (the host is blocked for the session · so via Actions)",
+"meaning of blocked host garbled"
+]
+],
+"공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로": [
+[
+"Results of checking official pages for KOGL · permission scope — kogl-check workflow",
+"'screen check' wrong sense"
+],
+[
+"KOGL · usage permission range official screen check results — kogl-check workflow",
+"The first translation was right. Correction withdrawn."
+]
+],
+"LinkedIn 주소(채팅이 선장님 계정에서 확인) — 소개·홈 연락처 버튼 복구(LinkedIn 앞 · 메일 뒤)": [
+[
+"LinkedIn address (confirmed by the chat from the Captain's account) — restored contact buttons on intro · home (LinkedIn first · email after)",
+"'before/after' order garbled"
+]
+],
+"kogl_check — User-Agent 의 긴 줄표가 HTTP 헤더(latin-1)에 안 실려 첫 실행이 전부 실패 · ASCII 로 · 자체 시험에 헤더 검사": [
+[
+"kogl_check — the em dash in User-Agent can't go in an HTTP header (latin-1), so the whole first run failed · switched to ASCII · header check in self-test",
+"'to ASCII' and cause garbled"
+]
+],
+"kogl_check — 데이터 제목 기록 · 검색 후보 중 제목 낱말이 맞는 것만 · 시간 초과 재시도 · 게시판 링크 진단": [
+[
+"kogl_check — record data titles · only search candidates whose title words match · retry on timeout · diagnose board links",
+"reversed head noun"
+]
+],
+"출처 대장 — 「공공누리 미확인」 7곳을 공식 화면으로 확인(kogl-check): 관세청 셋·국토부 물류창고·해양수산부 선박 = 이용허락범위 「제한 없음」 · 공공누리 마크 없음 → 「유형 표시 없음」 · 공컨테이너(서비스 동일성 [미확인])·인천청 게시판(마크 없음) = 「미확인」 유지 · 2·3·4유형 0 · design-lab 캡처 갱신": [
+[
+"Source ledger — the 7 \"KOGL unconfirmed\" items checked on official pages (kogl-check): three Customs Service · MOLIT logistics warehouses · Oceans and Fisheries vessels = permission scope \"no restriction\" · no KOGL mark → \"no type shown\" · empty containers (service identity [unconfirmed]) · Incheon customs office board (no mark) = kept \"unconfirmed\" · types 2·3·4: 0 · design-lab captures updated",
+"'7 sites' wrong; list garbled"
+],
+[
+"Source ledger — the 7 \"KOGL unconfirmed\" items checked on official pages (kogl-check): three Customs Service · MOLIT logistics warehouses · Oceans and Fisheries vessels = permission scope \"no restriction\" · no KOGL mark → \"no type shown\" · empty containers (service identity [unconfirmed]) · Incheon Regional Office of Oceans and Fisheries board (no mark) = kept \"unconfirmed\" · types 2·3·4: 0 · design-lab captures updated",
+"인천청 is the oceans and fisheries office, not customs"
+]
+],
+"하늘 아크 = 인천공항 실측 항공화물(15062056 · 나라별 도착·출발 톤 · 직화물+환적+우편 · 2026년 6월까지) — 관세청 전국 비중 대체 제거(바다는 그대로) · KCCI 수집기(KOBC 누리집 · Actions · 탐색 먼저) · data-v3 에 kcci·iiac 일 · 수동 실행 「only」": [
+[
+"Sky arcs = measured Incheon Airport air cargo (15062056 · arrival/departure tonnes by country · direct + transshipment + mail · through June 2026) — removed the Customs Service national-share substitute (sea unchanged) · KCCI collector (KOBC website · Actions · explore first) · data-v3 kcci·iiac jobs · manual run \"only\"",
+"하늘 is sky; meaning reversed"
+]
+],
+"위임문 현재 정본 덧붙임 — 10/15 선장님 전권 위임(①#52 ②배포 실물 검사 ③입찰 레이더·기업 카드 ④B6·B7·B10 ⑤시연 영상 3) · 끊기면 10/19 04:00 뒤": [
+[
+"Appended to delegation note current master — 10/15 Captain's full delegation (①#52 ②live deployment check ③bid radar · company card ④B6·B7·B10 ⑤3 demo videos) · if cut off, after 10/19 04:00",
+"'distribution' means deployment"
+]
+],
+"KCCI 수집 — 엑셀 내려받기(excel/download.do)에 sDay=2022-11-07 · eDay=오늘 · xls 머리 줄을 탐색에 남김(첫 실행은 sDay 를 놓쳐 기본 4주만)": [
+[
+"KCCI collection — sDay=2022-11-07 · eDay=today in the Excel download (excel/download.do) · log the xls header rows in exploration (first run missed sDay and got only the default 4 weeks)",
+"log/default meaning lost"
+]
+],
+"선커밋: 전권 위임 단계별 성공·폐기 기준(①#52 ②배포 실물 ③입찰 레이더·기업 카드 ④B6·B7·B10 ⑤시연 영상)": [
+[
+"Committed in advance: success/discard criteria per stage of the full delegation (①#52 ②live deployment ③bid radar · company card ④B6·B7·B10 ⑤demo videos)",
+"'distribution physical' wrong"
+]
+],
+"수입원가 파생에 KCCI 운임 파도 칸(마지막 반영 주 · 발표 예정 주와의 차이 · 항로 목록) — KCCI 8주 미만이면 비움": [
+[
+"KCCI freight wave field in import cost derivation (last reflected week · gap from scheduled release week · route list) — blank if KCCI has under 8 weeks",
+"'difference with announcement' unclear"
+],
+[
+"KCCI freight wave column in import cost derivation (last reflected week · difference with scheduled announcement week · route list) — if KCCI is less than 8 weeks, leave empty",
+"The first translation was right. Correction withdrawn."
+]
+],
+"KCCI 수집 — 엑셀 표는 DATE 칸으로 날짜를 읽는다(첫 칸 「번호」에서 찾다 196주 · 항로 13 을 놓쳤다) · 자체 시험": [
+[
+"KCCI collection — read dates from the DATE column of the Excel table (looking in the first \"number\" column had missed 196 weeks · 13 routes) · self-test",
+"meaning reversed; 13 routes missed"
+]
+],
+"data-v3 커밋 일 — 세션 커밋과 파생 파일이 겹치면 봇 쪽으로(-X theirs · #12 커밋 실패)": [
+[
+"data-v3 commit job — if a session commit and derived files collide, the bot side wins (-X theirs · #12 commit failure)",
+"'towards bot side' garbled"
+]
+],
+"③ 공공입찰 레이더 — 나라장터 물류·무역 용역 스냅샷 도구 · 선커밋 규칙 · 출처 대장 pps-bid · data-v3 radar 일": [
+[
+"③ Public bid radar — Nara Jangteo logistics·trade service snapshot tool · advance-committed rules · source ledger pps-bid · data-v3 radar job",
+"'work' should be job"
+]
+],
+"입찰 레이더 — 390 묶음 이름 줄바꿈 없앰": [
+[
+"Bid radar — removed line breaks in bundle names of 390",
+"'390 bundle name' ambiguous"
+],
+[
+"Bid radar — bundle names no longer wrap at 390 width",
+"390 is the viewport width, not an owner"
+]
+],
+"④ B6·B7·B10 — 도구 공유 카드 일곱 · 도구 퍼가기 · 콘텐츠 큐(초안만 · 게시 0)": [
+[
+"④ B6·B7·B10 — seven tool share cards · tool embeds · content queue (drafts only · 0 published)",
+"'퍼가기' is embedding"
+]
+],
+"⑤ 도구 시연 영상 — 녹화(고해상도 스크린샷 · 조작 시각 표지) · Remotion 합성(4.0.530 고정) · reels 워크플로(Actions 렌더 · 산출물)": [
+[
+"⑤ Tool demo videos — recording (high-resolution screenshots · action timestamp markers) · Remotion composition (pinned 4.0.530) · reels workflow (Actions render · artifacts)",
+"'시각' is time, not visual"
+]
+],
+"⑤ 수입원가 녹화 — 3초 답 애니메이션이 이번 주로 돌아온 뒤 자막 표지(자막 숫자 = 화면 숫자 · 검수에서 4초 = 2025-02 주였다)": [
+[
+"⑤ Import cost recording — caption markers after the 3-second-answer animation returns to this week (caption number = screen number · in review, second 4 showed week 2025-02)",
+"sense of timing reversed; 'revenue' wrong"
+]
+],
+"⑤ 녹화 엮기 — fps 필터 대신 출력 -r 30(Remotion 동봉 ffmpeg 에 fps 필터가 없어 Actions 렌더 실패 · 로컬 재현 후 고침)": [
+[
+"⑤ Stitching recordings — output -r 30 instead of the fps filter (Remotion's bundled ffmpeg has no fps filter, so the Actions render failed · fixed after local reproduction)",
+"'weaving' wrong sense"
+]
+],
+"사고 127 — 위성 묘박지 수집이 덜 온 달로 덮어씀(2026-01 프레임 사라짐) → 되돌림 · 못 받은 달은 지난 프레임을 지킨다(carry · selftest 3)": [
+[
+"Incident 127 — a month with incomplete satellite anchorage data overwrote the file (the 2026-01 frame disappeared) → reverted · months not received keep the previous frame (carry · selftest 3)",
+"'collection was less' garbled"
+]
+],
+"사고 127 교훈 — v3 수집의 쓰기 14곳을 셌다: 등시선(출발지 수) · 선박 밀도(배 있는 칸 절반)에 「지난 것보다 나쁘면 안 쓴다」": [
+[
+"Incident 127 lesson — counted 14 writes in v3 collection: added \"don't write if worse than last\" to isochrone (number of origins) · ship density (half the cells with ships)",
+"meaning of rule lost"
+]
+],
+"STATUS — 전권 위임 ①③④⑤ 끝 · PR 쌓기 #52~#55 · 남은 것 ② 배포 실물 검사": [
+[
+"STATUS — full delegation ①③④⑤ done · stacked PRs #52~#55 · remaining ② live deployment check",
+"'deployment physical inspection' wrong"
+]
+],
+"PortWatch — 한 항만 질의가 실패해도 나머지는 새 자료로 · 못 받은 항만만 지난 자료(carried) · 맥박 지면에 「○까지」": [
+[
+"PortWatch — if one port query fails, the rest use new data · only ports not received keep previous data (carried) · \"through ○\" on the pulse page",
+"'Pulse ground' wrong sense"
+]
+],
+"기록 — 채팅 검수 #49 ② 닫기 경위(작업기록) · STATUS 남은 손 · 위임문 갱신 4": [
+[
+"Record — how chat review #49 ② was closed (work log) · STATUS remaining hands-on items · delegation note update 4",
+"'mandate' and 'hand' wrong"
+]
+],
+"채팅 검수 — 수요예측 실험실 해도화(상자 0 · 첫 화면 = 실제 선 + 예측 점선 3개월 · 신뢰 꼬리 · 원장 CSV) · 선박 리플레이 인천 주홍 맨 앞·부산 회색 대비선·1440 첫 화면 안 · 갱신일 줄바꿈 고침(inline-flex) · 보고서 차트 상자·눈금 잘림·표 숫자 쪼개짐 · 눈 검사 시험(주 계열 가시 · 잘린 글자 · 상자) · 숫자 검사 범위를 바닥글 앞까지": [
+[
+"Chat review — nautical-chart styling of demand forecasting lab (0 boxes · first screen = actual line + 3-month dotted forecast · confidence tail · ledger CSV) · ship replay: Incheon vermilion in front · Busan gray contrast line · within 1440 first screen · fixed update date line break (inline-flex) · report chart boxes · clipped ticks · split table numbers · eye-check tests (main series visible · clipped text · boxes) · number check scope up to before the footer",
+"'not in' reverses; 해도화 garbled"
+]
+],
+"기록 — 채팅 검수(design-lab #13 눈 검사) 닫기 경위(작업기록) · 위임문 갱신 5": [
+[
+"Record — how the chat review (design-lab #13 eye check) was closed (work log) · delegation note update 5",
+"'mandate' wrong"
+],
+[
+"Record — Chat review(design-lab #13 eye inspection) Closing circumstances(work record) · Mandate update 5",
+"The first translation was right. Correction withdrawn."
+]
+],
+"선장님 판정(10/14 「동적·목적」) A·B·C 1차 — 홈 첫 화면 = 살아 있는 인천 물류 지도(기울인 원근 캔버스 · 교역국 항로·항공 아크 → 인천항·인천공항 → 수도권 창고 · 점 빈도 = 관세청 항구·공항별 월 수출입액 · 숫자가 돈다 · 끌면 돌고 누르면 관문 숫자 · 정지 해도 먼저 · 좁은 화면은 만진 뒤) · 첫 문장 = 한국 수입의 46.4%가 인천으로 · 같이 푸는 질문 일곱 · 모든 지면 끝 연락 꼬리 · 소개 이력서급(학업·자격·기고·만든 것) · 맥주 게임 직접 해 보기(공급망 띠 · 빠른 주문 · 내 점수 vs 논문 습관 · 공유 카드) · 공급망 따라가기 = 스크롤 지도 여행(카메라가 상자를 따라 난다) · 파생: flows_derive.py · world_land.py(Natural Earth 1:50m · world-atlas 2.0.2 고정)": [
+[
+"Captain's verdict (10/14 \"dynamic · purpose\") A·B·C 1st pass — home first screen = living Incheon logistics map (tilted perspective canvas · trade partner sea/air arcs → Incheon Port·Incheon Airport → capital-region warehouses · dot frequency = Customs monthly import/export value by port·airport · numbers roll · drag to rotate, tap for gateway figures · still chart first · on narrow screens, after touch) · first sentence = 46.4% of Korea's imports come into Incheon · seven questions to solve together · contact tail on every page · résumé-level introduction (education · certificates · contributions · things made) · play the beer game yourself (supply chain strip · quick order · my score vs the paper's habit · share card) · follow the supply chain = scroll map journey (camera flies after the box) · derivation: flows_derive.py · world_land.py (Natural Earth 1:50m · world-atlas 2.0.2 pinned)",
+"'stop even if Haedo' nonsense"
+]
+],
+"A·B·C 다듬기 — 따라가기 이름표 가장자리 붙잡기 · 맥주 게임 「직접 해 보기」 단추를 막대 아래로(390 첫 화면 막대) · 느린 기기 한 걸음 상한 0.25초 · 홈 시험(달 넘김 결정적) · 출처 대장 Natural Earth 행 · 녹화기(홈 둘러보기·맥주 게임 한 판·지도 여행 · GIF) · 기록(STATUS · 작업기록 · 위임문)": [
+[
+"A·B·C polish — keep follow-along labels pinned at edges · beer game \"play it yourself\" button below the bar (390 first-screen bar) · 0.25s step cap on slow devices · home test (deterministic month change) · source ledger Natural Earth row · recorder (home tour · one beer game round · map journey · GIF) · records (STATUS · work log · delegation note)",
+"'달' is month; deterministic"
+]
+],
+"Cloudflare 분석 비콘 — 채팅이 준 코드로 site.ts CF_BEACON 한 줄 채움(#49 ② 채팅 몫) · 출고 검사 ② = 비콘 하나만 허용(지면마다 많아야 한 번 · 모양 고정 · 그 밖 바깥 자원 0 — 일부러 넣은 외부 스크립트로 실패 확인) · 외부 요청 시험 둘(ds · share)도 비콘만 빼고 센다": [
+[
+"Cloudflare analytics beacon — filled the one CF_BEACON line in site.ts with the code the chat gave (chat's share of #49 ②) · release check ② = allow only the beacon (at most once per page · fixed form · 0 other outside resources — failure confirmed with a deliberately added external script) · two external-request tests (ds · share) also count everything but the beacon",
+"last clause garbled"
+]
+],
+"홈 지도 — 지난 열두 달만 돈다(마지막 달 → 열한 달 전 · 오래된 달로 건너뛰지 않게) · 녹화기 GIF 구간·8fps · Cloudflare 비콘은 세지 않음 · design-lab 다시 돌림": [
+[
+"Home map — cycles only the last twelve months (last month → eleven months ago · so it doesn't jump to old months) · recorder GIF segment · 8fps · Cloudflare beacon not counted · design-lab rerun",
+"loops; 'to prevent' reads odd"
+]
+],
+"기록 — #50(살아 있는 사이트) 열림 · Cloudflare 비콘 채움 · STATUS · 위임문 갱신 2": [
+[
+"Record — #50 (living site) opened · Cloudflare beacon filled · STATUS · delegation note update 2",
+"'mandate' wrong"
+],
+[
+"Record — #50 (Living site) Open · Fill Cloudflare beacon · STATUS · Mandate update 2",
+"The first translation was right. Correction withdrawn."
+]
+],
+"선장님 최종 위임 정본을 위임문 맨 위 「현재 정본」으로(진행판 포함) · 커넥터스 기고 주소·제목(profile.json writing[0] · 소개·홈 링크)": [
+[
+"Captain's final delegation master text put as \"current master\" at the top of the delegation note (with progress board) · Connectors article URL · title (profile.json writing[0] · links on introduction · home)",
+"'progress version', 'mandate' wrong"
+]
+],
+"판정 v3(데이터 가공 층) — rasterio·osmium·duckdb·scipy·numpy·pillow 고정판(14일 규칙 · pip-audit 0 · 실행 증명 5/5) · OSRM/Valhalla 대신 자체 그래프 탐색(이유 기록) · 출처 대장 선커밋 7(PortWatch·세계은행 밀도·Sentinel-2·인천공항 2·관세환율·KCCI) · 실무 도구 판정 기준 선커밋(실무 질문 9 · 남김 7 · 보류 1 · 뺌 1 · 완료 기준 9 · 원천별 미리 정한 판정)": [
+[
+"Verdict v3 (data processing layer) — pinned rasterio·osmium·duckdb·scipy·numpy·pillow (14-day rule · pip-audit 0 · execution proof 5/5) · own graph search instead of OSRM/Valhalla (reason recorded) · 7 source ledger entries committed in advance (PortWatch·World Bank density·Sentinel-2·2 Incheon Airport·customs exchange rate·KCCI) · practical tool verdict criteria committed in advance (9 practical questions · 7 kept · 1 held · 1 dropped · 9 completion criteria · per-source predetermined verdicts)",
+"'left 7' wrong: 7 kept"
+]
+],
+"data-v3 수집 워크플로 — PortWatch(서비스 주소 검색 · 인천·부산·평택 일별 · 초크포인트 · 인천 품질 판정) · 세계은행 선박 밀도(카탈로그 목록에서 zip · 서해 창만 rasterio · 0.025° 로그 눈금) · OSM 수도권 등시선(osmium · 자유 흐름 속도 · scipy 다익스트라 · 0.01° 도착 분) · 공공데이터포털(새 API 주소·요청 변수 찾기 · 시도별 품목별 인천 연도 이력) · 약관 원문 대조 · 키 원문 산출물 검사 · 예약 갱신": [
+[
+"data-v3 collection workflow — PortWatch (service address search · daily Incheon·Busan·Pyeongtaek · chokepoints · Incheon quality verdict) · World Bank ship density (zip from catalog list · rasterio on West Sea window only · 0.025° log scale) · OSM capital-region isochrones (osmium · free-flow speeds · scipy Dijkstra · 0.01° arrival minutes) · Public Data Portal (find new API addresses and request parameters · Incheon yearly history by province and item) · terms checked against originals · check artifacts for raw keys · scheduled refresh",
+"'reservation update' means scheduled refresh"
+]
+],
+"data-v3 고침 — PortWatch 검색 결과 해석(빈 properties) · 보조 후보 주소 · 밀도 zip 보조 후보 · 큰 파일은 디스크로 바로(curl) · 일 실패가 초록으로 보이지 않게(pipefail) · 트리맵 레이스 파생(race_derive.py · 자체 시험 2/2)": [
+[
+"data-v3 fix — parsing of PortWatch search results (empty properties) · fallback candidate addresses · fallback density zip · large files straight to disk (curl) · job failures no longer show green (pipefail) · treemap race derivation (race_derive.py · self-test 2/2)",
+"'prevent...not appearing green' inverts meaning"
+]
+],
+"홈 지도 시험 — 비행도 지도 시계를 앞당겨 판정(QA 116: CI 장면 간격 2초+ 로 25초 대기도 부족)": [
+[
+"Home map test — flight also judged by advancing the map clock (QA 116: with CI scene gaps of 2s+, even a 25s wait was not enough)",
+"unreadable"
+]
+],
+"채팅 검수(#51 판정 캡처) — 트리맵: 재생이 최신 온전한 해(2025)에서 멈춘다 · 묘박지: 큰 숫자 = 최신의 맑은 날 고정(넘겨 보기·구름 많은 날은 사진과 작은 줄만) · 시험 2": [
+[
+"Chat review (#51 verdict captures) — treemap: playback stops at the latest complete year (2025) · anchorage: big number fixed to the latest clear day (browsing other or cloudy days shows only photo and small line) · 2 tests",
+"meaning garbled"
+]
+],
+"홈 지도 시험 — 화면 캡처 대신 캔버스 픽셀 직접 읽기 + 지도 시계 손으로 한 걸음(QA 118: CI 합성기가 20초 넘게 장면을 못 내 영역 캡처도 시간 초과) · 4병렬 반복 8/8": [
+[
+"Home map test — read canvas pixels directly instead of screen capture + step the map clock manually once (QA 118: CI compositor produced no frame for over 20s so even region capture timed out) · 4 parallel repeats 8/8",
+"'frame' meaning garbled"
+]
+],
+"선커밋: 출처 대장 — KCCI(공공데이터포털 15131881 · 제한 없음) · 인천공항 항공사별 노선별 운송실적(15062056 · 제한 없음) · 인천공항 API 두 개는 대체(데이터 반영 전) · 위임문 다음 한 걸음": [
+[
+"Committed in advance: source ledger — KCCI (Public Data Portal 15131881 · no restriction) · Incheon Airport transport results by airline and route (15062056 · no restriction) · two Incheon Airport APIs replaced (before data was reflected) · delegation note next step",
+"'are replacements' reverses meaning"
+]
+],
+"1차 콘텐츠 — 공급망 따라가기(HS 85 · 7구간) · AI 운영실 1쪽 · 해도 부품 · 출처 대장 원천 4": [
+[
+"First content — follow the supply chain (HS 85 · 7 sections) · AI operations room, 1 page · nautical chart parts · 4 source ledger sources",
+"'운영실' is operations room, not operator"
+]
+],
+"선박 입출항 월 집계 수집(2015-01~ · 전 항만·선종) · 확인 워크플로 걷음 · AI 운영실 집계 스크립트": [
+[
+"Ship arrival/departure monthly aggregate collection (2015-01~ · all ports/ship types) · removed check workflow · AI operations room aggregation script",
+"'AI operator' wrong"
+]
+],
+"공개 전환 작업 중 — 해도 전면 · 경로 이동 · 실명 자리(profile.json) · 판매 동선 끄기(미완 · 시험 전)": [
+[
+"Public switch in progress — nautical chart across the board · route moves · real-name slot (profile.json) · turning off the sales flow (unfinished · untested)",
+"'full view', 'movement' wrong"
+]
+],
+"선박 리플레이 숫자 — vessel_replay.json(2015-01~2026-08 · 원천 12,867행) · 시험(원천 대조·막대·재생·반대 지표) · 자동 갱신 없음을 지면에 적음": [
+[
+"Ship replay numbers — vessel_replay.json (2015-01~2026-08 · 12,867 source rows) · tests (source comparison · bars · playback · counter-indicators) · stated on page that there is no auto update",
+"'opposite indicators' wrong"
+]
+],
+"공개 전환 — 구조 넷(지도·시뮬레이션·노트·소개) 공개 경로 · 소개 실명(profile.json) · 연락처(LinkedIn 앞·메일은 누를 때 조립) · 반대 지표(지도·노트·AI 운영실) · 옛 주소 돌려보내기(/reports/ · /tools/ · /for/* · /go/kmong-*) · 공개 CSV 통합 · 시험 새 경로(148 통과)": [
+[
+"Public switch — the four structures (map · simulation · notes · introduction) on public routes · real name on introduction (profile.json) · contact (LinkedIn first · email assembled on click) · counter-indicators (map · notes · AI operations room) · redirect old addresses (/reports/ · /tools/ · /for/* · /go/kmong-*) · unified public CSV · tests on new routes (148 passed)",
+"'structure net' means four structures"
+]
+],
+"출고 검사 — 라벨 겹침 0(배치기 · 지시선 · 모든 면×두 폭 시험) · 그림 속 글자 명암비 4.5:1(글자용 짝 색 · 시험) · 지도 정지 해도 먼저 · 글꼴은 첫 그림 뒤 · 출처 줄 공공누리 · 출고 검사 시험(링크·외부 자원·개인정보·AI 표기·고지·자산) · Lighthouse 3회 중앙값": [
+[
+"Release check — 0 label overlaps (placer · leader lines · tested on all pages × two widths) · 4.5:1 contrast for text in graphics (paired text color · test) · still map chart first · fonts after first image · KOGL in source line · release check tests (links · external resources · personal info · AI label · notices · assets) · Lighthouse 3-run median",
+"'guide line', 'all sides' wrong"
+]
+],
+"위임문 갱신 — 공개 전환 단계 2(끝난 것·남은 것·다음 한 걸음)": [
+[
+"Delegation note update — public switch stage 2 (done · remaining · next step)",
+"'mandate' wrong"
+],
+[
+"Mandate update — public transition stage 2 (finished · remaining · next step)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"채팅 검수 ③ — design-lab 녹화를 공개 주소로 · 면 6(따라가기·선박 더함) · 영상마다 중간 프레임 2장(35%·65%) · 공개 지면 전체 페이지(두 폭) · 소개 여백 정리 · 화면 밖 점은 가장자리 표지(서울 →) · 바닥글 content-visibility 걷음(전체 캡처에서 비어 찍힘)": [
+[
+"Chat review ③ — design-lab recordings moved to public addresses · 6 pages (added follow-along and ships) · 2 mid frames per video (35%·65%) · full public pages (two widths) · tidied introduction margins · off-screen points marked at edge (Seoul →) · removed footer content-visibility (it captured blank in full-page shots)",
+"direction and 'page 6' wrong"
+]
+],
+"기록 — 정체성 전환 문면을 CLAUDE.md·README·about.md 같은 커밋으로(사고 108): 한 줄 정의 · 실명은 profile.json 한 곳 · AI 표기 「AI 정리 · 실명 검수」 · 수요예측 실험실은 「전망하지 않는다」의 예외(실험) · 옛 셀러 도구 = 메뉴에서 뺌·주소 유지 · STATUS 장치 목록 forecast_teu.py(check_counts 일치)": [
+[
+"Record — identity change wording in the same commit for CLAUDE.md·README·about.md (incident 108): one-line definition · real name only in profile.json · AI label \"AI-organized · reviewed under real name\" · demand forecasting lab is an (experimental) exception to \"does not forecast\" · old seller tools = off the menu, addresses kept · STATUS device list forecast_teu.py (check_counts matches)",
+"'as commits like' wrong"
+]
+],
+"등시선 — 수도권 18개 도시 도착 분을 출발지마다 함께(표로 낸다)": [
+[
+"Isochrones — include arrival minutes for 18 capital-region cities per origin (shown as a table)",
+"'arrival portions' wrong: minutes"
+]
+],
+"data-v3 — 결과를 저장소 기준 tar 로 넘김(첫 실행은 산출물 경로 기준이 data/ 라 커밋이 비었다) · 위성 묘박지 일(Sentinel-2 L2A · 52SBG · 달마다 가장 맑은 장면 · 먼바다 상자 배 어림 · 구름 3% 넘으면 신뢰 낮음) · 트리맵 파생을 apis 일 뒤에 · media README 에 Copernicus 표기": [
+[
+"data-v3 — hand over results as a repository-rooted tar (first run's artifact paths were rooted at data/, so the commit was empty) · satellite anchorage job (Sentinel-2 L2A · 52SBG · clearest scene each month · rough ship count in offshore box · low confidence over 3% cloud) · treemap derivation after apis job · Copernicus credit in media README",
+"'day' should be job; garbled"
+]
+],
+"data-v3 2회차 손질 — PortWatch 항만별·2024년 이후로 물음(첫 실행은 6000행에서 끊겨 최근이 비었다) · 맥박 파생(평소 = 선커밋 §4) · 등시선 출발지 규칙(정류장·충전소·부천 빼기)·속도를 선커밋 §3 에 맞춤 · 공공데이터포털: 빈 해 재시도·덮어쓰기 금지·탐색은 --probe 때만·관세환율 주간 · HS 2단위 짧은 이름 · 품목 실적 11해와 API 탐색(이 세션에서 받음)": [
+[
+"data-v3 2nd round fixes — query PortWatch per port and from 2024 (first run cut off at 6000 rows, leaving recent data empty) · pulse derivation (normal = advance commit §4) · isochrone origin rules (exclude bus stops · charging stations · Bucheon) and speeds matched to advance commit §3 · Public Data Portal: retry empty years · no overwrite · explore only with --probe · weekly customs exchange rate · short HS 2-digit names · 11 years of item results and API exploration (received in this session)",
+"'empty seas' is empty years"
+]
+],
+"실무 도구 1차 지면 넷 + 수입원가 계산기 — 메뉴 「도구」 · 도구 꼴(ToolShell: 질문 → 3초 답 → 조작 → 원문·CSV·갱신일 → 자문 아님)": [
+[
+"First four practical tool pages + import cost calculator — \"Tools\" menu · tool format (ToolShell: question → 3s answer → controls → original · CSV · update date → not advice)",
+"'surface net' means four pages"
+]
+],
+"초크포인트 충격(2차) — 길목 통항(PortWatch 주 평균) × 그 길을 지나는 나라와의 교역(관세청 국가별 · 전국 12달) · 단순 비례 가정 조작 · 인천 관문 몫 병기": [
+[
+"Chokepoint shock (2nd) — chokepoint transits (PortWatch weekly average) × trade with countries passing through (Customs by country · nationwide 12 months) · simple proportional assumption control · Incheon gateway share shown alongside",
+"'passage transit', 'path' garbled"
+]
+],
+"기록 — 위임문 진행판(도구 여섯 · data-v3 · 선장님 손 · design-lab #15 원인) · STATUS 지금 참인 것 · 작업기록 · 사고 123~125 · 녹화에 도구 여섯·전체 캡처 90초 재시도 · forecast_teu 콘솔 전문 · 세션 지시문 기준선(ui-ux-pro-max · CLAUDE.md 정체성 전환 문면 — 둘 다 머지된 커밋)": [
+[
+"Record — delegation note progress board (six tools · data-v3 · Captain's to-dos · design-lab #15 cause) · STATUS what is true now · work log · incidents 123~125 · six tools in recording and 90s retry of full capture · full forecast_teu console output · session instruction baseline (ui-ux-pro-max · CLAUDE.md identity change wording — both merged commits)",
+"retry clause garbled"
+]
+],
+"PortWatch 수집 — 쪽마다 재시도 · 덜 오면 덮어쓰지 않음(data-v3 #8 이 부산 0행으로 덮었다 · 사고 126) · 온전한 파일(6c30ec2)로 되돌리고 맥박 다시 파생 · 초크포인트 2023 기준 반영(#8) · design-lab 40분": [
+[
+"PortWatch collection — retry per page · don't overwrite if less arrives (data-v3 #8 overwrote Busan with 0 rows · incident 126) · restored intact file (6c30ec2) and re-derived pulse · applied chokepoint 2023 baseline (#8) · design-lab 40 min",
+"'if less arrives do not' unclear"
+],
+[
+"PortWatch collection — retry per page · if less arrives do not overwrite (data-v3 #8 overwrote Busan with 0 rows · incident 126) · revert to intact file (6c30ec2) and re-derive pulse · reflect Chokepoint 2023 criterion (#8) · design-lab 40 min",
+"The first translation was right. Correction withdrawn."
+]
+],
+"그래프 눈금을 SVG 밖 HTML 로(390 에서 찌그러졌다 · 수입원가·초크포인트) · 초크포인트 나라 이름 칸 넓힘": [
+[
+"Moved chart ticks to HTML outside the SVG (they were squashed at 390 · import cost · chokepoint) · widened chokepoint country name column",
+"'from 390' means at width 390"
+]
+],
+"인천공항 파일 — 데이터 상세 화면이 안 열리면 지난 파일 번호로 바로 받는다 · 원천에 닿지 못하면 경고만(반기 자료 · 지난 파일 유지)": [
+[
+"Incheon Airport file — if the data detail page doesn't open, download by the previous file number · if the source is unreachable, warn only (semi-annual data · keep previous file)",
+"'receive immediately' garbled"
+]
+],
+"콘텐츠 큐 — 기준일이 아니라 사실 묶음의 지문으로 다시 쓸지 정한다(같은 날 입찰 레이더 스냅샷이 바뀌어 낡은 숫자 초안이 남음 · QA content-queue.spec 빨강)": [
+[
+"Content queue — decide rewrites by a fingerprint of the fact bundle, not the base date (bid radar snapshot changed the same day, leaving a draft with stale numbers · QA content-queue.spec red)",
+"'leaving old number draft' garbled"
+]
+],
+"따라가기 라벨 시험 — 단계 고르기·지도 한 걸음을 시험이 직접 부른다(QA 142·147: 스크롤 뒤 단계 번호 5초 초과 · 꼬리표 자리 안 잡힘)": [
+[
+"Follow-along label test — the test calls step selection and one map step directly (QA 142·147: step number after scroll took over 5s · label positions not settled)",
+"'test directly calls' garbled"
+]
+],
+"따라가기 라벨 시험 — 동작 줄이기로 연다(QA 155: 1440 지도 루프가 CI 주 스레드를 막아 확인 자체가 안 돌아옴) · 보이는 꼬리표 합계 > 5": [
+[
+"Follow-along label test — open with reduced motion (QA 155: the 1440 map loop blocks the CI main thread so the check never returns) · visible labels total > 5",
+"'action reduction' means reduced motion"
+]
+],
+"PortWatch — 인천까지 못 받은 원천 장애는 경고(지난 파일 유지 · 지면은 ○ 기준으로 날짜를 밝힘) · 거꾸로 간 자료만 빨강": [
+[
+"PortWatch — a source outage that fails up to Incheon is a warning (keep previous file · page states the date as of ○) · only data that goes backward is red",
+"'not received up to' unclear"
+],
+[
+"PortWatch — a source outage where even Incheon could not be fetched is only a warning (keep previous file · page states the date as of ○) · only data that goes backward is red",
+"Means even Incheon failed to arrive"
+]
+],
+"⑤ 영상 채팅 검수 — 자막 불투명·0.13초 통째 전환 · 조작 영역 1.6~2배 따라가기 카메라 · 자막은 초점 반대편 · 시험(자막 대비 ≥4.5:1 · 핵심 숫자 글자 높이 ≥40px)": [
+[
+"⑤ Video chat review — opaque captions switching whole in 0.13s · camera follows the control area at 1.6~2x · captions on the side opposite the focus · tests (caption contrast ≥4.5:1 · key number glyph height ≥40px)",
+"'opacity' means opaque"
+]
+],
+"입찰 레이더 — 원천 시간 초과는 경고 · 지난 파일 유지(빨강은 데이터 결함만)": [
+[
+"Bid radar — source timeout is a warning · keep previous file (red only for data defects)",
+"'time timeout' garbled"
+],
+[
+"Bid radar — source time timeout is a warning · maintain previous file (red is only data defect)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"콘텐츠 큐 — 수입원가 초안 숫자 갱신(세액 10원 미만 버림 반영 · −592,600원)": [
+[
+"Content queue — updated import cost draft numbers (reflects truncating tax amounts below 10 KRW · −592,600 KRW)",
+"rounding down below 10 KRW garbled"
+],
+[
+"Content Queue — Update import cost draft numbers (reflecting rounding down tax amounts under 10 KRW · −592,600 KRW)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"P1 ① 등시선 — 시간대 배율(카카오 내비 대조 중앙값 보정 · reach_slots.json) · 상하차·준비 분 · 화물차 판(고속도로 80km/h · OSM hgv=no 제외 · osm_iso 가 두 판 계산) · ITS 오픈 API 키 신청서 초안 · 시험 [skip ci]": [
+[
+"P1 ① isochrones — time-of-day multipliers (median correction against Kakao Navi · reach_slots.json) · loading/unloading · preparation minutes · truck version (expressway 80km/h · exclude OSM hgv=no · osm_iso computes both versions) · ITS Open API key application draft · tests [skip ci]",
+"'판' is version, not judgment"
+]
+],
+"인계 — P1 ⑤·②·① 진행 · 선장님 손(ITS 키 · 관세사 표본 3건)": [
+[
+"Handover — P1 ⑤·②·① in progress · Captain's to-dos (ITS key · 3 customs broker samples)",
+"'Captain's hand' means the Captain's to-dos"
+]
+],
+"관세율표 탐색기 — 첫 실행이 포털 지연으로 15분 한도에서 결과 0 → 전체 8분 상한 · 요청마다 25초·재시도 1 · 중간 저장 · 실패해도 결과 커밋": [
+[
+"Tariff schedule explorer — first run got 0 results at the 15-minute limit due to portal delays → 8-minute overall cap · 25s per request · 1 retry · intermediate saves · commit results even on failure",
+"'result 0 from limit' garbled"
+]
+],
+"QA 224 고침(P0 자동 재생 탓) — 지도: maplibre 가 다 그리기 전 지도 이름표·눈금 숨김(해도 그림과 겹침) · 눈 검사는 동작 줄이기로(선박 리플레이가 첫 달부터 다시 돈다) · 따라가기 자동 미리보기 벽시계(느린 CI 에서 단계가 늦게 넘어감)": [
+[
+"QA 224 fix (caused by P0 autoplay) — map: hide map labels and ticks until maplibre finishes drawing (they overlapped the chart drawing) · eye check runs with reduced motion (ship replay restarts from the first month) · follow-along auto preview on wall clock (steps advanced late on slow CI)",
+"'reducing operations' means reduced motion"
+]
+],
+"P1 ① 등시선 — 화물차 판 시험(cities_truck)": [
+[
+"P1 ① isochrones — truck version tests (cities_truck)",
+"'판' is version, not judgment"
+]
+],
+"관세율표 받기 1단계 — 15051179 파일을 받아 열 이름·표본·세율 구분 빈도만 적는다(해석기는 열을 본 뒤)": [
+[
+"Fetching tariff schedule, step 1 — download file 15051179 and record only column names · samples · frequency of rate categories (parser comes after seeing columns)",
+"parser order garbled"
+]
+],
+"작업기록·STATUS — 10/15 저녁 개편 진행(P0 끝 · P1 ⑤②①③ · P2 · ④ 진단 중)": [
+[
+"Work log · STATUS — 10/15 evening redesign progress (P0 done · P1 ⑤②①③ · P2 · ④ diagnosing)",
+"'reorganization' means redesign"
+]
+],
+"S1 기준값 확정(진단 근거) — 배경 대비 10dB · 절대 −4dB · 한 궤도만(시각이 다르면 척수가 뛴다) · 기준이 바뀌면 지난 장면 다시 셈": [
+[
+"S1 thresholds fixed (diagnostic basis) — 10dB against background · absolute −4dB · one orbit only (ship counts jump if acquisition times differ) · recount past scenes if thresholds change",
+"'spinal cord', 'vision' totally wrong"
+]
+],
+"묘박지 「한계」 — 레이더 한 궤도 · 절대 밝기 기준 표기": [
+[
+"Anchorage \"limitations\" — notes single radar orbit · absolute brightness threshold",
+"'limit radar one orbit' garbled"
+]
+],
+"묘박지 시험 — 확대·크로스페이드·슬라이더·레이더 배 원": [
+[
+"Anchorage test — zoom · crossfade · slider · radar ship circles",
+"'circle' should be plural"
+],
+[
+"Anchorage test — zoom · crossfade · slider · radar ship circle",
+"The first translation was right. Correction withdrawn."
+]
+],
+"인계 정본 — ④ #66 열림 · 개편 전부 PR · 미리보기 7판": [
+[
+"Handover master — ④ #66 opened · whole redesign in PRs · 7 previews",
+"'7th preview' wrong: seven"
+],
+[
+"Handover master — ④ #66 opened · whole redesign in PRs · preview version 7",
+"N판 is likely version number, not count (ambiguous)"
+]
+],
+"QA 247 고침 — 홈 숫자판 범례 폭 상한(밀도 문구가 붙으면 단추 줄 앞까지 늘어나 CI 글꼴에서 겹쳤다)": [
+[
+"QA 247 fix — cap width of home number panel legend (with density text it stretched to the button row and overlapped in CI fonts)",
+"'number plate' wrong sense"
+]
+],
+"QA 251 고침 — 등시선 자료형에 화물차 판(cities_truck · b64_truck) 필드(astro check 오류 1)": [
+[
+"QA 251 fix — truck version fields (cities_truck · b64_truck) in isochrone data type (1 astro check error)",
+"'truck plate' wrong"
+]
+],
+"QA 249 고침 — 따라가기 자동 미리보기 단계 시계를 그리기(rAF)와 떼어 0.25초마다 센다(CI 에서 장면이 굶어 30초 넘게 안 넘어감)": [
+[
+"QA 249 fix — follow-along auto preview step clock separated from drawing (rAF), counts every 0.25s (frames starved on CI, not advancing for over 30s)",
+"'did not pass' wrong"
+]
+],
+"작업기록 — 개편 PR QA 빨강 넷 고침 경위": [
+[
+"Work log — how the four red QA results on redesign PRs were fixed",
+"'four reds in PR QA' unclear"
+]
+],
+"히어로 겹침 고침 — 글 블록이 남기는 숫자판 자리(--live-hud)를 실제 높이로(범례가 두 줄로 꺾이면 고정 168px 을 넘어 연락 단추와 겹쳤다 · hero.spec)": [
+[
+"Hero overlap fix — number panel space left by the text block (--live-hud) set to actual height (when the legend wrapped to two lines it exceeded the fixed 168px and overlapped the contact button · hero.spec)",
+"'number plate' wrong sense"
+]
+],
+"인계 갱신 — 기업 카드 미달(3,206곳 중 인천·물류 1곳 < 5 · 싣지 않음 · PR 없음) · hero 시험 CI 고침 커밋 · 선장님 손 = 머지 13개": [
+[
+"Handover update — company cards below bar (1 Incheon/logistics out of 3,206 < 5 · not published · no PR) · hero test CI fix commit · Captain's to-do = 13 merges",
+"'shortage', 'locations' wrong"
+]
+],
+"따라가기 시험 — #52 에서 고친 CI 대응(단계 고르기 손잡이 __followPick · 동작 줄이기 · 보이는 꼬리표 > 5)을 #50 으로 옮김(QA 192 빨강 = 같은 원인 · 판정 그대로)": [
+[
+"Follow-along test — ported the CI fix made in #52 (step selection handle __followPick · reduced motion · visible labels > 5) to #50 (QA 192 red = same cause · verdict unchanged)",
+"'follow-up test' wrong; source garbled"
+]
+],
+"인계 — 채팅 최종 검수 셋(원가/납부 합계 · 레이더 제목 줄바꿈 · 빼는 말 선거물품)을 다음 한 걸음 1-1 로 · 기업 카드 후보안(외감 범위)은 판정만": [
+[
+"Handover — three final chat review items (cost/payment total · radar title line break · excluded word election goods) as next step 1-1 · corporate card proposal (external-audit scope) judged only",
+"'final review set' garbled"
+]
+],
+"채팅 최종 검수 셋 — ① 수입원가: 「합계(원가)」 → 「납부 합계(관세·부가세 포함)」 + 「원가(부가세 제외)」 · 큰 숫자·카드·초안·영상 자막의 원가 = 부가세 제외(사업자 매입세액 공제) · 한계 칸 한 줄 ② 도구 제목 가운뎃점이 줄머리에 오지 않게(낱말 잇개 · 시험 5폭×7도구) ③ 입찰 레이더 빼는 말 「선거물품」(바꿈 셋째 · 35 → 29건)": [
+[
+"Three final chat review items — ① import cost: \"Total (cost)\" → \"Total payable (incl. duty/VAT)\" + \"Cost (excl. VAT)\" · cost in big numbers · cards · drafts · video captions = excl. VAT (business input tax deduction) · one line in limitations field ② tool titles never start a line with a middle dot (word joiner · test 5 widths × 7 tools) ③ bid radar excluded word \"election goods\" (third change · 35 → 29)",
+"input tax deduction; 'change third' garbled"
+]
+],
+"인계 — 머지 순서에 #57(채팅 최종 검수 셋) · 선장님 손 머지 14개 · 수입원가 영상은 #57 새 렌더로만": [
+[
+"Handover — #57 (three final chat review items) added to merge order · Captain has 14 merges to do · import cost video only with #57's new render",
+"'Captain's hand' garbled"
+]
+],
+"인계 — 공개 전 개편(선장님 판정)을 다음 한 걸음 맨 앞에 · #49 이후 머지 보류": [
+[
+"Handover — pre-launch redesign (Captain's verdict) put at the front of next steps · merges after #49 on hold",
+"'reorganization' means redesign"
+]
+],
+"선커밋 — 공개 전 개편(10/15 선장님 판정): P0 자동 재생·수도권 첫 화면·물류 흐름 · P1 ⑤②①③④ · P2 범위·목적 전환 — 성공/폐기 기준(작업 전)": [
+[
+"Committed in advance — pre-launch redesign (10/15 Captain's verdict): P0 autoplay · capital-region first screen · logistics flow · P1 ⑤②①③④ · P2 scope/purpose shift — success/discard criteria (before work)",
+"'reorganization', 'metropolitan' wrong"
+]
+],
+"선커밋 정정 — 등시선 대조: TomTom 취소 → ITS 공공 소통정보(Actions) + 카카오모빌리티 길찾기(키·약관·할당 조건) · 키 없으면 「내비 대조 미실시」": [
+[
+"Correction to advance commit — isochrone comparison: TomTom cancelled → ITS public traffic data (Actions) + Kakao Mobility directions (subject to key · terms · quota) · without a key, \"navigation comparison not performed\"",
+"'communication info' means traffic data"
+]
+],
+"P0 바탕 넓힘 — 홈 실루엣 타일 범위를 평택·당진·이천·안성까지 · 고속도로 번호·이름 보존(수도권 화물 통로용)": [
+[
+"P0 wider base map — home silhouette tile range extended to Pyeongtaek · Dangjin · Icheon · Anseong · keep highway numbers and names (for capital-region freight corridors)",
+"'passage' means corridors"
+]
+],
+"P0 자동 재생 — 홈(수도권 첫 화면 · 둘러보기 수도권 안 · 만지면 멈췄다 6초 뒤 다시 · 좁은 화면 첫 장면 배율 1) · 지도(해도 그림 위 달 흐름 → 넓은 화면 maplibre 이어받기) · 따라가기(자동 미리보기) · 선박 리플레이(반복 재생) · 시험 autoplay.spec": [
+[
+"P0 autoplay — home (capital-region first screen · tour stays within capital region · stops on touch, resumes after 6s · first scene scale 1 on narrow screens) · map (monthly flow over chart drawing → maplibre takes over on wide screens) · follow-along (auto preview) · vessel replay (loop) · test autoplay.spec",
+"'moon flow' is monthly flow"
+]
+],
+"마감 인계 — #43~#48 머지 반영 · 새 머지 순서(#49→…→#57→개편) 충돌 0 · P0 끝/남은 것 · 모바일 성능 · KAKAO_REST_KEY 조건 · 선장님 손 · 재개 단락": [
+[
+"Wrap-up handover — #43~#48 merges reflected · new merge order (#49→…→#57→redesign) 0 conflicts · P0 done/remaining · mobile performance · KAKAO_REST_KEY condition · Captain's to-dos · resume paragraph",
+"'deadline' means wrap-up"
+]
+],
+"STATUS·작업기록 — 10/15 마감 인계(#43~#48 머지 · 개편 P0 자동 재생 · 모바일 성능 · 남은 것)": [
+[
+"STATUS · work log — 10/15 wrap-up handover (#43~#48 merged · redesign P0 autoplay · mobile performance · remaining)",
+"'deadline', 'reform' wrong"
+]
+],
+"인계 — 개편 초안 PR #58 · dart 보관 초안 #59 번호 기록": [
+[
+"Handover — recorded numbers of redesign draft PR #58 · dart archive draft #59",
+"'storage', 'number record' garbled"
+]
+],
+"P0 수도권 물류 흐름 층 — 관문→목적지 OSM 고속도로 최단 길(corridors_derive.py) · 통로 굵기 = 지나는 몫(추정) · 경기 밀집지 여섯(몫 = 가정 표기) · 거점 다섯 · 고속도로 이름 다섯 · 홈 첫 화면 시점 조정 · 좁은 화면 단추 한 줄 + 시험": [
+[
+"P0 capital-region logistics flow layer — gateway→destination shortest OSM highway routes (corridors_derive.py) · corridor thickness = share passing (estimate) · six dense Gyeonggi areas (share labeled as assumption) · five hubs · five highway names · home first-screen viewpoint adjusted · one button row on narrow screens + test",
+"'passage thickness' means corridor"
+]
+],
+"인계 — P0 끝(#58 초안 해제) · 미리보기 6판 · 다음 = P1 ⑤": [
+[
+"Handover — P0 done (#58 taken out of draft) · 6 previews · next = P1 ⑤",
+"'6th edition' wrong: six previews"
+],
+[
+"Handover — P0 done (#58 taken out of draft) · preview version 6 · next = P1 ⑤",
+"N판 is likely version number, not count (ambiguous)"
+]
+],
+"P0 고침 — 320px 에서 지도 단추 다섯이 16px 넘침(출고 검사 가로 넘침) · 끌기 멈춤 시험을 「멈춘 기록」으로(CI 부하에 끌기가 6초 넘으면 이미 재개)": [
+[
+"P0 fix — at 320px the five map buttons overflowed by 16px (release check horizontal overflow) · drag-stop test now uses the \"stopped record\" (under CI load, a drag over 6s had already resumed)",
+"drag test sentence unreadable"
+]
+],
+"P1 ⑤ 뉴스레터 「차단됨」 — 원인 = 미리보기 틀(샌드박스) 안에서 beehiiv 로 넘어가 beehiiv 가 틀 표시를 거부 · 공개판은 최상위 창 · 구독 링크 새 창(target=_blank · noopener · ↗) · 이동 지면 손 링크 _top · 시험": [
+[
+"P1 ⑤ newsletter \"blocked\" — cause = navigating to beehiiv inside the preview frame (sandbox), and beehiiv refuses framing · the public site is a top-level window · subscribe link opens new window (target=_blank · noopener · ↗) · manual link _top on redirect page · test",
+"'public board', 'hand link' wrong"
+]
+],
+"P1 ② 수입원가 — 내국세 넷(개별소비세·주세·교육세·농특세) · 과세가격 원 미만·세액 10원 미만 버림 · 적용 환율 = 신고일 주 관세환율 표기 · 기본값 0 의 출처 · 표 가운데 정렬(본문 :global) · 시험 · HS 관세율 원천 탐색기(tariff-probe 워크플로)": [
+[
+"P1 ② import cost — four internal taxes (individual consumption · liquor · education · rural special tax) · truncate taxable value below 1 won and tax below 10 won · applied rate labeled as customs rate of the declaration week · source of default 0 · center table (body :global) · test · HS tariff rate source explorer (tariff-probe workflow)",
+"농특세 and truncation garbled"
+]
+],
+"#55 영상 — 카메라가 넓은 초점 상자 가운데에 서서 숫자를 자르던 것: 첫 핵심 숫자가 창에 온전히 들게 최소 이동 · 수입원가 운임 장면은 52주 변동률을 먼저 · 건너뛸 때 이유 출력 · REELS_DRY": [
+[
+"#55 video — camera sat at the center of a wide focus box and cut off numbers: move minimally so the first key number fits fully in frame · import cost freight scene shows 52-week change rate first · print reason when skipping · REELS_DRY",
+"unreadable opening"
+]
+],
+"#55 영상 — 넓은 초점 상자는 왼쪽 정렬로(가운데 맞춤이 왼쪽 큰 숫자 앞자리를 잘랐다) · 세로로 창 안인데 옆으로 잘린 숫자는 시험 실패": [
+[
+"#55 video — left-align wide focus boxes (centering had cut the leading digits of the big number on the left) · a number that fits vertically but is cut sideways fails the test",
+"'numbers cut horizontally' garbled"
+]
+],
+"#55 영상 카메라 — 반쯤 걸린 숫자를 남기지 않는다: 같은 창 높이의 숫자는 다 넣거나 다 뺀다(앞 숫자 우선 · 지면 가장자리면 넣기) · 옆 이동 시정수 0.2초 · 멈춘 채 0.5초 넘게 옆으로 잘린 숫자 = 시험 실패(요소마다)": [
+[
+"#55 Video camera — do not leave half-cut numbers: numbers of the same window height must all be included or all excluded (prioritize front numbers · include if at page edge) · horizontal pan time constant 0.2s · numbers cut horizontally while stopped for more than 0.5s = test failure (per element)",
+"time constant mistranslated"
+]
+],
+"홈 히어로 — 낮은 창에서 글·연락 단추와 숫자판이 겹치던 것(채팅 검수 1536×640): 넓은 화면은 글과 무대를 한 칸에 겹쳐 두고 글 아래 숫자판 자리를 남긴다(글이 길면 무대가 늘어난다) · 시험 hero.spec(1280·1440·1536 × 640·720·900 겹침 0)": [
+[
+"Home Hero — text/contact button and number board overlapping in low windows (chat review 1536×640): wide screens overlap text and stage in one cell and leave space for the number board below the text (if text is long, the stage expands) · test hero.spec(1280·1440·1536 × 640·720·900 overlap 0)",
+"number board, not keypad"
+]
+],
+"Merge sources → radar(데이터 충돌은 새것 · resolve.py)": [
+[
+"Merge sources → radar(on data conflicts the newer wins · resolve.py)",
+"newer data wins, not \"is newest\""
+]
+],
+"Merge radar → sharecards(데이터 충돌은 새것 · resolve.py)": [
+[
+"Merge radar → sharecards(on data conflicts the newer wins · resolve.py)",
+"newer data wins"
+]
+],
+"Merge sharecards → reels(데이터 충돌은 새것 · resolve.py)": [
+[
+"Merge sharecards → reels(on data conflicts the newer wins · resolve.py)",
+"newer data wins"
+]
+],
+"콘텐츠 큐 — 합치기에서 충돌 표시가 남은 입찰 레이더 초안을 같은 데이터(17:10 스냅샷)의 sharecards 판으로": [
+[
+"Content queue — switch the bid radar draft that still had conflict markers from the merge to the sharecards version built on the same data (17:10 snapshot)",
+"garbled sentence structure"
+]
+],
+"인계 — 위임문 맨 위 「★ 현재 정본 — 10/15 인계」(열린 PR 13 · 머지 순서 · #49 공개 · 최종 미리보기·철거 조건 · 기업 카드 상태 · OPENDART_KEY 등록됨 · 머지 후 할 일 성공/폐기 기준 · 게시 순서표 · 선장님 손 · 재개 단락)": [
+[
+"handover — top of the mandate doc 「★ Current canonical version — 10/15 handover」(open PR 13 · merge order · #49 public · final preview·teardown conditions · company card status · OPENDART_KEY registered · success/discard criterion for tasks after merge · posting order table · Captain's hand · resume paragraph)",
+"wrong terms: delegation, master, corporate card"
+]
+],
+"hero 시험 — CI 에서 홈 지도 움직임이 주 스레드를 막아 90초 초과(QA 185 · #52) → 동작 줄이기 + 240초(배치 판정은 같다)": [
+[
+"hero test — home map movement blocking main thread in CI exceeding 90s (QA 185 · #52) → reduce movement + 240s (layout checks unchanged)",
+"verdict confused with layout check"
+]
+],
+"품질 재정비 — 사실 대조 지적 반영(홈 나라 몫 전국 분모 · 경기 창고 실측 수집기 · 소개 지도 설명)": [
+[
+"Quality reorganization — reflecting fact check findings(home country share uses nationwide denominator · Gyeonggi warehouse actual measurement collector · introduction map description)",
+"Korean characters left; country share"
+]
+],
+"병합 충돌 표지가 남은 파생 두 개(입찰 레이더·초크포인트)를 원천에서 다시 냄 · 노트 눈금·선박 연도 눈금 잘림·맥주 게임 휴대폰 첫 화면": [
+[
+"Regenerate two derived files that still had merge conflict markers(bid radar·chokepoint) from source · note scale·clipped year scale on ships·beer game mobile first screen",
+"derived files, not branches"
+]
+],
+"경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)": [
+[
+"Logistics warehouse counts by Gyeonggi city/county — gg-warehouse workflow (Public Data Portal 15083282 · counts only)",
+"garbled word order"
+]
+],
+"gg-warehouse: 다운로드 응답에서 파일 id 를 여러 칸에서 찾고 응답 머리를 진단에 남김": [
+[
+"gg-warehouse: find file id in download response from several fields and keep the response header in diagnosis",
+"fields, not cells"
+]
+],
+"품질 재정비 ④ — 독립 판정(화면 19칸 미달 · 사실 대조) 반영": [
+[
+"Quality reorganization ④ — reflecting independent verdict(screen review: 19 items short · fact check)",
+"19 screen items short, not cells"
+]
+],
+"홈 첫 화면 = 동북아(관측된 흐름 — 교역국 ↔ 인천 관문 — 이 보이는 넓이) · 가까이서도 계산한 길 위 점(해상망 끝 마디까지·하늘 길 눌러 그림) · 이름표 없는 부두군 원 숨김 · 그림 속도 조정 · fitCam 줌 하한 · 시험·디자인 브리프 갱신": [
+[
+"Home first screen = Northeast Asia(observed flow — trading country ↔ Incheon gateway — visible width) · points on road calculated even up close(up to maritime network end node·air routes drawn as arcs) · hide unnamed pier group circles · drawing speed adjustment · fitCam zoom lower limit · test·design brief update",
+"sky routes drawn as arcs"
+],
+[
+"Home first screen = Northeast Asia(observed flow — trading country ↔ Incheon gateway — an extent that shows it) · dots stay on the computed routes even when zoomed in(sea network followed to its end nodes·air routes drawn flattened) · hide unnamed pier group circles · drawing speed adjustment · fitCam zoom lower limit · test·design brief update",
+"Dots stay on computed routes; arcs flattened; extent not width"
+]
+],
+"기록 — 사고 129(충돌 표시가 남은 파생 두 개 푸시) · 작업기록 「독립 판정 1차 반영 · 판단 근거」": [
+[
+"Record — incident 129(pushed two derived files that still had merge conflict markers) · work log 「1st independent verdict reflection · judgment basis」",
+"derived files, not branches"
+]
+],
+"품질 재정비 ⑤ — 2차 독립 판정(화면 12칸 · 사실 대조) 반영": [
+[
+"Quality reorganization ⑤ — reflecting 2nd independent verdict(screen 12 items · fact check)",
+"screen items, not cells"
+]
+],
+"인계 정본 — 개편 PR 8개 QA 전부 초록 · 미리보기 8판": [
+[
+"Handover master copy — 8 reorganization PRs all QA green · 8 preview versions",
+"8 preview versions"
+],
+[
+"Handover master copy — all 8 redesign PRs QA green · preview version 8",
+"N판 is likely version number; 개편 is redesign"
+]
+],
+"예약 수집 결과 2026-10-16 — collect 워크플로": [
+[
+"Scheduled collection results 2026-10-16 — collect workflow",
+"scheduled, not reservation"
+]
+],
+"선커밋 — #67 머지 전 마지막 손질 셋(등시선 기본 낮 · 낡은 설명 걷기 · 히어로 라벨 겹침 0)": [
+[
+"commit made before the data — #67 last touch-up set before merge (isochrones default to daytime · remove old descriptions · hero label overlap 0)",
+"daytime, not low; advance commit"
+],
+[
+"Committed in advance — three last touch-ups before merging #67 (isochrones default to daytime · remove outdated descriptions · 0 hero label overlaps)",
+"셋 means three; 선커밋 is committed in advance"
+]
+],
+"#67 ③ 히어로 — 이름표가 글 블록을 한 덩어리(+14px)로 피하고 글꼴·글 크기 변화 때 다시 잰다 · 글 뒤 지도 옅게 · 히어로 단추 바탕 · 「몫 가정」→「비중 추정」 · 시험(이름표×글 16크기 · 기본 낮 · 표 = isochrones×배율 · 개편 전 설명 0)": [
+[
+"#67 ③ Hero — Name tag avoids text block as one chunk (+14px) and re-measures when font/font size changes · map behind text lightened · hero button background · 「Share assumption」→「Proportion estimation」 · Test (name tag × text 16 size · default daytime · table = isochrones × scale · pre-reorganization description 0)",
+"daytime, not low"
+],
+[
+"#67 ③ Hero — labels avoid the text block as one chunk (+14px) and re-measures when font/font size changes · map behind text lightened · hero button background · \"share assumed\" → \"share estimated\" · Test (labels × text at 16 screen sizes · default daytime · table = isochrones × multiplier · 0 pre-redesign descriptions)",
+"16 sizes, not text size 16; multiplier, not scale"
+]
+],
+"#67 ② 개편 전 설명 걷기 — 홈 02 카드 「혼잡 미반영」→ 시간대·화물차 선택 · 방 소개·지면 설명: 수입원가(내국세·HS 자동) · 초크포인트(우회·운임 충격) · 묘박지(S1 레이더) · 등시선 CSV 머리(자유 흐름 분 · 배율 파일)": [
+[
+"#67 ② Remove pre-reorganization descriptions — Home 02 card 「Congestion not reflected」→ time/truck selection · room introductions/page descriptions: import cost (domestic tax/HS auto) · choke point (detour/freight shock) · anchorage (S1 radar) · isochrone CSV header (free flow min · scale file)",
+"room, page, not area/surface"
+]
+],
+"#67 ① 등시선 기본 = 낮 시간대 — 첫 그림·표·첫 문장이 낮 배율(×1.38 · 카카오 대조 −27.4%) 값 · 「(낮 시간 보정, 카카오 내비 30구간 대조)」 · 시간대·차종·출발지·상하차를 바꾸면 첫 문장도 · 배율 값은 reach_slots.py table 에서(지면 숫자 = 데이터) · 콘텐츠 큐 초안도 같은 값": [
+[
+"#67 ① Isochrones default = daytime — first figure/table/first sentence is daytime scale (×1.38 · Kakao comparison −27.4%) value · 「(daytime correction, Kakao Navi 30 section comparison)」 · if time/vehicle/origin/loading-unloading changes, first sentence also · scale value is in reach_slots.py table (number on page = data) · content queue draft also same value",
+"page numbers, not surface"
+]
+],
+"QA 287 고침 — 히어로 이름표 시험이 CI 에서 5분 초과(움직이는 지도가 주 스레드를 막음): 16크기는 동작 줄이기로(이름표 8개 그려짐 확인) · 1568×709 만 움직이는 지도로 6번": [
+[
+"Fix QA 287 — Hero name tag test exceeds 5 minutes in CI (moving map blocks main thread): the 16 sizes now use reduced motion (confirmed 8 name tags drawn) · 6 times with only 1568×709 moving map",
+"motion-reduction mode misread"
+]
+],
+"QA 290 고침 — 홈 지도 「흐르는 점」 기다림 5초 → 25초(CI 소프트웨어 렌더에서 점이 늦게 찬다 · 코드 변화 없는 데이터 머지에서 아이폰 판만 실패)": [
+[
+"Fix QA 290 — Home map 「flowing dots」 wait 5s → 25s (dots fill slowly in CI software renderer · only the iPhone variant failed in data merge with no code changes)",
+"판 means iPhone build, not verdict"
+]
+],
+"채점표 초안 — 지면 14 · 내린 24 · 차수별 미달 칸(7차 진행 중)": [
+[
+"Scoring sheet draft — Pages 14 · removed 24 · Per-round shortfall column (7th round in progress)",
+"removed pages, not \"Down\""
+]
+],
+"품질 재정비 ⑫ — 7차 독립 판정 반영: 맥박 내림(원천 약 열흘 지연 · Q4 세 번 미달) · 홈 공유 카드 가정 흐름선 걷음 · 예측 첫 화면 · 수입원가 점·이름표 · 등시선 차종 · 노트 단계·문구 · 출처 대장 정리": [
+[
+"Quality reorganization ⑫ — Reflecting 7th independent verdict: removed Pulse (source lags about ten days · failed Q4 three times) · removed assumed flow lines from home share card · Prediction first screen · Import cost dot·name tag · Isochrone car type · Note stage·phrase · Source ledger organization",
+"Pulse page removed, not \"down\""
+]
+],
+"채점표 — 7차 판정 · 맥박 내림 반영": [
+[
+"Scoring sheet — 7th verdict · reflecting Pulse removal",
+"Pulse removed"
+]
+],
+"품질 재정비 ⑬ — 8차 독립 판정 반영: 홈 선그래프 주석 390 · 외항선 커서 날짜 · 목록 숫자마다 출처 한 줄+접기 · 등시선 출발지 이름표 · 수입원가 양허세율(제50조③ 단서) · 범례 시간 기준 · CSV 머리줄 · 레이스 그 밖 셈 · 공유 카드 장식 곡선 · 작업 주석 비공개": [
+[
+"Quality reorganization ⑬ — Reflecting 8th independent verdict: Home line graph annotation 390 · Foreign-going vessel cursor date · One line source per list number + collapse · Isochrone origin name tag · Import cost concession rate (Article 50③ proviso) · Legend time criterion · CSV header line · Race other calculations · Sharing card decorative curve · Task annotation private",
+"foreign-going vessel, not liner"
+],
+[
+"Quality reorganization ⑬ — Reflecting 8th independent verdict: Home line graph annotations at 390 width · Foreign-going vessel cursor date · one source line per number in the list + collapsible · Isochrone origin name tag · Import cost concession rate (Article 50③ proviso) · Legend time criterion · CSV header line · how the race counts \"other\" · Sharing card decorative curve · Task annotation private",
+"Race 'other' tally, 390 width, source per number"
+]
+],
+"품질기준 §5 보정 — 미달을 중대·경미로 나눠 판정, 중대 0 이면 머지(운영자 채팅 10/20 밤)": [
+[
+"Quality criterion §5 correction — Judge shortfalls as major/minor, if major is 0 then merge (operator chat 10/20 night)",
+"fail on major/minor"
+]
+],
+"품질 재정비 ⑭ — 9차 판정 중대 6건: 홈 겹친 하늘길 이름표 묶음·창고 원 범례(가까이만)·이름 없는 점 · 초크 교역 몫 기준 달 · 트리맵 그 밖 셈(소수 셋째) · 노트 비교 함의 · 트리맵 CSV 단위 + 경미(도구·등시선 리드 각주 · 등시선 CSV 시간대 열 · 내린 지면 CSV 비공개 · 외항선 원천 표기)": [
+[
+"Quality reorganization ⑭ — 9th verdict 6 major cases: Home overlapping airway name tag bundle · Warehouse circle legend (only near) · Nameless dot · chokepoint trade share reference month · Treemap other calculations (three decimal places) · Note comparison implication · Treemap CSV unit + minor (tool·isochrone lead footnote · isochrone CSV time zone column · removed-page CSVs made private · foreign-going vessel source label)",
+"month, chokepoint, removed page; Korean left"
+],
+[
+"Quality reorganization ⑭ — 9th verdict 6 major cases: Home overlapping airway name tag bundle · Warehouse circle legend (only near) · Nameless dot · chokepoint trade share reference month · how the treemap counts \"other\" (third decimal place) · Note comparison implication · Treemap CSV unit + minor (tool·isochrone lead footnote · isochrone CSV time-of-day column · removed-page CSVs made private · foreign-going vessel source label)",
+"Time-of-day column, not time zone; 'other' tally"
+]
+],
+"브리프 정정 — 2026-09 홈 숫자·항공화물 톤 지도·맥박 내림 반영·도구 표를 목록 다섯과 맞춤·끝나는 조건 중대 0": [
+[
+"Brief correction — 2026-09 Home number · Air cargo ton map · reflecting Pulse removal · Match tool table with five lists · Ending condition major 0",
+"Pulse removed; air cargo ton map"
+],
+[
+"Brief correction — 2026-09 Home number · Air cargo ton map · reflecting Pulse removal · tool table matched to the five tools in the list · finish condition is 0 major issues",
+"Tool table matched to the list's five tools"
+]
+],
+"채점표 10차(중대 0) · 넘긴 경미 · STATUS·작업기록": [
+[
+"Scoring sheet 10th (major 0) · deferred minor issues · STATUS·Task record",
+"deferred minor issues"
+]
+],
+"품질 전수조사·재정비 — 지면 37→13 · 10차 독립 판정 중대 0 (#72)": [
+[
+"Quality full investigation·reorganization — Pages 37→13 · 10th independent verdict major 0 (#72)",
+"pages, not page"
+],
+[
+"Quality full investigation·reorganization — Page 37→13 · 10th independent verdict major 0 (#72)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"품질 재정비 ⑥ — 3차 독립 판정(화면 4칸 · 사실 대조 4건+경미) 반영": [
+[
+"Quality reorganization ⑥ — Reflect 3rd independent verdict (4 screen items · 4 fact comparison cases + minor)",
+"screen items, not panes"
+]
+],
+"gg-warehouse: 포털 응답의 비어 있지 않은 칸만 진단에 남김(파일 id 자리 찾기)": [
+[
+"gg-warehouse: Leave only non-empty fields of portal response in diagnosis (finding file id position)",
+"fields, not panes"
+]
+],
+"품질 재정비 ⑦ — 3차 사실 대조 경미 항목(스파크라인 빈 달 끊기 · 전년대비 공표값 주석 · 내린 지면 출처 은퇴 · 공표된 마지막 달 감지)": [
+[
+"Quality reorganization ⑦ — 3rd fact comparison minor items (sparkline empty month break · year-on-year published value annotation · retired sources of removed pages · detected last published month)",
+"removed page"
+],
+[
+"Quality reorganization ⑦ — 3rd fact comparison minor items (sparkline empty month break · year-on-year published value annotation · removed page source retirement · detected last published month)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"품질 재정비 ⑧ — 4차 독립 판정 반영(도구·노트): 도구·노트 목록에 지금의 답 · 레이스 그 밖=작은 품목 · 맥박 시제·이름표 · 등시선 점 피함 · 예측 원장 390 · 전년비 축 · 초크 호르무즈 문구 · 수입원가 TRQ 세율": [
+[
+"Quality reorganization ⑧ — Reflect 4th independent verdict (tool·note): current answer in tool·note list · race else=small items · pulse tense·label · avoid isochrone dots · forecast ledger 390 · year-on-year axis · chokepoint Hormuz phrase · import cost TRQ tax rate",
+"year-on-year axis, not reduction"
+]
+],
+"품질 재정비 ⑨ — 홈 지도 점 = 인천공항 항공화물 실측(나라별 톤) · 나라 몫 가정 걷음 · 바다 점 없음 · 화면 밖 나라 = 하늘길 방위 8방 · 이름표·범례 바탕 상자": [
+[
+"Quality reorganization ⑨ — Home map dots = Incheon Airport air cargo actual measurement (ton by country) · remove country share assumption · no sea dots · off-screen countries = air routes in 8 compass directions · label·legend background box",
+"8 compass directions; removed assumption"
+]
+],
+"품질 재정비 ⑩ — 5차 독립 판정 반영: 홈 하늘길 이름표 나라마다 · 지도 설명 = 실제 그림 · 컨테이너 선 축·빈 달 · 맥주 눈금·접기·첫 화면 · 맥박 머리 줄이기·그림 안 이름표 걷음 · 외항선 입항 추이(옛 선박 리플레이) · 노트 단계 이름 · 초크 % 반올림 전 값 · 내부어": [
+[
+"Quality reorganization ⑩ — Reflect 5th independent verdict: home airway labels by country · map description = actual drawing · container line axis·empty month · beer scale·fold·first screen · reduce pulse header·remove in-drawing labels · foreign-going vessel arrival trend (old vessel replay) · note step name · chokepoint % uses pre-rounding value · internal term",
+"chokepoint; pre-rounding value"
+]
+],
+"인계 — STATUS·위임문 맨 위를 10/20 밤 상태로(6차 독립 판정 진행 중)": [
+[
+"handover — STATUS and top of the mandate doc updated to 10/20 night state (6th independent verdict in progress)",
+"top of mandate doc"
+]
+],
+"품질 재정비 ⑪ — 6차 독립 판정 반영: 수입원가 두 표식 이름 · 운임 52주 대비 = 날짜로 맞춘 값 · TRQ = W1·W2 둘 다 · 등시선 도시 18곳 틀 안(4:3)·표 잘림 · 예측 이름표 · 맥주 이음선 · 레이스 % 줄 높이 · 홈 정지 그림 하늘길 · 초크 카드 기간 · 맥주 연습용 수요 표시": [
+[
+"Quality reorganization ⑪ — Reflect 6th independent verdict: import cost two marker names · freight vs 52 weeks = date-aligned value · TRQ = both W1·W2 · isochrone cities 18 places within frame (4:3)·table cut · forecast label · beer seam · race % line height · air routes on home static image · chokepoint card period · beer practice demand display",
+"chokepoint; stop image"
+]
+],
+"P1 ④ 묘박지 지면 — 크로스페이드(두 장 겹쳐 풀린 뒤 0.6초) · 묘박지 구역 확대(기본 · 전체 보기 단추) · 날짜 슬라이더 · 미리 불러오기 유지": [
+[
+"P1 ④ anchorage page — crossfade(two images overlap, resolving over 0.6s) · anchorage area expansion(default · view all button) · date slider · maintain pre-loading",
+"page, crossfade meaning"
+],
+[
+"P1 ④ anchorage page — crossfade (two images stacked, 0.6s once decoded) · zoom to anchorage area (default · view-all button) · date slider · preloading kept",
+"풀린 뒤 means after decoding; 확대 is zoom"
+]
+],
+"P1 ② HS 코드 → 관세율표 자동 채움 — 관세청 품목번호별 관세율표(15051179) 류별 스냅샷을 필요할 때만 받음 · 기본·WTO 중 낮은 쪽 · FTA 협정세율은 원산지증명 체크 때만 · 코드 원문 + 나라 이름 · 출처 대장 · 시험": [
+[
+"P1 ② HS code → tariff schedule auto-fill — Customs Service tariff schedule by item number(15051179) chapter snapshots fetched only when needed · lower of default·WTO · FTA agreement rate only when certificate of origin is checked · code original text + country name · source ledger · test",
+"per-chapter snapshot, origin certificate"
+]
+],
+"S1 수집기 — 기준값 진단(배경 대비 7·10·13dB × 절대 −14·−8·−4dB · 달마다 한 장 · S1_DIAG=1) · 첫 실행 장면당 14~534척은 얼룩 오검출 의심 [skip ci]": [
+[
+"S1 collector — threshold value diagnosis(background vs 7·10·13dB × absolute −14·−8·−4dB · one image per month · S1_DIAG=1) · first run per scene 14~534 ships suspected of speckle false detection [skip ci]",
+"threshold, not criterion"
+],
+[
+"S1 collector — criterion value diagnosis(background vs 7·10·13dB × absolute −14·−8·−4dB · one image per month · S1_DIAG=1) · first run per scene 14~534 ships suspected of speckle false detection [skip ci]",
+"The first translation was right. Correction withdrawn."
+]
+],
+"인계 정본 — 10/20 공개(머지 17건 · main 2e36a9d · 실물 점검 12지면 외부 요청 0) · 28일 재검토 2026-11-17 · 대기열 li-11→li-12(주간 루틴 #68 이 먼저 잡음) · STATUS 상한 — 10/14~10/15 단락을 작업기록으로 원문 이관 · 세션 지시문 기준선(CLAUDE.md P2 개정)": [
+[
+"Handover master copy — 10/20 release (17 merges · main 2e36a9d · physical inspection 12 pages external requests 0) · 28-day re-review 2026-11-17 · Queue li-11→li-12 (Weekly routine #68 took it first) · STATUS upper limit — transfer 10/14~10/15 paragraph to work log as original text · Session instruction baseline (CLAUDE.md P2 revision)",
+"28-day re-review; caught first"
+]
+],
+"홈 공유 카드 — og/home.jpg(한국 수입의 46.4%가 인천으로 · 2026-07 기준 · 수도권 흐름 지도 · 숫자 = home_flows) · 지면 기본 카드를 og/home.jpg 로(53쪽) · 옛 주소 assets/og.jpg 를 같은 그림으로 덮어씀(빌드 때 복사 + 원본 교체) · 보고서 카드 14장도 옛 남색 「SOUNDING」 틀 → 종이 틀 · 시험 B6 홈": [
+[
+"Home share card — og/home.jpg (46.4% of Korean imports to Incheon · as of 2026-07 · Metropolitan area flow map · Number = home_flows) · Set the pages' default card to og/home.jpg (53 pages) · Overwrite old address assets/og.jpg with the same image (copy during build + replace original) · 14 report cards also from old navy 「SOUNDING」 frame → paper frame · Test B6 home",
+"pages: 53 pages"
+]
+],
+"품질 재정비 1 — 공급망 따라가기 내림(지도로 넘김 · 메뉴·질문·소개·사이트맵·출처 대장에서 뺌) · 지도 지면 개념선(항만→서울 흐름선) 뺌 · 묘박지 레이더 땅·해안 반사 빼기(1,339점 중 554 · 원점은 ships_raw) · 사이트맵에 도구 목록·도구 일곱 · 품질 스크린샷 도구(tests/capture/quality-shots.mjs)": [
+[
+"Quality reorganization 1 — Remove the supply-chain follow page (redirect to map · remove from menu·question·intro·sitemap·source ledger) · Remove map page concept line (port→Seoul flow line) · Remove anchorage radar land·coast reflection (554 out of 1,339 · origin is ships_raw) · Add tool list·tool seven to sitemap · Quality screenshot tool (tests/capture/quality-shots.mjs)",
+"removed supply chain page; page"
+],
+[
+"Quality reorganization 1 — Remove the supply-chain follow page (redirect to map · remove from menu·question·intro·sitemap·source ledger) · Remove map page concept line (port→Seoul flow line) · Remove anchorage radar land·coast reflection (554 out of 1,339 · original points kept in ships_raw) · Add the tool list and seven tools to sitemap · Quality screenshot tool (tests/capture/quality-shots.mjs)",
+"원점 is original points, not origin; seven tools"
+]
+],
+"품질 재정비 2 — 홈 첫 화면(글 5단·지도 7단 · 지도 칸 모양에 맞춘 카메라로 인천→서울→경부·영동축 한 장 · 큰 숫자 글 기둥 안 · 행동 둘 · 이름표 이름만 · 인천 안 이름은 가까이서만) · 동작 줄이기에서도 흐름(점 느리게 · 카메라만 멈춤 · 멈춤 단추 기억 · lib/motion.ts · 지도·선박·트리맵·묘박지·등시선·수입원가·맥주 게임 같은 규칙) · 바다 길 = searoute 계산(손 경유점 걷음) · 출처 줄 한 줄 + 이용 조건 접기 · 사실 대조 고침(관세청 항구·공항별 예약 수집 · 52주 전 = 날짜 기준 · 초크포인트 막힘을 자료에서 찾음 · 입항지 용어 · 보세창고 제174조 · 입찰 레이더 분류 · AI 운영실 역할 문장 · 트리맵 시도 기준 [미확인] · 묘박지 질문) · 홈 공유 카드 「비중 추정」 뺌 · 시험(동작 줄이기 프레임 차이 · 멈춤 기억 · 첫 화면 안 · 인천이 지도 칸 안)": [
+[
+"Quality reorganization 2 — Home first screen (text 5 columns · map 7 columns · one shot of Incheon→Seoul→Gyeongbu·Yeongdong axis matched to map cell shape · big number inside the text column · two actions · names only for labels · Incheon names only up close) · Flow even in reduce motion (dots slow · only camera stops · remember stop button · lib/motion.ts · rules like map·vessel·treemap·anchorage·isochrone·import cost·beer game) · Sea route = searoute calculation (removed hand-placed waypoints) · Source line one line + terms of use collapsible · Fix fact check (Customs Service port·airport by scheduled collection · 52 weeks ago = date criterion · found choke point blockage in data · port of entry terminology · Bonded warehouse Article 174 · bidding radar classification · AI operations room role sentence · Treemap attempt criterion [unconfirmed] · Anchorage question) · Remove Home share card 「Weight estimation」 · Test (reduce motion frame difference · remember stop · within first screen · Incheon inside map cell)",
+"layout and several terms garbled"
+],
+[
+"Quality reorganization 2 — Home first screen (text 5 columns · map 7 columns · one shot of Incheon→Seoul→Gyeongbu·Yeongdong axis matched to map cell shape · big number inside the text column · two actions · names only for labels · Incheon names only up close) · Flow even in reduce motion (dots slow · only camera stops · remember stop button · lib/motion.ts · same rules for map·vessel·treemap·anchorage·isochrone·import cost·beer game) · Sea route = searoute calculation (removed hand-placed waypoints) · Source line one line + terms of use collapsible · Fix fact check (scheduled collection of Customs Service data by port·airport · 52 weeks ago = date criterion · found choke point blockage in data · port of entry terminology · Bonded warehouse Article 174 · bidding radar classification · AI operations room role sentence · Treemap province-level criterion [unconfirmed] · Anchorage question) · Remove Home share card 「Weight estimation」 · Test (reduce motion frame difference · remember stop · within first screen · Incheon inside map cell)",
+"시도 is province, not attempt; same rules everywhere"
+]
+],
+"품질 재정비 3 — 맥박 질문 시제 = 자료(PortWatch 공개 마지막 일주일 · 약 열흘 늦게 공개) · 홈 방법 칸에 수출 분모 [미확인] · 등시선 속도 전부 · 맥박 선종 차이 기준 · 출처 대장 은퇴 행 숨김 · IMF 상업 이용 재판단 [선장님 대기] · Claude Design 브리프(홈·도구 목록·지도) · PR 템플릿(품질 채점표)": [
+[
+"Quality reorganization 3 — Pulse question tense = data (PortWatch last week of public release · about ten days late) · Export denominator in home method cell [unconfirmed] · All isochrone speeds · Pulse vessel type difference criterion · Hide retired rows from source ledger · IMF commercial use re-judgment [awaiting Captain] · Claude Design brief (Home·Tool list·Map) · PR template (Quality scoring sheet)",
+"awaiting Captain; source ledger"
+],
+[
+"Quality reorganization 3 — Pulse question tense = data (last week PortWatch has published · published about ten days late) · Export denominator in home method cell [unconfirmed] · All isochrone speeds · Pulse vessel type difference criterion · Hide retired rows from source ledger · IMF commercial use re-judgment [awaiting Captain] · Claude Design brief (Home·Tool list·Map) · PR template (Quality scoring sheet)",
+"Last published week, not last week of release"
+]
+],
+"기록 — 품질 재정비 인계(위임문 맨 위 · STATUS 한 단락 · 작업기록 판단 근거) · STATUS 상한 이관 · CLAUDE.md 진행 방식에 독립 판정 머지 조건 한 줄": [
+[
+"Log — Quality reorganization handover (top of the mandate doc · STATUS one paragraph · work log judgment basis) · Transfer STATUS upper limit · Add one line for independent screen verdict merge condition to CLAUDE.md progress method",
+"mandate doc; verdict merge condition"
+],
+[
+"Log — Quality reorganization handover (top of the mandate doc · STATUS one paragraph · work log judgment basis) · moved text out of STATUS to stay under its cap · Add one line for independent screen verdict merge condition to CLAUDE.md progress method",
+"Text moved because of STATUS cap; cap not transferred"
+]
+],
+"홈 답을 관문별로 가름(하늘 77%·바다 23%) · 지도 범례 「그중 하늘길」 · AI 표기 한 줄을 뜻이 읽히는 문장으로(공통 부품)": [
+[
+"Divide home answers by gateway (Air 77% · Sea 23%) · Map legend 「Of which, by air」 · AI notation one line into a readable sentence (common parts)",
+"air, not sky"
+]
+],
+"낮은 노트북 창에서 글 사이 줄임 — 관문별 막대 두 줄로 지도 단추가 접힘선 밑으로 밀림(hero 시험 1536×640)": [
+[
+"Tighten spacing between text in low laptop window — Map buttons pushed below fold with two lines of gateway bars (hero test 1536×640)",
+"reduced spacing, not line"
+]
+],
+"11차 판정 반영 — 홈 지도 설명을 글 기둥으로(390 접힘선 위 · 「그중」 걷고 단위·기간 다름 명시) · 동작 줄이기 범례 초 · AI 표기 문장을 모든 지면에 참인 문장으로 · 낮은 창 제목 크기": [
+[
+"11th verdict reflection — Home map description as a text column (above the 390 fold · removed 「Among them」 and stated units/periods differ) · reduced-motion legend seconds · AI notation sentence as a true sentence on all pages · Low window title size",
+"\"그중\" removed, not walking"
+],
+[
+"11th verdict reflection — Home map description moved into the text column (above the 390 fold · removed 「Among them」 and stated units/periods differ) · reduced-motion legend seconds · AI notation reworded so it is true on every page · Low window title size",
+"Moved into the text column, not made a column"
+]
+],
+"채점표 11·12차 · 넘긴 경미(6절)": [
+[
+"Scorecard 11·12th · deferred minor issues (section 6)",
+"deferred minor issues"
+]
+],
+"13차 판정 반영 — 도구 목록 초크 큰 답 = 교역 몫(수입 8.3%) · 외항선 큰 답 = 인천 전년 같은 달 대비 + 세 항만 막대 · 정렬 문구 · 막대 순서·소수 · 홈 「흐르는 점은 하늘 쪽뿐」·막대 = 각각 100%": [
+[
+"13th verdict reflection — Tool list chokepoint headline answer = trade share (import 8.3%) · Foreign-going vessel headline answer = Incheon compared to same month last year + three port bars · Sorting phrase · Bar order·decimal · Home 「Flowing dots are air only」·Bar = 100% each",
+"foreign-going vessels; dots are air only"
+]
+],
+"채점표 13·14차 · 넘긴 경미(7절) · STATUS": [
+[
+"Scorecard 13·14th · deferred minor issues (section 7) · STATUS",
+"deferred minor issues"
+]
+],
+"refresh — 수동 실행 deploy 입력(새 공표가 없어도 시험 뒤 main 이면 배포 · 배포 구간 증명) · 원천표 실행 실적 둘 · STATUS": [
+[
+"refresh — manual-run deploy input (deploy if on main after tests even without new publication · proves deploy path) · two execution records in source table · STATUS",
+"garbled; source table"
+]
+],
+"16차 판정 기록 — 채점표 8절 · 작업기록 · 원천표(원천 마지막 기준기가 성립하는 까닭)": [
+[
+"16th verdict record — scoring table section 8 · work record · source table (why the sources' latest reference periods hold)",
+"why last reference period holds"
+]
+],
+"자동 갱신 — 원천이 내면 사람 손 없이 지면이 바뀐다 · 16차-b 중대 0 (#77)": [
+[
+"automatic update — when the source publishes, pages change without human hands · 16th-b major 0 (#77)",
+"page changes, not surface"
+]
+],
+"전수조사 고침 — 접근성 위반 0(로고 이름 · 트리맵 대비·역할·칸 이름) · 출처명 중복 · 날짜 쪼개짐 · 쉼표 · 외항선 첫 3초 · 홈 규모 맥락 · 봇 워크플로 문지기(사고 131)": [
+[
+"full investigation fix — 0 accessibility violations (logo name · treemap contrast · role · cell name) · source name duplication · date splitting · comma · foreign-going vessel first 3 seconds · home scale context · bot workflow gatekeeper (incident 131)",
+"contrast, foreign-going vessel"
+]
+],
+"전수조사 17차 — 판정 뒤 고침(출처 줄 「외 N」 오분류 · 카카오 내비 출처 · 홈 신선도 인천공항 · 옛 보고서 넘김 문구) · 한 장 보고 · 채점표 9절 · STATUS · 작업기록": [
+[
+"full investigation 17th — fix after verdict (source line 「Other N」 misclassification · Kakao Navi source · home freshness Incheon Airport · old report redirect phrase) · one page report · scoring table section 9 · STATUS · work record",
+"foreign, carry-over phrase"
+]
+],
+"공개 알림 초안 — 외항선 2026-09(502척 · −15.8%) · 자동 갱신 뒤 게시 직전 대조 안내 · main 합침(문지기 들어간 뒤)": [
+[
+"public notification draft — foreign-going vessel 2026-09 (502 vessels · −15.8%) · guidance for comparison just before posting after automatic update · main merge (after gatekeeper included)",
+"foreign-going vessel"
+]
+],
+"PortWatch — 사업 문의 동선 끔(초크포인트 꼬리·바닥글 문장 · 홈 「귀사 숫자로」 목록 · 도구 목록 PortWatch 숫자) · 데이터 출처 「비상업 지면에만 씀」 · IMF 문의 초안 · 이용허락 시험": [
+[
+"PortWatch — business inquiry flow off (chokepoint page tail · footer sentence · home 「with your company's numbers」 list · tool list PortWatch numbers) · data source 「use on non-commercial pages only」 · IMF inquiry draft · permission test",
+"PortWatch chokepoint; non-commercial pages"
+]
+],
+"PortWatch — 도구 목록 머리말에서 이름 뺌 · 데이터 출처 「허락 필요 → 비상업 지면에만 씀」 · 공개 문장 「숫자를 싣지 않는다」 · 채점표 10절(18차-b 중대 0)": [
+[
+"PortWatch — remove name from tool list header · data source 「permission required → use on non-commercial pages only」 · public sentence 「we do not publish the numbers」 · scoring table section 10 (18th-b major 0)",
+"pages; numbers not published"
+]
+],
+"실물 점검 — 공개 직전 최종판(#79 배포 뒤) 한 번 더": [
+[
+"physical check — one more time final version just before public (after #79 deploy)",
+"after deploy, not publish"
+],
+[
+"Live check — once more on the final version just before going public (after #79 deploy)",
+"실물 점검 is live-site check, not physical"
+]
+],
+"홈 25차 판정 반영 — 트리맵 띠 그림 통째로(본래 비율 · 지면 재배치) · 화주 정의를 미공개 배정 기준으로 낮춤 · 「공공 통계와 공개 지도」 · 연락 문장 「물동량·원가」 · 공유 카드 연락 줄 · 관문 몫 최고 달 표기 · 「해외 소싱」 · reviewed() 정확 맞춤 · 대장 used_by": [
+[
+"Home 25th verdict reflection — Treemap band image entirely (original ratio · page rearrangement) · lowered shipper definition to undisclosed assignment criterion · \"Public statistics and public maps\" · contact sentence \"Cargo volume · cost\" · share card contact line · gateway share highest month notation · \"Overseas sourcing\" · matched reviewed() accurately · ledger used_by",
+"page, ledger, share card terms"
+],
+[
+"Home 25th verdict reflection — Treemap band image entirely (original ratio · page rearrangement) · softened shipper definition because the assignment criterion is undisclosed · \"Public statistics and public maps\" · contact sentence \"Cargo volume · cost\" · share card contact line · gateway share highest month notation · \"Overseas sourcing\" · reviewed() uses exact match · ledger used_by",
+"Definition softened because assignment criterion is undisclosed"
+]
+],
+"홈 26차 화면 판정 반영 — 띠 첫 그림 화물차·낮(「배송」 표제와 맞춤) · 「1·2·3시간 도달 범위」 · 띠 표지 「실제 지면 화면」(시뮬레이션 포함) · 「자동 넘김 멈춤」 · 1920 첫 화면 높이(아래 숫자 절이 걸리지 않게) · 좁은 화면 등시선 390 폭 촬영·자르는 자리 보정": [
+[
+"Home 26th screen verdict reflection — band first image truck·day (\"Delivery\" heading match) · \"1·2·3 hour reach range\" · band cover \"Actual page screen\" (including simulation) · \"Stop auto-advance\" · 1920 first screen height (so the numbers section below does not peek in) · narrow screen isochrone 390 width capture · cutting position correction",
+"page, avoid bottom section peeking"
+]
+],
+"홈 27차 화면 판정 반영(소스) — 390 접힘선 여유 · 지금 마디 진하게 · 트리맵 2:1 재배치 · 「실무 도구 5개 · 시뮬레이션 2개」 한 덩어리 · 「시뮬레이션」 용어 통일 · 연락 문장 「메일로 숫자를 보내 주세요」 · 맥주 게임 그림 차트만 · 숫자 절 정의 한 줄": [
+[
+"Home 27th screen verdict reflection (source) — 390 fold line margin · current node bold · Treemap 2:1 rearrangement · \"5 practical tools · 2 simulations\" one block · unified \"Simulation\" terminology · contact sentence \"Please send numbers by email\" · beer game image chart only · numbers section definition one line",
+"numbers section, not number cut"
+]
+],
+"홈 27차 사실 대조 반영 — 트리맵 설명 줄 「관세청이 인천으로 집계한 업체」(소재 단정 걷음) · 「주로 공공 통계와 공개 지도로」 · 최고 달 「이 지면 자료 22개월(기간)」 · 「최신 공표분으로 잰 숫자」 · 독자 줄 = 도구 지면 who · 바닥글 검수 표기 조건": [
+[
+"Home 27th fact comparison reflection — Treemap description line \"Companies aggregated by Korea Customs Service to Incheon\" (removed location assertion) · \"Mainly with public statistics and public maps\" · highest month \"This page's data 22 months (period)\" · \"Numbers measured by latest published portion\" · reader line = tool page's who · footer review notation condition",
+"page, not ground"
+]
+],
+"홈 28차 화면 판정 반영(소스) — 띠 그림 560 폭 촬영(이름표 제 크기) · 맥주 게임 그린 것만 · 마디 누를 자리 32px · 「이런 분께」 머리 진하게 · 1920 첫 화면 높이 상한 860 · 「공공 통계와 공개 지도, 시뮬레이션으로」 · 연락 「메일로 알려 주세요」 · 지면 꼬리 「물동량·원가」 · 카드 연락 줄 폭": [
+[
+"Home 28th screen verdict reflection (source) — band image 560 width capture (label proper size) · only what was drawn for beer game · node press area 32px · \"For people like this\" header bold · 1920 first screen height upper limit 860 · \"Public statistics and public maps, with simulation\" · contact \"Please let us know by email\" · page tail \"Cargo volume · cost\" · card contact line width",
+"page, not ground"
+]
+],
+"홈 28차 사실 대조 반영 — 숫자 절 CSV(home-now · 절의 숫자 전부 한 줄씩) · 바닥글·meta 「공공 통계와 공개 지도로」 · 등시선 설명 「계산한 도달 시간」": [
+[
+"Home 28th fact comparison reflection — numbers section CSV (home-now · all numbers in the section one line each) · footer·meta \"With public statistics and public maps\" · isochrone description \"Calculated reach time\"",
+"numbers section, not cut"
+]
+],
+"홈 29차 화면 판정 반영 — 좁은 화면 띠 그림 셋 모두 390 폭 촬영(제 크기 글자) · 독자 표 링크 밑줄 · 숫자 절 머리 줄바꿈": [
+[
+"Home 29th screen verdict reflection — all three narrow screen band images 390 width capture (proper size text) · reader table link underline · numbers section header line break",
+"numbers section header"
+]
+],
+"홈 29차 사실 대조 반영 — 좁은 화면에도 「22개월 중 가장 높은 달」 · 유통 짧은 줄 「수도권 화주」 · 트리맵 설명(rooms) 「관세청이 인천으로 집계한 업체」 · meta 「도구·시뮬레이션·노트」 · 숫자 절 CSV 수출·공항 몫 줄": [
+[
+"Home 29th fact comparison reflection — even on narrow screens \"Highest month among 22 months\" · distribution short line \"Metropolitan shipper\" · Treemap description (rooms) \"Companies aggregated by Korea Customs Service to Incheon\" · meta \"Tool · simulation · note\" · numbers section CSV export · airport share line",
+"numbers section CSV"
+]
+],
+"트리맵 지면·도구 목록 「인천 소재 기업」 → 「인천으로 집계된 업체」(배정 기준 미공개와 맞춤 · 30차 사실 대조 기존 경미)": [
+[
+"Treemap page·tool list \"Incheon based companies\" → \"Companies aggregated to Incheon\" (matched undisclosed assignment criterion · 30th fact comparison existing minor issue)",
+"page, not ground"
+]
+],
+"홈 제목 「50.5%」와 조사 「가」를 한 덩어리로 — 데스크톱에서 「가」가 둘째 줄 맨 앞에 혼자 감(채팅 공개판 검수) · 소개 「」를 같은 처리 · 크기 열둘 시험": [
+[
+"Home title 「50.5%」 and its subject particle as one chunk — on desktop the particle goes alone to the beginning of the second line (chat public board review) · treat the 「」 on About the same way · size twelve test",
+"Korean particle left; unreadable"
+],
+[
+"Home title 「50.5%」 and its subject particle as one chunk — on desktop the particle goes alone to the beginning of the second line (chat review of the public version) · treat the 「」 on About the same way · tested at twelve sizes",
+"공개판 is public version; twelve sizes, not size twelve"
+]
+],
+"npm audit — @modelcontextprotocol/sdk 고정판 1.31.0 → 1.32.1(새 권고 4건 · <=1.31.0 · dembrandt 경유 개발 의존성)": [
+[
+"npm audit — @modelcontextprotocol/sdk fixed version 1.31.0 → 1.32.1 (4 new advisories · <=1.31.0 · via dembrandt dev dependency)",
+"advisories, not recommendations"
+]
+],
+"홈 제목 「50.5%가」 한 덩어리 · npm audit 고정판 — 15차 판정 중대 0 (#76)": [
+[
+"Home title 「50.5%」 plus particle one chunk · npm audit fixed version — 15th verdict critical 0 (#76)",
+"Korean particle left"
+]
+],
+"자동 갱신 — 매일 refresh 워크플로(받기→파생→신선도→전체 시험→main·배포) · 원천별 「마지막 확인 · 다음 공표 예정」 · 숫자를 감싼 문장 데이터에서": [
+[
+"auto refresh — daily refresh workflow (fetch→derive→freshness→full test→main·deploy) · by source 「last check · next scheduled publication」 · sentences around numbers come from data",
+"by source; sentences from data"
+]
+],
+"봇 결과 넷 되돌림(data-v3 · mof-probe · s1-anchorage · gg-warehouse) — main 병합 push 가 경로 거르개를 깨워 이 PR 에 얹었다 · 범위 밖(공개 알림 초안 PR) · 실물 점검(live-check)은 남김": [
+[
+"revert four bot results (data-v3 · mof-probe · s1-anchorage · gg-warehouse) — the main merge push triggered the path filter and added them to this PR · out of scope (public notification draft PR) · keep live-check",
+"bot push woke workflows"
+]
+],
+"data-v3 봇 결과 되돌림 — 첫 push 에 깨어난 것을 취소했으나 늦어 커밋됐다(확인 시각만 7줄 · 사고 131) · 받기는 refresh 하나로": [
+[
+"revert data-v3 bot results — cancelled what woke up on first push but committed late (check time 7 lines · incident 131) · fetching is done by refresh only",
+"fetch handled only by refresh"
+],
+[
+"revert data-v3 bot results — the run triggered by the first push was cancelled too late and got committed (only 7 check-time lines · incident 131) · fetching is done by refresh only",
+"Cancelled too late, so it was committed"
+]
+],
+"data-v3 봇 결과 되돌림(9eb6ff5 · 확인 시각 7줄) — 첫 push 에 깨어난 것을 취소했으나 늦어 커밋됐다(사고 131) · 받기는 refresh 하나로": [
+[
+"revert data-v3 bot results (9eb6ff5 · check time 7 lines) — cancelled what woke up on first push but committed late (incident 131) · fetching is done by refresh only",
+"fetch handled only by refresh"
+],
+[
+"revert data-v3 bot results (9eb6ff5 · 7 check-time lines) — the run triggered by the first push was cancelled too late and got committed (incident 131) · fetching is done by refresh only",
+"Cancelled too late, so it was committed"
+]
+],
+"갱신 무인화 ①~⑤ — 핵심 숫자 한 곳(facts) · 초안 틀 생성 · 해석 문장 대장·문장확인 PR · 갱신 지연 표시·자동경보 · 주 1회 실물 점검 · 띠 그림 guard(사고 133)": [
+[
+"Update automation ①~⑤ — Core numbers in one place (facts) · Draft template generation · Interpretation sentence ledger/sentence check PR · Update delay display/automatic alarm · Weekly physical inspection · Strip image guard (incident 133)",
+"page guard; chart is strip image"
+]
+],
+"판정 반영 — 받기 실패를 숨기던 종료 코드(kr_apis · vessel 최근 달 삭제) · 공표 예정 10일 넘김 안전망 · 갱신 지연 문구를 원천 하나로 · 분류 낱말 · 대부분 70% · 초안 조사 · 짧은 값 검사 · 띠 그림 180분 숨김": [
+[
+"Verdict reflection — Exit code that was hiding fetch failure (kr_apis · vessel recent month deletion) · Safety net for exceeding 10 days of scheduled publication · Update delay phrase to a single source · Classification words · Most 70% · draft particles · Short value check · hide strip image after 180 min",
+"fetch failure; drafts particle; strip image"
+]
+],
+"판정 반영 2 — 갱신 지연을 자료 이름 전체로 · 상태별 줄(갱신 지연 / 자동 받기 실패) · 날짜 줄바꿈 막음 · kr_apis 401 을 인증으로 · 초안 갈래 조사": [
+[
+"Verdict reflection 2 — Update delay with full data name · Lines by status (update delay / auto-fetch failure) · Prevent date line break · kr_apis 401 as authentication · draft particle choice",
+"particle, not investigation"
+]
+],
+"자동 받기 실패 상자를 갱신 지연보다 약하게(회색) — 화면 3차 판정 경미": [
+[
+"Auto-fetch failure box weaker than update delay (gray) — Screen 3rd verdict minor",
+"fetch, not receive"
+],
+[
+"Automatic receive failure box weaker than update delay (gray) — Screen 3rd verdict minor",
+"The first translation was right. Correction withdrawn."
+]
+],
+"모의 판정 요약을 로그에도(tee) — main 대비 바뀐 핵심 숫자 · live 초안 · 지면 답 · 띠 그림 · 지연 상자 · 해석 문장 상태": [
+[
+"Simulation verdict summary also to log (tee) — Core numbers changed compared to main · live draft · Page answer · Strip image · Delay box · Interpretation sentence status",
+"strip image; page"
+]
+],
+"data-v3 도 live 초안 · 핵심 숫자 · 홍보 초안을 다시 만든다(날짜 폴더 0) — 브랜치 실행이 만든 content-queue/2026-10-22(내린 도구 초안 포함) 걷음": [
+[
+"data-v3 also live draft · Core numbers · recreate promo drafts (date folder 0) — removed content-queue/2026-10-22 (including drafts for removed tools) created by branch execution",
+"removed folder, not fetched"
+]
+],
+"실물 점검 목록 — 공개 지면 13(#70 브랜치와 같은 목록) · 회차 올림": [
+[
+"Physical inspection list — Public pages 13 (#70 branch same list) · bump round",
+"revision bumped"
+],
+[
+"Live check list — 13 public pages (same list as #70 branch) · bump round",
+"실물 is live site, not physical"
+]
+],
+"지면 숫자 전수 분류(흔들어 보기 실측) — 326개 중 ① 184 · ② 116 · ③ 26(전부 배송 등시선) · ③ 0 방안 · 지면별 개편 판단": [
+[
+"Full classification of page numbers (shake and see actual measurement) — Out of 326: ① 184 · ② 116 · ③ 26 (all delivery isochrones) · ③ 0 plans · Reform judgment by page",
+"shipping means delivery isochrones"
+],
+[
+"Full classification of page numbers (measured by perturbing the data) — Out of 326: ① 184 · ② 116 · ③ 26 (all delivery isochrones) · plan to bring ③ to 0 · redesign decision per page",
+"Plan to reach zero, not zero plans"
+]
+],
+"홈 세 축 — 19차 판정 반영: 화주 정의를 모든 폭에 · 질문 대상 맞춤 · 생활소비재 · 뺀 류 공개 · 출처에 물류창고 · 하늘길 = 대권 계산": [
+[
+"Home three axes — 19th verdict reflection: Shipper definition to all widths · question audience matched · Consumer goods · excluded categories disclosed · Warehouse in source · Airway = Great circle calculation",
+"removed categories; warehouse"
+]
+],
+"홈 세 축 — 20차 판정 반영: 390 접힘선 위 인천 · 무역 줄 수출 % 뺌 · 화주 정의(수입자·수출자) · 짧은 판 · 281 · CI 바닥글 시험 안정화": [
+[
+"Home three axes — 20th verdict reflection: 390 fold lines above Incheon · Removed export % from trade line · Shipper definition (importer·exporter) · short version · 281 · CI footer test stabilization",
+"판 is version; Korean left"
+],
+[
+"Home three axes — 20th verdict reflection: Incheon above the fold at 390 width · Removed export % from trade line · Shipper definition (importer·exporter) · short version · 281 · CI footer test stabilization",
+"Incheon above the 390 fold; relation reversed"
+]
+],
+"실물 점검 5회차 — #82 홈 세 축 배포(13:58Z) 뒤 공개판": [
+[
+"Physical inspection 5th round — #82 Home three axes deployment (13:58Z) public version",
+"public version after deploy"
+],
+[
+"Live check round 5 — public version after #82 home three axes deploy (13:58Z)",
+"실물 is live site, not physical"
+]
+],
+"자동 갱신 2026-10-22 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-10-22 — Reflecting source publication (refresh workflow · test pass)",
+"source publication, not announcement"
+]
+],
+"품질기준 Q9 선커밋 — 홈 첫 화면 3초 = 정체성·대상·얻는 것·연락 이유(10/22 선장님 방향 전환 · 채점보다 먼저)": [
+[
+"Quality criterion Q9 commit made before the data — Home first screen 3 seconds = identity·target·what is gained·reason to get in touch (10/22 Captain's direction change · before grading)",
+"advance commit ok; grading fine"
+],
+[
+"Quality criterion Q9 committed in advance — Home first screen 3 seconds = identity·audience·what is gained·reason to get in touch (10/22 Captain's direction change · before grading)",
+"선커밋 is committed in advance; 대상 is audience"
+]
+],
+"원천표 실행 실적 — 월 1회 층 첫 실행(10/21) · main 예약 첫 실행(10/22 00:51Z · 2시간 14분 지연 · 성공 · 배포)": [
+[
+"Source table execution record — Monthly tier first execution (10/21) · main scheduled first execution (10/22 00:51Z · 2 hours 14 minutes delay · success · deployment)",
+"source table, not announcement"
+]
+],
+"품질기준 Q9(누가 더함)·Q10(살아 있는 작업실) 선커밋 — 홈 시안 v3(10/22) 구현 전": [
+[
+"Quality criterion Q9 (adds who)·Q10 (living workshop) commit made before the data — Home draft v3 (10/22) before implementation",
+"who is adding; wrong"
+],
+[
+"Quality criterion Q9 (now also asks \"who\")·Q10 (living workshop) committed in advance — before implementing home draft v3 (10/22)",
+"선커밋 is committed in advance; \"who\" added"
+]
+],
+"홈 24차 화면 판정 경미 반영 — 띠 그림 16:9·제 크기 촬영(이름표 읽힘 · 가장자리 잘린 이름표 숨김) · 설명 줄은 그림 아래 · 「얻는 것」 문구 · 넘김 멈춤 · 지면 꼬리 문의 메일이 주 단추 · 출처 꼬리 접기 · 노트 0 단계 숨김 · 최신 공표 숫자": [
+[
+"Home 24th screen verdict minor reflection — Strip image 16:9, captured at actual size (name tag readable · hide edge-cut name tag) · description line below image · \"what is gained\" phrase · pause auto-advance · page tail inquiry email is main button · source tail collapse · note step 0 hide · latest announced number",
+"strip image, pause auto-advance"
+]
+],
+"홈 24차 사실 대조 반영 — 첫 화면 표에서 초크포인트(PortWatch 상업 허락 필요) 뺌·시험 · 띠 셋째 = 맥주 게임(환율 선이 원가로 읽혔다) · 「공공 데이터를 바탕으로」 · 지면 꼬리 메일만(LinkedIn 은 소개) · 축 작은 말·절 머리 사슬 서사 걷음 · 그림 2:1·지면 글 숨김 · 홈 og:type website · 제목 중복": [
+[
+"Home 24th fact comparison reflection — Removed chokepoint (PortWatch commercial permission required) from first screen table · test · third strip = beer game (exchange rate line read as cost) · \"based on public data\" · page tail email only (LinkedIn is introduction) · axis small words·section header chain narrative removed · image 2:1·text in images hidden · home og:type website · title duplication",
+"chokepoint; strip image"
+]
+],
+"사고 135 — 일시 오류(아직 지연 아님)가 신선도 시험을 빨갛게 해 배포를 막던 빈틈 · 지면 원천이 전부 받기 실패면 「원천 확인」 날짜 없음이 맞다": [
+[
+"incident 135 — loophole where a temporary error (not yet delay) made freshness test red and blocked deployment · if all of a page's sources fail to receive, it is correct to have no 「source verification」 date",
+"page sources"
+]
+],
+"부트 검사 초록 — #11·#12 판정이 선커밋 창 밖 달을 거른다(사고 136) · li-12 게시물 주소 기록 · 11/17 28일 재검토 표 틀": [
+[
+"boot check green — #11·#12 verdicts now filter months outside the pre-committed window(incident 136) · li-12 post address recording · 11/17 28-day re-review table frame",
+"month filtered, not moon"
+]
+],
+"kogl_check — KOSIS 이용조건: 첫 화면·OpenAPI 화면의 저작권·약관 고리를 따라가 조건 문장을 옮긴다(Actions · 키 없음)": [
+[
+"kogl_check — KOSIS terms of use: follow copyright·terms links of first screen·OpenAPI screen and copy the condition sentences(Actions · no key)",
+"follow links, copy sentences"
+]
+],
+"사고 137 — KOSIS 키가 들어오자 첫 refresh 가 신선도 시험에서 빨강(받는 쪽만 있고 쓰는 지면이 없음)": [
+[
+"incident 137 — as soon as KOSIS key comes in, first refresh is red in freshness test (only receiver exists and no page uses it)",
+"fetched but no page uses it"
+]
+],
+"유통 줄 판정 반영 — 출처 줄 「외 N」 셈(Trust: 「이용지침」을 이용 조건으로) · 대장 자료 이름 중복 걷음 · 「온라인쇼핑 거래액」 · 전년비 소수 한 자리 · 정의 문장(이 사이트가 계산한 것 · 이 표는 전국 합만 · 유통 달이 다를 수 있음) · 출처 단위에 조 원": [
+[
+"distribution line verdict reflection — source line 「etc. N」 count (Trust: using 「use guidelines」 as condition of use) · remove duplicate among ledger data names · 「online shopping transaction amount」 · year-on-year one decimal place · definition sentence (calculated by this site · this table is nationwide total only · distribution month may differ) · source unit trillion won",
+"trillion won unit; ledger"
+],
+[
+"distribution line verdict reflection — source line 「etc N」 calculation (Trust: using 「use guidelines」 as condition of use) · remove duplicate among ledger data names · 「online shopping transaction amount」 · year-on-year one decimal place · definition sentence (calculated by this site · this table is nationwide total only · distribution month may differ) · source unit trillion won",
+"The first translation was right. Correction withdrawn."
+]
+],
+"③ 레이더 탐침 — 공공기관 채용정보·기업마당·K-Startup 원천을 Actions 에서 한 번씩 불러 응답 코드·건수·칸 이름만 남긴다(행 값 0 · 개인정보 0)": [
+[
+"③ Radar Probe — Calls public institution recruitment info · Bizinfo · K-Startup sources once from Actions and leaves only response code · count · column name (row value 0 · personal info 0)",
+"company support portal name"
+],
+[
+"③ Radar Probe — Calls public institution recruitment info · Gieopmadang · K-Startup sources once from Actions and leaves only response code · count · column name (row value 0 · personal info 0)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"콘텐츠 큐 시험 — 틀 전체 판은 머리 posts: 가 적은 절을 댄다(채널 하나짜리 틀 kosis-retail 이 고정 세 절에 막힘) · 초안 사실 대조 경미 반영(맥주 게임 문장 = 시뮬레이션 쪽 말 · 블로그 제목 달 명시 · 「공개 원천만」 → 카카오 대조 밝힘 · AI 심사관·자동 갱신 구분 · AI 초안 표기)": [
+[
+"Content Queue Test — the full template uses the sections listed in its posts: header (single-channel template kosis-retail was blocked by the fixed three sections) · minor reflection of draft fact-check (Beer game sentence = simulation side words · blog title month specification · 「Only public sources」 → Kakao comparison revealed · AI examiner · automatic update distinction · AI draft notation)",
+"template; post sections"
+]
+],
+"③ 탐침 v3 밖으로(tools-build/v3/** 를 고치면 data-v3 가 깨어나 등시선·입찰 파생을 브랜치에 커밋했다 — 그 봇 커밋은 되돌림 6c4228a) · 2회차: 명세 비동기 조각에서 요청 주소 · 없으면 알려진 후보([미확인])": [
+[
+"③ Probe moved out of v3 (fixing tools-build/v3/** wakes up data-v3, committed isochrone · bid derivatives to branch — that bot commit is revert 6c4228a) · 2nd round: request address from specification asynchronous fragment · if none, known candidates ([unconfirmed])",
+"probe moved out of v3 folder"
+]
+],
+"B8 — 지면 끝 꼬리에 뉴스레터 한 줄(/go/newsletter-tail · UTM tail · 새 창 · 필명 물류로그 · PortWatch 지면 0) · 이동 지면 조사 「(으)로」 → 받침으로 고름 · 실물 점검 지면 목록에 이동 지면 · 채점표 38차(화면·사실 중대 0) · 위임문 10/23 · 작업기록·STATUS": [
+[
+"B8 — One line newsletter at the end of the page tail (/go/newsletter-tail · UTM tail · new window · pen name Logistics Log · PortWatch page 0) · redirect-page particle (eu)ro now chosen by final consonant · redirect pages added to physical check list · grading sheet 38th (screen · fact major 0) · delegation text 10/23 · work log · STATUS",
+"Korean particle left"
+]
+],
+"되돌림 — 배포 전 실물 점검 봇 커밋(e1e9daa · 새 이동 지면이 아직 404 · 어긋남 1 은 배포 전이라 맞다) · 배포 뒤 다시 잰다": [
+[
+"revert — Physical check bot commit before deployment (e1e9daa · new redirect page is still 404 · mismatch 1 is correct because it is before deployment) · measure again after deployment",
+"redirect page"
+],
+[
+"revert — live check bot commit before deployment (e1e9daa · new redirect page is still 404 · mismatch 1 is correct because it is before deployment) · measure again after deployment",
+"실물 is live site, not physical"
+]
+],
+"Merge pull request #97 — B8 지면 끝 뉴스레터 한 줄 · 이동 지면 조사 · 위임문 10/23": [
+[
+"Merge pull request #97 — B8 page end newsletter one line · redirect-page particle fix · delegation text 10/23",
+"redirect page particle"
+]
+],
+"채널 검사 — 측심 링크가 내린 지면(옮긴 주소)·빌드에 없는 지면이면 FAIL(사고 140 · 내린 지면도 200 이라 --net 이 못 잡았다) · PR 40차 전후 그림": [
+[
+"Channel inspection — FAIL if Cheuksim link is a removed page (moved address) or a page not in the build (incident 140 · because removed page was also 200, --net could not catch it) · before/after images of PR round 40",
+"before/after images; removed page"
+]
+],
+"자동 갱신 2026-10-24 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Auto update 2026-10-24 — Reflect newly published source data (refresh workflow · test passed)",
+"\"Original published portion\""
+]
+],
+"refresh 빨강 원인 — 레이더 스냅샷 날짜가 지면에서만 숫자가 됐다(사고 141) · 날짜·건수 우연 통과 걷기": [
+[
+"refresh red cause — Radar snapshot date became numbers only on the page (incident 141) · removed accidental passes of dates and counts",
+"accidental pass removed, not walking"
+]
+],
+"자동 갱신 2026-10-26 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Auto update 2026-10-26 — Reflect newly published source data (refresh workflow · test passed)",
+"source publication"
+]
+],
+"작업기록 — refresh 수동 실행 2회 결과(1회차 시험 초록·커밋 경합 · 2회차 초록)": [
+[
+"Work log — refresh manual execution 2 times results (1st run tests green · commit race · 2nd run green)",
+"green, not abstract"
+]
+],
+"자동 갱신 2026-10-27 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-10-27 — reflect source publication (refresh workflow · test passed)",
+"source publication"
+]
+],
+"자동 갱신 2026-10-30 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-10-30 — reflect source publication (refresh workflow · test passed)",
+"source publication"
+]
+],
+"npm audit 새 공지(사고 143) — overrides 로 고친 판 · 매일 audit-watch · 11/17 근거 중간 집계 · 12/9 연락 초안 대기열 ct-01~05 (#106)": [
+[
+"npm audit new notice (incident 143) — version fixed with overrides · daily audit-watch · 11/17 basis intermediate aggregation · 12/9 contact draft queue ct-01~05 (#106)",
+"fixed version, not verdict"
+]
+],
+"자동 갱신 2026-10-31 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-10-31 — reflect source publication (refresh workflow · test passed)",
+"source publication, not original"
+]
+],
+"자동 갱신 2026-11-01 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-11-01 — reflect source publication (refresh workflow · test passed)",
+"source publication, not original"
+]
+],
+"주간 루틴 2026-11-01 — 물동량 페이지에 2026-09 반영 · 4번 축 원천 재확인(막힘) · li-14 초안 (#108)": [
+[
+"Weekly routine 2026-11-01 — reflect 2026-09 on cargo volume page · re-verify axis 4 source (blocked) · li-14 draft (#108)",
+"axis 4 source, not original"
+]
+],
+"자동 갱신 2026-11-02 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)": [
+[
+"Automatic refresh 2026-11-02 — reflect source publication (refresh workflow · test passed)",
+"source publication, not original"
+]
+],
+"문장 확인 PR 본문 — 바뀐 해석 문장마다 「지금 공개판 문장 → 새 문장」(모의 M3 #87 에서 목록이 비었다) · 모의 요약 외항선 지면 답 추출 고침": [
+[
+"Sentence check PR body — For each changed interpretation sentence 「current public sentence → new sentence」(list was empty in mock M3 #87) · Fixed mock summary foreign-going vessel page answer extraction",
+"foreign-going vessel"
+]
+],
+"live-check ⑦ 홍보 초안 숫자 = 공개판(이름별 · 공개 지면 실물) · 사고 134(예측 원장 add 누락) · 작업기록(판정·모의 3종 결과)": [
+[
+"live-check ⑦ promotion draft numbers = public version (by name · actual public pages) · incident 134 (prediction ledger add omission) · work records (verdict · 3 types of mock results)",
+"public pages"
+]
+],
+"Merge pull request #85 — 갱신 무인화(과제 3) · 띠 그림 승용차·낮 통일 · 독립 판정 화면 33차·사실 32차 중대 0 · 모의 3종 실행 증명": [
+[
+"Merge pull request #85 — update unmanned automation (task 3) · strip image unified to passenger car, daytime · independent verdict screen 33rd·fact 32nd major 0 · 3 types of mock execution proof",
+"strip image"
+]
+],
+"main 합침(#85 갱신 무인화) — 공개 알림 초안은 틀 → live 판(content-queue/live/launch.md)으로 · 옛 손 초안(2026-10-20/launch.md) 걷음 · 대기열 li-12·th-01 문안 경로": [
+[
+"Merge main (#85 update unmanned automation) — public notification draft moved from template → live version (content-queue/live/launch.md) · removed old hand draft (2026-10-20/launch.md) · queue li-12·th-01 text path",
+"template, not Korean"
+]
+],
+"닫기 3건 — 경미 지적 5 · 대기열 채널별 게시 파일 · 실물 점검 ⑧(띠 그림 = 등시선 지면) main": [
+[
+"Close 3 cases — minor points 5 · queue channel-specific posting files · physical check ⑧ (strip image = isochrone page) to main",
+"strip image"
+],
+[
+"Close 3 cases — minor points 5 · queue channel-specific posting files · physical check ⑧ (strip image = isochrone page) main",
+"The first translation was right. Correction withdrawn."
+]
+],
+"대기열 li-12·th-01 → 채널별 게시 파일(content-queue/live/li-12.md · th-01.md) — #70 머지분 위에서 FAIL 2 → 0": [
+[
+"queue li-12·th-01 → channel-specific posting files (content-queue/live/li-12.md · th-01.md) — FAIL 2 → 0 on top of the merged #70",
+"FAIL 2 to 0 on top of #70"
+],
+[
+"queue li-12·th-01 → channel-specific posting files (content-queue/live/li-12.md · th-01.md) — FAIL 2 → 0 above #70 merge portion",
+"The first translation was right. Correction withdrawn."
+]
+],
+"독립 판정 4차 경미 반영 — 지연 상자 자료만 출처 줄 앞으로(전부 펼침 8줄 → 3줄) · 출발 이름표 순서 복원·고리 거리 24·대체 자리 · 도구 초안에 출발 시각": [
+[
+"Independent verdict 4th minor reflection — only delay-box sources moved to the front of the source line (all expanded 8 lines → 3 lines) · restored departure name tag order · ring distance 24 · replacement seat · departure time in tool draft",
+"delayed-box material only moved up"
+],
+[
+"Independent verdict 4th minor reflection — only delay-box sources moved to the front of the source line (all expanded 8 lines → 3 lines) · restored departure name tag order · ring distance 24 · fallback label position · departure time in tool draft",
+"Fallback position, not replacement seat"
+]
+],
+"배포 전 실물 점검 결과(봇 커밋)를 main 판으로 되돌림 — 옛 공개판 대상이라 어긋남 4는 기대값(⑧ 상태 파일 404 등) · 캡처는 main 에 두지 않는다": [
+[
+"revert pre-deployment physical check results (bot commit) to the main version — mismatch 4 is expected value because it was for the old public version (⑧ status file 404, etc.) · do not leave captures in main",
+"version, mismatches"
+],
+[
+"Revert pre-deployment live check results (bot commit) to the main version — 4 mismatches are expected because it checked the old public version (⑧ status file 404, etc.) · captures are not kept in main",
+"실물 is live site; four mismatches"
+]
+],
+"작업기록 — 10/23 낮 레이더 탐침 5~8회차 · 선커밋 §6 · 첫 스냅샷 · 지면 · 홍보 틀 · 35차 경미": [
+[
+"Work log — 10/23 daytime radar probe 5~8th round · commit made before the data §6 · first snapshot · page · promotion template · 35th minor",
+"page, not ground"
+],
+[
+"Work log — 10/23 daytime radar probe 5~8th round · advance commit §6 · first snapshot · page · promotion template · 35th minor",
+"선커밋 is committed in advance"
+]
+],
+"레이더 — 39차 화면 판정 경미 반영(출처 줄을 목록 아래로 · 제목 「항만·공항·무역」으로 이름표와 맞춤 · 지역 단추 겹침 설명 · 채용은 지역으로 안 거른다는 한 줄 · 가운뎃점 줄머리 막음)": [
+[
+"Radar — 39th screen verdict minor reflection (source line below list · title matched with label as 「Port·Airport·Trade」 · region button overlap explanation · one line that recruitment is not filtered by region · prevent middle dot at line start)",
+"bullet blocking unreadable"
+]
+],
+"레이더 — 39차 사실 대조 경미 반영(한계: 비수도권 소관 사업도 셋 다 · 규칙 접기에 §6 문장 · CSV 칸 이름 · 선커밋 §7 바꿈) · 채점표 39차(화면·사실 중대 0) · STATUS · 작업기록": [
+[
+"Radar — 39th fact check minor reflection (limitation: non-capital-region agency projects also in all three · fold rule with §6 sentence · CSV column name · commit made before the data §7 change) · scoring sheet 39th (screen·fact major 0) · STATUS · work log",
+"other-region projects all three"
+],
+[
+"Radar — 39th fact check minor reflection (limitation: non-capital-region agency projects also in all three · §6 sentence added to the rules fold · CSV column name · advance commit §7 changed) · scoring sheet 39th (screen·fact major 0) · STATUS · work log",
+"§6 text added to rules fold; advance commit"
+]
+],
+"실물 점검 지면 목록에 /tools/radar.html(#98 배포 뒤 공개판을 잰다)": [
+[
+"Add /tools/radar.html to physical check page list (measure public version after #98 deploy)",
+"page list; measures public version"
+],
+[
+"Add /tools/radar.html to the live check page list (measures the public version after #98 deploy)",
+"실물 is live site, not physical"
+]
+],
+"실물 점검 링크 전수 — 연결 실패는 5초 뒤 한 번 더(레이더 기업마당 원문 링크가 회차마다 다른 공고에서 끊김 · 같은 호스트 70건 200 · 다시 끊기면 그대로 깨짐)": [
+[
+"Physical check link full inspection — connection failure retry once after 5 seconds (radar Bizinfo original link breaks in different announcements each round · same host 70 cases 200 · if it breaks again, stays broken)",
+"Bizinfo; announcements"
+],
+[
+"Live check of all links — connection failure retry once after 5 seconds (radar Bizinfo source links fail on a different announcement each round · same host 70 cases 200 · if it breaks again, counts as broken)",
+"실물 is live site; different announcement each round"
+]
+],
+"Merge pull request #99 — 실물 점검 레이더 지면 · 연결 실패 재시도 · #98 배포 뒤 결과 · 위임문 10/24": [
+[
+"Merge pull request #99 — physical check radar page · connection failure retry · results after #98 deployment · Mandate 10/24",
+"page, not ground"
+],
+[
+"Merge pull request #99 — radar page in live check · connection failure retry · results after #98 deployment · Mandate 10/24",
+"실물 is live site, not physical"
+]
+],
+"경미 40차 — 초크포인트 운임 % 를 화면 정수로 · 호르무즈 예시 끝점 울산 · 운임 KCCI 마지막 공표 주 따로 · 등시선 틀 끝 이름표 당김(좁은 화면 이천) · 출발 고리 ±20(김포) · 출처 꼬리 이용 조건 출처별 한 줄 · 유형 중복 걷음 · tb-01/nl-01 레이더 줄 · li-03/04/05/08/09/10 보류(링크 지면 내림)": [
+[
+"Minor 40th — chokepoint freight % to screen integer · Hormuz example endpoint Ulsan · freight KCCI last announcement week separately · pull in isochrone edge labels (narrow screen Icheon) · origin ring ±20 (Gimpo) · source tail usage condition by source one line · remove type duplicates · tb-01/nl-01 radar line · li-03/04/05/08/09/10 suspension (linked pages removed)",
+"label pull, link page removed"
+]
+],
+"정정 이력 PR 경미 넷 — 수출 두 배 설명 · 예시 줄 억 원 · /data.html 갱신일 · Q9 세는 법 (#110)": [
+[
+"four minor items on correction history PR — export double explanation · 100-million-won unit in example line · /data.html update date · how to count Q9 (#110)",
+"\"Gyeongmi Net\" = four minor items; unit"
+]
+],
+"몫 — AI 기여 영수증 첫 판": [
+[
+"share — AI contribution receipt first version",
+"몫 means share; 판 version"
+]
+],
+"판2: 영수증 디자인 다시 짓기, 검토 둘 반영": [
+[
+"v2: redesign receipt, reflect two reviews",
+"판 is version"
+]
+],
+"판3: A·B·C 이름 바로잡기, 경계 판정, 결과 링크, 40자 문구": [
+[
+"v3: correct A·B·C names, boundary verdict, result link, 40 character phrase",
+"판 is version"
+]
+],
+"home-now CSV — KOSIS 유통 줄이 실릴 때는 지면에서 내린 생활소비재 두 줄을 싣지 않는다(2차 사실 대조 경미)": [
+[
+"home-now CSV — When KOSIS retail lines are loaded, do not load two lines of consumer goods removed from the page (2nd fact comparison minor)",
+"removed from page, not ground"
+]
+],
+"관세환율 주간 파일은 main 판 유지 — 브랜치 refresh 가 포털 빈 응답으로 앞 12주를 잃은 판(146→134주 · 90% 문턱 통과)을 이 PR 로 main 에 넣지 않는다(마지막 주 2026-10-18 은 같다)": [
+[
+"Keep main version of weekly customs exchange rate file — the branch refresh version lost the earliest 12 weeks to an empty portal response (146→134 weeks · 90% threshold passed), do not put this into main with this PR (last week 2026-10-18 is the same)",
+"FX rate, not tariff; verdict"
+]
+],
+"STATUS·인계·작업기록 — 유통 축 KOSIS 닫힘(#95 · 사고 137) · 관세환율 주간 파일 빈 주 덮어쓰기는 남은 것": [
+[
+"STATUS·handover·work log — Retail axis KOSIS closed (#95 · incident 137) · customs exchange rate weekly file empty week overwrite is remaining",
+"customs exchange rate"
+]
+],
+"실물 점검 ⑨ — 공개판 홈 유통 줄 = 파생 파일(KOSIS 값·달 · 없으면 종전 줄) · 갈리면 자동경보": [
+[
+"Physical check ⑨ — Public version home retail line = derived files (KOSIS value · month · if none, previous lines) · if split, automatic alarm",
+"public version, not verdict"
+],
+[
+"Live check ⑨ — home retail line on the public version = derived file (KOSIS value · month · if none, the previous line) · automatic alert if they differ",
+"갈리면 means if they differ; live check"
+]
+],
+"선커밋 — B8 뉴스레터 리드 장치(지면 끝 꼬리 한 줄 · /go/newsletter-tail) · B10 티스토리·Beehiiv 채널 기준(필명 물류로그 · 측심 링크 UTM · 게시·발송 = 선장님) — 구현 전": [
+[
+"commit made before the data — B8 newsletter lead capture (one line at the end of the page · /go/newsletter-tail) · B10 Tistory·Beehiiv channel criterion (pen name Logistics Log · Cheuksim link UTM · post·send = Captain) — before implementation",
+"page; lead capture"
+],
+[
+"committed in advance — B8 newsletter lead capture (one line at the end of the page · /go/newsletter-tail) · B10 Tistory·Beehiiv channel criterion (pen name Logistics Log · Cheuksim link UTM · post·send = Captain) — before implementation",
+"선커밋 is committed in advance"
+]
+],
+"판4s2: 판정 규칙 설명 문단·갈림 문장을 실제 규칙과 맞춤": [
+[
+"Ver 4s2: matched rule-explanation paragraph and verdict-split sentence with actual rules",
+"판 is version; diverging sentence"
+]
+],
+"README: 쓰는 사람·상황, 데이터 쓰는 법, 실행·배포 방법 / 진단서에 분야 순위 출처 링크, GenRank 503도 초읽기 뒤 재시도, 버튼 높이 44px": [
+[
+"README: users·situations, how to use data, execution·deployment method / field ranking source link in diagnosis report, retry GenRank 503 after countdown, button height 44px",
+"users, not writer; countdown"
+]
+],
+"진단서 화면: AI 이름을 실제 측정 이름에 맞춤, 모바일 답 개수 줄바꿈 막음": [
+[
+"Diagnosis report screen: match AI name to actual measurement name, prevent answer counts wrapping on mobile",
+"answer count line break"
+]
+],
+"2차 판: 사실대로 고친 문구, 업종 전환, 순위 추이, 지역 순위, 순위 밖 업체 안내": [
+[
+"v2: phrases corrected to facts, industry switching, ranking trend, regional ranking, guidance for companies outside ranking",
+"version 2; industry switching"
+]
+],
+"사이트 주소 뒤 조사를 끝 도메인 소리로 고름(kurly.com을, unpa.me를)": [
+[
+"Choose the particle after a site address by the final domain's sound (kurly.com, unpa.me)",
+"particle chosen by domain sound"
+]
+],
+"캐시 판 v10": [
+[
+"Cache version v10",
+"판 is version"
+]
+],
+"사실 검수 1회 지적 반영: 대신 나온 이름 세는 법·지점 포함 범위·주소 검색 정렬·안내 문구 인용을 실제와 맞춤, 캐시 판 v12": [
+[
+"Reflecting 1st fact review points: matching how to count names that appear instead, branch inclusion scope, address search sorting, and guide phrase citations to actuals, cache version v12",
+"판 is version; branch scope"
+]
+],
+"사실 검수 2회 지적 반영: README의 되묻기 답 세기·네이버 지도 예외·호환 캡슐·검색 결과 문구 인용을 실제와 맞춤": [
+[
+"Reflecting 2nd fact review points: matching README's repeat-query answer counting, Naver Map exceptions, compatible capsules, and search result phrase citations to actuals",
+"compatible capsule; re-ask"
+],
+[
+"Reflecting 2nd fact review points: matching README's counting of answers that ask a question back, Naver Map exceptions, compatible capsules, and search result phrase citations to actuals",
+"되묻기 is asking back, not repeating queries"
+]
+],
+"레이더 탐침 — 포털 검색이 끊겨도 아는 주소는 부른다(4회차 b23027f: 검색 셋 다 시간 초과 → 호출 0) · 아는 주소면 비동기 조각 안 읽음 · 포털 불통이면 명세도 안 읽음(잡 한도 15분)": [
+[
+"Radar probe — call known addresses even if portal search is disconnected (4th round b23027f: all three searches timed out → 0 calls) · if known address, do not read asynchronous fragments · if portal is down, do not read specification (job limit 15 min)",
+"search sets"
+]
+],
+"레이더 탐침 6회차 — 키가 열렸다(5회차 4658917: 넷 다 200 · 채용 114,931 · 지원사업 1,457 · K-Startup 공고 30,417 · 사업 511) · 채용·K-Startup JSON 꼴을 못 읽어 칸 이름이 비었다 → 가장 긴 사전 목록을 행으로 · 100행 칸 합집합·채움 수 · 분류 꼴 칸만 값 분포(담당자·연락처 이름은 먼저 뺀다)": [
+[
+"Radar probe 6th round — key opened (5th round 4658917: all 4 are 200 · recruitment 114,931 · support project 1,457 · K-Startup announcement 30,417 · project 511) · cannot read recruitment·K-Startup JSON format so column names are empty → use longest dictionary list as row · 100-row column union·fill count · value distributions only for category-like columns (remove manager·contact name first)",
+"large dictionary list; meaning"
+],
+[
+"Radar probe 6th round — key opened (5th round 4658917: all 4 are 200 · recruitment 114,931 · support project 1,457 · K-Startup announcement 30,417 · project 511) · cannot read recruitment·K-Startup JSON format so column names are empty → use longest dictionary list as row · 100-row column union·fill count · value distribution for classification format columns only (remove manager·contact name first)",
+"The first translation was right. Correction withdrawn."
+]
+],
+"레이더 수집기 — tools-build/radar.py(선커밋 §6 그대로 · 채용 진행 중 전부 → 기관 열한 곳 글자 일치 · 지원사업 수출 전부 → hashtags 서울·인천·경기·전국 · 덜 오면 지난 파일 · 담당자·본문 칸 버림 · 자체 시험 9) · radar-probe 가 첫 스냅샷을 브랜치에 받는다": [
+[
+"Radar collector — tools-build/radar.py (same as commit made before the data §6 · all recruitment ongoing → eleven institutions exact string match · all support project export → hashtags Seoul·Incheon·Gyeonggi·Nationwide · if less arrives, use previous file · discard manager·body columns · 9 self-tests) · radar-probe receives the first snapshot to the branch",
+"all data rows; fine"
+],
+[
+"Radar collector — tools-build/radar.py (exactly as in advance commit §6 · all recruitment ongoing → eleven institutions exact string match · all support project export → hashtags Seoul·Incheon·Gyeonggi·Nationwide · if less arrives, use previous file · discard manager·body columns · 9 self-tests) · radar-probe receives the first snapshot to the branch",
+"선커밋 is committed in advance"
+]
+],
+"레이더 지면 — /tools/radar.html(수출 지원사업 72 · 공공기관 채용 5 · 10/23 12:15 스냅샷 · 원문 글자 그대로 · 3건 문 · 마감 지남 흐리게 · 꼬리 끔) · refresh 매일 단계·신선도(recompute 1일) · 출처 대장 둘 · 도구 목록 한 줄·지금 답 · CSV · 시험(원문 대조·규칙·개인정보 칸 0·판단 말 0) · 홍보 틀 도구 수와 목록 맞춤 · 35차 경미(초크포인트 단추 간격 · 운임 「정점」 본문에)": [
+[
+"Radar page — /tools/radar.html (export support project 72 · public institution recruitment 5 · 10/23 12:15 snapshot · original text literally · 3-item gate · deadline passed faded · tail off) · refresh daily stage·freshness (recompute 1 day) · two source ledgers · tool list one line·current answer · CSV · test (original text comparison·rules·personal information column 0·judgment word 0) · match promotion template tool count and list · 35th minor (choke point button spacing · freight 「peak」 label moved into body text)",
+"page, not ground; 3 gates"
+]
+]
+}

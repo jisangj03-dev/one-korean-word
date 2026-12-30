@@ -1,0 +1,31 @@
+{
+ "model": "@cf/google/gemma-4-26b-a4b-it",
+ "asked": "2026-12-30T17:39:22.903Z",
+ "prompt": "Translate to English, reply with only the translation: …",
+ "answers": {
+  "정정을 정정했다": [
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction.",
+   "I corrected the correction."
+  ],
+  "정정": [
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction",
+   "Correction"
+  ]
+ }
+}

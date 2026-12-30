@@ -1,0 +1,1318 @@
+2026-07-08T12:12:14Z	incheon-port-analysis	user	a9eec62d	인천항 공컨테이너 월별 물동량 분석 및 시각화 완료
+2026-07-08T12:15:00Z	incheon-port-analysis	user	a26d21b4	다음 작업 메모 추가 (push, 전체 대비 공컨 비율 분석)
+2026-07-08T12:20:37Z	incheon-port-analysis	user	87a1b1dc	README 보강 - 차트 이미지 및 사용 방법 추가
+2026-07-08T17:10:18Z	incheon-port-analysis	user	d9106095	보고서 형식으로 README 전면 개편 - 분석 중심 재구성
+2026-07-09T04:11:33Z	incheon-port-analysis	user	636ff537	벤치마킹 조사 내용 정리 (KMI, OWID, Quarto)
+2026-07-09T05:25:19Z	incheon-port-analysis	user	47accb6b	보고서 #02 추가 및 reports/ 구조 전환
+2026-07-09T05:31:47Z	incheon-port-analysis	user	a0069be4	README를 보고서 허브로 전환
+2026-07-09T05:43:11Z	incheon-port-analysis	user	f7a17b68	다음 세션 인수인계 문서 추가
+2026-07-09T18:30:56Z	incheon-port-analysis	user	c5297bbe	docs: 보고서 링크 텍스트를 '보고서 전문 보기'로 변경
+2026-07-09T18:38:35Z	incheon-port-analysis	user	9c2cc3da	docs: 인수인계 갱신(Pages 이슈 해결·오늘 작업 기록·다음 작업 #03) 및 보고서 작성일 연도 수정
+2026-07-09T19:06:50Z	incheon-port-analysis	user	62108f48	docs: #03 데이터 가용성 검증 결과 추가 및 다음 작업(GInOut 정의 확인 최우선) 갱신
+2026-07-11T06:01:51Z	incheon-port-analysis	user	af179412	docs: 공컨 API GInOut·ocCt 코드 규명(실측·잠정) 및 #03 A′안 확정
+2026-07-11T06:24:27Z	incheon-port-analysis	user	48d903d5	docs: GInOut·ocCt 코드 [확정] 승격 및 #01 축 표기 정정
+2026-07-11T06:27:45Z	incheon-port-analysis	user	23f2c994	docs: TODO에 #03 발행 시 #01 용어 통일·후속 링크 추가 항목 기록
+2026-07-11T07:16:40Z	incheon-port-analysis	user	32d54075	보고서 #03 초안: 공컨테이너 수출입 방향 분해 (분석 코드·원시 데이터·차트 포함)
+2026-07-11T07:30:27Z	incheon-port-analysis	user	3d4464e0	보고서 #03: 출처 링크 누락 보완·표 각주 정밀화
+2026-07-13T04:16:12Z	incheon-port-analysis	user	f1fe8347	보고서 #03 발행: README 허브 등재 + #01·#02 후속 링크·용어 정리
+2026-07-13T04:27:11Z	incheon-port-analysis	user	2cfb3ccf	보고서 작성·발행 절차 표준화: SKILL.md 2종 추출 (#01~#03 3회 반복 근거)
+2026-07-13T04:32:19Z	incheon-port-analysis	user	1d31938a	SKILL 보고서분석: 검증 게이트를 일반형으로 정리(기대값은 보고서별 확정, #03은 사례로 격하)
+2026-07-13T04:37:11Z	incheon-port-analysis	user	4a9bf4d3	docs: Quarto 도입 기각(재도입 조건 명시) + 인수인계 갱신(#04 주제 검증 세션 예고)
+2026-07-13T04:57:50Z	incheon-port-analysis	user	f638004a	docs: #04 주제검증 판정기준 선커밋(결과 기입 전)
+2026-07-13T05:11:29Z	incheon-port-analysis	user	73c09b16	docs: #04 주제검증 프로브 결과 기록(A/B/C)
+2026-07-13T05:31:52Z	incheon-port-analysis	user	55113136	docs: #04 프로브 B2·C2 결과 + 후보② 오탐 정정(2024 실제 12개월) + 규격 필드 박제
+2026-07-13T05:46:01Z	incheon-port-analysis	user	b2ed73c2	docs: #04 주제 확정(후보 ② 연도 비교) 및 후보 ①·③ 처리
+2026-07-13T05:49:05Z	incheon-port-analysis	user	1c6eece3	docs: 0패딩 프로브 버그 정정 교훈 반영 / TODO·인수인계 갱신
+2026-07-13T05:57:24Z	incheon-port-analysis	user	218dd959	docs: 선커밋 기준 이탈 기록 + 낡은 기술 정정
+2026-07-13T08:50:48Z	incheon-port-analysis	user	c84bc218	analysis: #04 게이트 4종 통과(모집단 ocCt=1·소수 앵커·_10 기록 전환)
+2026-07-13T08:50:58Z	incheon-port-analysis	user	79346336	analysis: #04 집계·차트 산출 / docs: _10 [확정] 정정·연안 관측·앵커 정밀화
+2026-07-13T16:50:48Z	incheon-port-analysis	user	9aeed4bd	reports+docs: #04 발행(연도별 추세) — README 등재·#01/#03 후속 링크·인수인계
+2026-07-13T17:02:16Z	incheon-port-analysis	user	f120b697	docs+README: 홍보 1단계 — 랜딩 정비·홍보전략 v1 박제
+2026-07-13T17:30:26Z	incheon-port-analysis	user	6b56147e	docs: 홍보전략 확장 사다리 게이트 박제 / 인수인계 2단계 재정의
+2026-07-14T13:08:02Z	incheon-port-analysis	user	30052c56	docs: 공개/비공개 경계 정리 — 전략·취업 기록을 비공개로 이관
+2026-07-14T13:50:49Z	incheon-port-analysis	user	198bb8b7	fix: #04 주제검증 링크 Pages 렌더 붕괴 수정 (링크 텍스트 코드스팬 처리)
+2026-07-14T15:19:46Z	incheon-port-analysis	user	eda7cf68	#05 주제검증: 프로브 D·E 결과 기입 — V1 미완(2/4) 판정 유보, IPA 원시 xlsx 2건 보존
+2026-07-15T07:09:07Z	incheon-port-analysis	user	736160c8	#05 2023 전체방향 확보→적컨 3개년 복원(V5 전부통과), 소스이질성 기록, V1 3/4
+2026-07-15T07:20:43Z	incheon-port-analysis	user	5ba7461f	#05 §4 최종판정: 후보① 조건부 채택(V5 3개년 성립, 2025 방향별 미공개·소스이질성 조건, V1 이탈기록)
+2026-07-15T09:27:52Z	incheon-port-analysis	user	53a337a8	#05 컨테이너 수지 발행: 적컨 방향 복원(2022-2024) + 초과분 분해 + #02·#04 정정 + README 등재
+2026-07-15T09:45:45Z	incheon-port-analysis	user	d8488d57	#05 차트1 레이아웃 수정: 범례를 하단으로 분리해 배율 주석과 겹침 해소(수치 불변)
+2026-07-15T09:52:00Z	incheon-port-analysis	user	9df3d600	README #05 반영: 소개문·저장소 구조 트리에 #05 추가
+2026-07-15T10:36:08Z	incheon-port-analysis	user	323cef3c	docs: 다음세션_인수인계 #05 발행 반영 갱신
+2026-07-15T14:21:57Z	incheon-port-analysis	user	5f25ed78	docs: 2025 방향별 승격 시도 기록(부록 B) + 인수인계 갱신 — 3개년 조건부 확정
+2026-07-15T15:06:07Z	incheon-port-analysis	user	a48385fd	docs: #06 주제검증(공컨 규격×방향 비대칭) 선커밋 + 인수인계 갱신
+2026-07-16T18:39:28Z	incheon-port-analysis	user	0cc82464	보고서 #06 초안: 공컨테이너 규격×방향 비대칭 — 완전 채택(4개년 48개월) (분석 코드·월별 판정표·차트 포함)
+2026-07-22T05:58:35Z	incheon-port-analysis	user	37b7c8d8	보고서 #06 발행: §1·§3 회장 작성 + README 허브 등재(6편) + #05 후속 링크·TODO·인수인계 갱신
+2026-07-22T06:57:30Z	incheon-port-analysis	user	3b786d26	#07 주제검증 선커밋: 2026년 표본외 연장 검증(S=2026-01~06) + 프로브 #07-C1 + 인수인계 갱신
+2026-08-04T14:44:49Z	incheon-port-analysis	user	54302246	#07 판정: 2026 상반기 표본외 검증 V1~V4 전부 PASS + 게이트 1~5 통과
+2026-08-12T08:21:56Z	incheon-port-analysis	user	0c5710f9	chore(guard): _probe_dump.txt를 .gitignore에 등재 - 정지선을 저장소가 강제
+2026-08-12T08:22:29Z	incheon-port-analysis	user	ff98b4c0	docs: 인수인계 2026-08-12 전면 개정 - #07 판정 완주 반영, 링크드인 4주관찰 종결 정정, 지침 v1.1 승계
+2026-08-12T08:41:21Z	incheon-port-analysis	user	e1a1e7d4	chore(eol): .gitattributes 신설 - md는 LF 고정, csv는 앵커 보존 위해 CRLF 고정
+2026-08-12T09:14:46Z	incheon-port-analysis	user	2cb39d4c	feat(chart): #07 차트 2종 - 2026 상반기 40ft 비중 월별, 전년 동기 대비 방향별
+2026-08-12T09:33:31Z	incheon-port-analysis	user	4841a50f	docs(report07): 본문 골격 - 2·4절 작성, 1·3절(요약·해석)은 회장 작성 대기
+2026-08-12T11:23:28Z	incheon-port-analysis	user	e77cb956	docs: 2026-08-12 발행세션 마감 - 차트 2종·보고서 골격 반영, 줄끝정책·경로식·전문납품 교훈 승계
+2026-08-25T07:28:13Z	incheon-port-analysis	user	f421abea	docs: 2026-08-25 진단 세션 - 용어 정정·V4 이름 정정·Pages 확인 종결·rename 금지 확정
+2026-08-25T07:52:26Z	incheon-port-analysis	user	30d4a4e7	docs: ocCt 표기 정본 확정·소급 정정 + STATUS 신설 + 세션 기록
+2026-08-25T07:52:26Z	incheon-port-analysis	user	1cd9150d	feat(guard): 정지선을 파일·코드로 내린다 - 수치 정본 대장 + 발행 린터
+2026-08-25T08:08:37Z	incheon-port-analysis	user	240450fd	feat(process): 절차를 문서에서 스크립트·SKILL로 이관 + 운영자 검수 도구
+2026-08-25T08:08:37Z	incheon-port-analysis	user	18380be6	feat(report07): 본문 완성 - 저작 구조 B 첫 적용 (부제·요약·해석 AI 생성)
+2026-08-25T08:08:38Z	incheon-port-analysis	user	393e9de3	docs: STATUS 갱신 - 구조 B·#07 검수 대기·운영자 액션 5건
+2026-08-25T08:52:23Z	incheon-port-analysis	user	ffcab0b4	docs: 사고 25~28 신설 + SKILL·STATUS 갱신
+2026-08-25T08:52:23Z	incheon-port-analysis	user	69604e04	fix(report07): 표기 블록의 검수 범위 과장 정정
+2026-08-25T08:52:23Z	incheon-port-analysis	user	3e428a12	feat(guard): 치환 가드를 파일로 + 린터 인과 예외·골격 검사 신설
+2026-08-25T17:51:52Z	incheon-port-analysis	user	072374c2	docs(STATUS): v5.0 중복 스캔 결과 반영 + FACTS 미등재 실측 세분
+2026-08-25T18:10:37Z	incheon-port-analysis	user	d5c13ad6	feat(anchor): 정지선 앵커를 검사로 + v5.0 확정 후속 정리
+2026-08-25T18:19:34Z	incheon-port-analysis	user	58805b4c	fix(review): --log 가 재추첨하던 결함 - --pick=N 으로 고정
+2026-08-25T18:23:12Z	incheon-port-analysis	user	4e8956a3	docs(publish): #07 발행 - 허브 등재 6편 -> 7편
+2026-08-25T18:23:12Z	incheon-port-analysis	user	f845ac3c	docs(검수): #07 운영자 검수 기록 - 추첨 48/124
+2026-08-25T18:26:19Z	incheon-port-analysis	user	8fa64016	fix(표기): 허브 하단 AI 표기가 지침 2.2 위반 - 표기 블록으로 교체
+2026-08-25T18:31:52Z	incheon-port-analysis	user	f87a57e5	fix(review): 추첨을 결정론으로 - 시드 = 보고서 파일명 + 날짜
+2026-08-25T18:45:48Z	incheon-port-analysis	user	a61917cc	docs(사고): 31 - 문서가 자기 상태를 문장에 박으면 상태가 바뀔 때 거짓말을 한다
+2026-08-25T18:52:19Z	incheon-port-analysis	user	cecbc931	docs(STATUS): 0.7 이 예측하지 못한 증가 경로 - 자기 정정 이력
+2026-08-25T18:56:51Z	incheon-port-analysis	user	50addf9f	docs(유통): 파일럿 측정 선커밋 + STATUS 발행 반영
+2026-08-25T19:05:14Z	incheon-port-analysis	user	119adca5	feat(lint): --channel 모드 - 채널 문안의 지위를 강제한다
+2026-08-25T19:06:52Z	incheon-port-analysis	user	134f300b	docs(STATUS): 파생 수치 제거 + 낡음 방지 후보 기록
+2026-08-25T19:15:58Z	incheon-port-analysis	user	cfc88bd0	docs: 세션 마감 - 사고 32·33 + STATUS 최종 정리
+2026-08-25T19:39:51Z	incheon-port-analysis	user	60db6123	feat: 브랜드 이름 확정 + 파일럿 계측기 + 무역 게이트 + 부인문 시제 보강
+2026-08-25T19:40:32Z	incheon-port-analysis	user	84af2ae6	docs(STATUS): 이름 확정·허브 remote·무역 게이트 반영
+2026-08-26T03:58:26Z	incheon-port-analysis	user	409fa2dc	docs: 브랜드 이름 반려 반영 + 사고 35 + STATUS 낡음 2차 처분 기록
+2026-08-26T03:58:26Z	incheon-port-analysis	user	9e2f9287	feat(lint): check_status_fresh.py - STATUS 갱신 누락을 git 이력으로 잡는다
+2026-08-26T08:52:11Z	incheon-port-analysis	user	af8345f4	docs: 사고 36 - 인증 실패 뒤에 프로브 자신의 결함이 숨어 있었다
+2026-08-26T08:52:11Z	incheon-port-analysis	user	d4ecddf1	fix(probe): 실패를 「막힘」과 「요청이상」으로 가른다 + 스키마 프로브 신설
+2026-08-26T08:52:12Z	incheon-port-analysis	user	a16c241d	선커밋: 무역 라인 게이트 ①~⑤ - 값을 보기 전에 쓴다
+2026-08-26T08:58:16Z	incheon-port-analysis	user	173c8871	docs: 사고 37 - 집계행이 축 컬럼 자체를 덮어썼다
+2026-08-26T08:58:16Z	incheon-port-analysis	user	c6d33b09	feat(trade): 관세청 수출입실적 수집·판정 - 선커밋 창 2024-12~2026-07
+2026-08-26T08:58:43Z	incheon-port-analysis	user	bd922f7b	docs: #08 판정 결과 - 인천항 수입 우위 20/20개월 + STATUS 반영
+2026-08-26T09:20:22Z	incheon-port-analysis	user	d17a2ac0	docs(FACTS): #08 값 8건 등재 - 방향·연속성은 검증, 배율은 관측
+2026-08-26T09:20:23Z	incheon-port-analysis	user	b144c2a4	feat(report08): 본문 완성 - 인천항 20개월 전 구간 수입 우위 (검수 대기)
+2026-08-26T09:20:23Z	incheon-port-analysis	user	c10b53fc	feat(chart): #08 차트 2종 - 신고액 대비 + 수입÷수출 배율 20개월
+2026-08-26T09:20:23Z	incheon-port-analysis	user	06c02131	docs: 판정 회신 3건 + 사고 38 - 선커밋에 못 지킬 말을 넣지 않는다
+2026-08-26T09:20:24Z	incheon-port-analysis	user	053e91b5	docs(STATUS): #08 검수 대기 + 저장소 동결 규칙 개정 반영
+2026-08-26T10:07:22Z	incheon-port-analysis	user	51c1cd91	docs(STATUS): 유사 산업군 브랜드 25건 실물 조사 반영 + 후보 결 5개로
+2026-08-26T10:29:00Z	incheon-port-analysis	user	68be109e	docs(STATUS): 브랜드 이름 방향 확정 - 결 ㅁ(서술구형)
+2026-08-26T10:50:32Z	incheon-port-analysis	user	5a73c6a0	docs(STATUS): 결 ㅁ 2라운드 - 한자어 병렬형. 참고 형식은 창작과비평·문학과지성
+2026-08-26T11:29:48Z	incheon-port-analysis	user	71d9ee4f	docs: 브랜드 이름 확정 - 「말과 데이터」 / words-and-data
+2026-08-26T11:32:39Z	incheon-port-analysis	user	36c4605f	docs: 사고 39 - 주석이 금지한 오탐을 바로 아래 코드가 내고 있었다
+2026-08-26T11:32:39Z	incheon-port-analysis	user	e707a95c	fix(lint): 작성일의 2026을 데이터의 2026으로 읽던 오탐을 막는다
+2026-08-27T10:54:21Z	incheon-port-analysis	user	0a84a231	docs: 사고 40 - 「확인할 수 있는 것으로만 좁혔다」는 목록에 못 재는 기준이 섞여 있었다
+2026-08-27T11:14:07Z	incheon-port-analysis	user	b158c477	docs(STATUS): 「말과 데이터」 운영자 반려 - 영문 라운드 실측 10/10 임자 있음
+2026-08-27T11:21:11Z	incheon-port-analysis	user	c31fb1e8	docs(STATUS): 영문 최종 후보 10 - 21건 실측, 15건 임자 있음, 빈 자리 10
+2026-08-27T11:24:19Z	incheon-port-analysis	user	3cb8760c	docs(STATUS): Stet 탈락 + 결 ㄱ의 장점이 우리 실측으로 무효가 됐다
+2026-08-27T11:29:10Z	incheon-port-analysis	user	e34ffbb0	docs(STATUS): 「Data of World」 반대 - OWID 형식이 한국어 음차에서 무너진다
+2026-08-27T11:39:50Z	incheon-port-analysis	user	00bcc260	docs(STATUS): 브랜드 이름 확정 - 「Vidimus · 비디무스」
+2026-08-27T11:55:18Z	incheon-port-analysis	user	26d4a8e0	feat(env): check_browser.py - 크롬 「연결 안 됨」을 원인별로 가른다
+2026-08-27T11:55:19Z	incheon-port-analysis	user	00272c60	docs: 사고 41·42 - 일반화가 자기 데이터에 깨졌고, 권한을 또 자기 판정했다
+2026-08-27T12:07:25Z	incheon-port-analysis	user	56463648	docs: 사고 43 - 고쳐 세운 일반화가 또 깨졌다 + §3-7 이탈 기록을 제자리에
+2026-08-27T12:13:00Z	incheon-port-analysis	user	276d16b4	fix(env): 프로필 권고 철회 - 이름으로 용도를 추정했다
+2026-08-27T12:17:13Z	incheon-port-analysis	user	fe5a6ce2	feat(pages): _config.yml 신설 - 스포크 머리가 저장소 슬러그였다
+2026-08-27T12:18:18Z	incheon-port-analysis	user	70e6f36b	docs(STATUS): 크롬 복구 + 발행 사이트 실물 확인 결과
+2026-08-27T12:27:30Z	incheon-port-analysis	user	27942d1d	docs: 사고 42 처분 정정 - 이탈은 「한 건」이 아니었다
+2026-08-27T12:27:30Z	incheon-port-analysis	user	7d0aade8	fix(env): 검사기 한계를 문장에서 코드로 내린다
+2026-08-27T12:32:39Z	incheon-port-analysis	user	74b757c0	docs: 사고 44 - 묶음의 근거 하나가 다른 미결 문항에 종속이었다
+2026-08-27T12:37:50Z	incheon-port-analysis	user	8ea70b29	docs: 사고 44 추가 관측 - 검사를 한 축에만 걸었고, 트리가 구조를 못 담았다
+2026-08-27T12:44:34Z	incheon-port-analysis	user	9c8cd96f	docs: 사고 45 - 미결 문항 하나가 실제로는 둘이었다
+2026-08-27T12:55:50Z	incheon-port-analysis	user	7d44cc1f	docs: 추인 C·D 확정 - 존치 / 신규는 라인 단위. #08 이탈 해소
+2026-08-27T13:06:06Z	incheon-port-analysis	user	000b7302	feat(정지선): push 차단·커밋 전 앵커 검사를 하네스로 내린다
+2026-08-27T13:14:05Z	incheon-port-analysis	user	4aabdb7d	feat(정지선): push 차단 2층 - 기전을 「경로」에서 「대리 여부」로 옮긴다
+2026-08-27T13:20:56Z	incheon-port-analysis	user	0805085d	feat(정지선): 조항↔기전 대조표를 생성으로 만든다 - 짝을 손으로 안 적는다
+2026-08-27T13:32:02Z	incheon-port-analysis	user	c88fd42a	docs: 지침 v5.1 반영 - §8.1 챗 역할 축소 + 사고 48
+2026-08-27T13:47:21Z	incheon-port-analysis	user	1b018dfb	feat: 지침 분량 트리거를 코드로 내린다 + 검수 3건 정정
+2026-08-27T14:11:49Z	incheon-port-analysis	user	4541828f	docs(STATUS): 부트블록 경로 고정 + 상태 블록 제거
+2026-08-27T14:15:22Z	incheon-port-analysis	user	dc89e072	feat: CLAUDE.md 신설 - 「일하자」 한 마디로 착수가 성립한다
+2026-08-27T14:28:57Z	incheon-port-analysis	user	88ddcc82	feat(검수): 새 편이 검수 기록 없이 push 되는 것을 push 순간에 막는다
+2026-08-27T14:33:13Z	incheon-port-analysis	user	e5a33b87	docs: STATUS 자기모순 5건 - 순서가 정지선을 앞지르고 있었다 (사고 49)
+2026-08-27T14:33:53Z	incheon-port-analysis	user	2dc35b0c	docs(발행): §7에 검수 게이트를 건다 - 「기록 없으면 표기 불가」가 문장뿐이었다
+2026-08-27T14:46:09Z	incheon-port-analysis	user	63a7d2af	docs: 챗 복귀 반영 + CLAUDE.md가 자기 규칙을 어긴 것을 고친다 (사고 50)
+2026-08-27T14:57:12Z	incheon-port-analysis	user	17722235	docs(STATUS): Claude.ai 운영 블록 정본 기록 + v5.1 대조 8건
+2026-08-27T15:21:01Z	incheon-port-analysis	user	cf0c324c	fix(정지선): 허브 저장소에 push 2층이 없었다 - 도구가 관할 목록을 든다
+2026-08-27T15:22:38Z	incheon-port-analysis	user	d580fba1	docs(STATUS): 웹사이트·디자인 착수 선행 조건 실측
+2026-08-27T15:33:59Z	incheon-port-analysis	user	d3881a2f	docs: 렌더 기준선 실측 - 사후 대조에 기준선이 없었다 (검수 3)
+2026-08-27T15:36:10Z	incheon-port-analysis	user	6155dda2	docs: 운영자 검수 6건 정정 - 조항 오적용 2 + 근거 없는 보고 4 (사고 51·52)
+2026-08-27T15:58:48Z	incheon-port-analysis	user	825ff3e1	fix(lint): URL 퍼센트 인코딩을 백분율로 읽던 오탐을 막는다 + 인천 /about
+2026-08-27T17:37:23Z	incheon-port-analysis	user	de368772	fix(감시): 상한을 내리자 인수시험이 먼저 깨졌다 - 픽스처가 절대값이었다
+2026-08-27T17:37:42Z	incheon-port-analysis	user	eb9f946a	docs: 축을 인천항 하나로 - v6.0 운영자 선언 반영 (지침 -24.7% · STATUS -74.6%)
+2026-08-28T06:04:53Z	incheon-port-analysis	user	982482ae	docs(STATUS): 항만·채널 조사 결과를 포인터로 반입 - 다음 할 일 2건 추가
+2026-08-28T06:30:05Z	incheon-port-analysis	user	6c28065c	feat(도구): 로컬 렌더 수단을 만든다 + CITATION.cff + 공표 리듬 등재
+2026-08-28T06:31:12Z	incheon-port-analysis	user	24e0d0b6	docs(STATUS): 사이트 2차 개편과 렌더 수단을 반입 - 미해결 1건이 닫혔다
+2026-08-28T06:46:13Z	incheon-port-analysis	user	1ec372e7	feat(프로브): 인천청 월별 통계를 실제로 열었다 - 찾던 축은 없고 다른 축이 있었다
+2026-08-28T06:48:19Z	incheon-port-analysis	user	a02706fd	docs(STATUS): 소스 1건 확인 완료 · og:image 닫힘 - 후보 2건 중 1건이 남았다
+2026-08-28T07:15:19Z	incheon-port-analysis	user	55991869	feat(프로브): NLIC 항만별 통계를 열었다 - 연안 축이 있고 0이 아니다. 그러나 맞대지 않는다
+2026-08-28T07:18:45Z	incheon-port-analysis	user	0df4e5c6	feat(프로브): 연안 0이 언제부터인지 잰다 - 전 기간 0이 아니었다
+2026-08-28T07:19:44Z	incheon-port-analysis	user	59605d16	docs(STATUS): 프로브 3건 반입 - 확인 대기가 비었고 연안 물음이 좁아졌다
+2026-08-28T07:47:05Z	incheon-port-analysis	user	e6af230d	feat(터미널): 터미널별 월별 처리실적을 수집해 공개한다 - 이 축은 기계판독본이 없었다
+2026-08-28T07:50:39Z	incheon-port-analysis	user	0d6fe80d	docs(STATUS): 디자인 전면 개편과 터미널 축 신설을 반입
+2026-08-28T07:52:25Z	incheon-port-analysis	user	c745ef97	docs(STATUS): og:image 가 지면과 맞춰졌다 - 대신 갱신 의무가 생겼다
+2026-08-29T04:57:40Z	incheon-port-analysis	user	91fba19f	feat(검사): 링크에도 지위를 매긴다 - 200이 「지면이 왔다」는 뜻이 아니었다
+2026-08-29T04:57:51Z	incheon-port-analysis	user	86b8d77f	docs(STATUS): 링크 게이트를 반입하고, og:image 낡음 한 줄을 닫는다
+2026-08-29T05:45:12Z	incheon-port-analysis	user	02ade120	feat(터미널): 공표자료의 계층을 되살린다 - 우리가 눌러 없앴던 것이다
+2026-08-29T05:45:36Z	incheon-port-analysis	user	dcc4396a	feat(지면): 인천항의 구조를 지면에 올린다 + 검사기 오탐 둘을 고친다
+2026-08-29T05:50:40Z	incheon-port-analysis	user	10c5423d	chore(생성기): 카드 표도 CSV 에서 만든다
+2026-08-29T05:53:40Z	incheon-port-analysis	user	d6383e9e	docs: 사고 55·56·57 과 이번 라운드를 반입한다
+2026-08-29T06:31:39Z	incheon-port-analysis	user	e4665283	feat(시설): 인천항 부두·선석 현황을 1차 출처에서 받는다
+2026-08-29T06:32:10Z	incheon-port-analysis	user	88ef8b90	feat(지면): /berths/ - 인천항 컨테이너 안벽을 같은 자로 놓는다
+2026-08-29T06:34:32Z	incheon-port-analysis	user	111410ee	docs: 사고 58·59·60 과 부두 라운드를 반입한다
+2026-08-29T06:43:41Z	incheon-port-analysis	user	53f69002	feat(검사): 생성물 신선도 난간 + 두 번째 시설 소스를 실제로 쳐 본다
+2026-08-29T06:45:21Z	incheon-port-analysis	user	1deb63bc	docs: 사고 61·62 · [미확인] 둘을 「봤고 어디서 막혔는지 안다」로 올린다
+2026-08-29T06:55:46Z	incheon-port-analysis	user	8ac95c39	docs(FACTS): #01·#04·#06 결론 자리 값 15건 등재 — 전부 재계산해서
+2026-08-29T06:55:46Z	incheon-port-analysis	user	aa767baf	feat(린터): 목록 쉼표를 천 단위로 안 읽는다 + 미등재 작업 목록 도구
+2026-08-29T07:04:21Z	incheon-port-analysis	user	a63a4000	docs(FACTS): 미등재 96건을 0으로 — 발행본 8편 전부 PASS
+2026-08-29T07:04:21Z	incheon-port-analysis	user	2788bfea	fix(린터): 대장이 같은 숫자의 다른 양을 둘 다 담는다
+2026-08-29T07:05:47Z	incheon-port-analysis	user	1fa08963	docs: 사고 63·64·65 · 대장 미등재 항목을 닫는다
+2026-08-29T07:10:34Z	incheon-port-analysis	user	d6e38770	feat(검사): 대장 자체를 검사한다 + 내가 대장에 넣은 결함 둘을 고친다
+2026-08-29T07:11:34Z	incheon-port-analysis	user	b4fd4926	docs: 사고 66 — 부채를 갚는 행위가 새 결함을 만들었다
+2026-08-29T07:32:50Z	incheon-port-analysis	user	9f4fd07d	docs(STATUS): 검수 시트를 발행하고 그 자리를 적는다
+2026-08-29T08:00:08Z	incheon-port-analysis	user	abb201c6	feat(카탈로그): /datasets/ - CSV 20개가 사이트에서 안 보이고 있었다
+2026-08-29T08:04:15Z	incheon-port-analysis	user	aa1b059c	feat(첫 화면): 4개년을 한 표에 - 다년 추적이 화면에 없었다
+2026-08-29T08:23:24Z	incheon-port-analysis	user	e837bead	feat(린터): 허브 지면 아홉 개가 검사된 적이 없었다 - 지면 모드를 만든다
+2026-08-29T08:27:28Z	incheon-port-analysis	user	e4bc08a9	docs(STATUS): 검수 시트를 4차로 갱신하고 인쇄 확인을 운영자 몫으로 올린다
+2026-08-29T18:26:01Z	incheon-port-analysis	user	1290eee2	feat(접근성): 이 축을 처음 봤고, 보자마자 셋이 나왔다
+2026-08-29T18:27:44Z	incheon-port-analysis	user	07e56e07	docs(STATUS): 검수 시트를 5차로 갱신한다
+2026-08-29T19:05:59Z	incheon-port-analysis	user	519c2100	feat(이미지): 사진을 못 써서 도면으로 갔고, 도면이 더 말한다
+2026-08-29T19:08:12Z	incheon-port-analysis	user	e27fe6be	docs(STATUS): 검수 시트를 6차로 갱신한다 - 단면도 실물을 옮겼다
+2026-08-30T02:44:02Z	incheon-port-analysis	user	2b7076b3	feat(#09 선커밋): 원천이 2022~가 아니라 2005~였다 - 값을 받기 전에 기준을 건다
+2026-08-30T02:53:39Z	incheon-port-analysis	user	3057aae3	feat(#09): 2005~2021 을 수집해 선커밋 기준으로 판정했다 - V3·V4 가 FAIL 이다
+2026-08-30T03:05:04Z	incheon-port-analysis	user	1d47de19	feat(#09 발행본): 시계열 17년 연장 - V3·V4 가 FAIL 인 채로 싣는다
+2026-08-30T03:16:09Z	incheon-port-analysis	user	530b72d3	docs(정정): 틀린 문장이 아직 네 자리에 더 있었다
+2026-08-30T03:24:17Z	incheon-port-analysis	user	33aedf1a	feat(셈 검사): 손으로 고친 수가 한 라운드 만에 또 어긋났다 - 장치로 막는다
+2026-08-30T16:13:32Z	incheon-port-analysis	user	72ea79f4	feat(링크 카드): 카드에도 같은 스카이라인 - 그리고 첫 촬영은 한 바이트도 안 변했다
+2026-08-30T16:34:21Z	incheon-port-analysis	user	9bcfb7b3	feat(세션 개시): 목록을 손으로 들지 않는다 - 찾아서 전부 돈다
+2026-08-30T16:40:43Z	incheon-port-analysis	user	eb255590	docs(STATUS): 검수 시트를 7차로 갱신한다 - #09 와 세션 개시 정비
+2026-08-30T18:16:51Z	incheon-port-analysis	user	79855c9c	fix(세션 개시): 첫 명령이 멈출 수 있다 - 원인은 모른 채로 견디게 한다
+2026-08-31T00:31:55Z	incheon-port-analysis	user	b34a2588	fix(수치 규율): 발행용 반올림값이 판정 기준이 돼 있었다 - 근거가 된 달이 그 기준에 걸린다
+2026-08-31T00:34:26Z	incheon-port-analysis	user	36124436	feat(#10 선커밋): 17년을 월 단위로 내려간다 - 그리고 이 선커밋이 #09 보다 약하다는 것을 적는다
+2026-08-31T00:35:43Z	incheon-port-analysis	user	3442dfa8	fix(#10 선커밋): W4 의 문면이 동어반복이었다 - 값을 보기 전에 고치고 그 사실을 적는다
+2026-08-31T00:43:18Z	incheon-port-analysis	user	cf189fba	feat(#10 판정): 204개월을 전부 판정한다 - 그리고 게이트가 반올림 경계에서 나를 멈춰 세웠다
+2026-08-31T01:46:21Z	incheon-port-analysis	user	ca9f154e	feat(#10 판정결과): 204개월 전부를 판정했다 - W1 PASS · W2·W3·W4 FAIL
+2026-08-31T01:48:42Z	incheon-port-analysis	user	8d2c8ded	fix(정지선 표): 판정 스크립트 둘이 가드로 등록돼 있었다 - 표지를 뗀다
+2026-08-31T01:56:07Z	incheon-port-analysis	user	dc6396c9	docs(STATUS): 축을 공개로 돌린다 - A 를 비우고 병목을 B-1 하나로 좁힌다
+2026-08-31T02:12:20Z	incheon-port-analysis	user	f98f0356	fix(검사 장치): 선언을 검사하고 실물을 안 보는 자리가 셋이었다 - 둘을 닫는다
+2026-08-31T02:28:29Z	incheon-port-analysis	user	39e94106	docs(챗 검수): 챗 지식이 v5.1 인 원인을 특정했다 - 운영블록이 스스로 v5.1 을 정본이라 선언한다
+2026-08-31T07:15:48Z	incheon-port-analysis	user	aa536c5b	fix(검수 도구): 공개를 막던 것은 운영자 시간이 아니라 깨진 도구였다 - review_pick 이 죽었다
+2026-08-31T07:36:57Z	incheon-port-analysis	user	fab728e7	feat(첫 화면): 252개월을 건다 - 데이터를 내건 곳이 데이터를 안 보여 주고 있었다
+2026-08-31T08:17:35Z	incheon-port-analysis	user	58500978	fix(STATUS): 108 을 112 로 고친다 - 손에 든 수는 손에 든 그 순간부터 낡는다
+2026-09-01T07:57:38Z	incheon-port-analysis	user	49603e69	docs(STATUS): push 뒤 처분을 결정으로 못박고, 그 한 줄을 넣을 자리를 만든다
+2026-09-01T08:40:15Z	incheon-port-analysis	user	638d863f	feat(검사 장치): 허브는 한 번도 빌드된 적이 없다 - 첫 push 가 첫 빌드다
+2026-09-01T09:34:52Z	incheon-port-analysis	user	f37422bd	feat(공개 감사): 실명을 지우고, 눈으로 봐야만 보이는 조판 결함 셋을 고친다
+2026-09-01T16:48:24Z	incheon-port-analysis	user	67ef83b2	docs(지침): v6.1 - 공개물에 운영자 실명을 싣지 않는다(§2.2-6 신설)
+2026-09-01T17:18:48Z	incheon-port-analysis	user	5696550c	feat(미리보기): push 전에 실물을 볼 수 있게 한다 - 그 경로가 두 군데 깨져 있었다
+2026-09-01T17:37:24Z	incheon-port-analysis	user	e59bf264	docs(검수 시트): push 직전 판으로 갱신 - 「이전」 화면은 지금 어디에도 없다
+2026-09-01T18:01:44Z	incheon-port-analysis	user	8b1046e2	fix(미리보기): 서버는 떠 있는데 「연결할 수 없음」으로 보였다 - 원인 셋
+2026-09-01T18:27:47Z	incheon-port-analysis	user	1bed88ad	docs(지침 v6.2): AI 생성 표기를 공개물에서 뺀다 - 운영자 결정, §2.4 절차를 거쳤다
+2026-09-01T18:59:40Z	incheon-port-analysis	user	6b6a4cb5	docs(STATUS): 내일 「이어서 일하자」 한 마디로 서게 만든다
+2026-09-02T06:17:00Z	incheon-port-analysis	user	a9375b7f	feat(pre-push): 난간 ⑥⑦ — 붙이기만 하면 하필 허브 push 때 안 돈다
+2026-09-02T06:17:33Z	incheon-port-analysis	user	ca58903d	fix(신선도): 「낡았다」가 낡음이 아니었다 — 터진 것을 판정으로 읽고 있었다
+2026-09-02T06:21:04Z	incheon-port-analysis	user	74eee4a5	fix(콘솔): 같은 처지가 열 개 더 있었다 — 그리고 개시 검사가 그것을 가리고 있었다
+2026-09-02T06:54:58Z	incheon-port-analysis	user	8f7a0ffd	docs: 사고 91 — 실측에 붙인 추론이 실측의 지위를 물려받았다
+2026-09-02T06:54:58Z	incheon-port-analysis	user	02b04bfc	fix(링크): 실물을 눌러 보는 모드 — 소스 판정은 사이트에 대한 진술이 아니었다
+2026-09-02T06:54:58Z	incheon-port-analysis	user	959d8174	feat(인천): 404 지면 — 없는 주소가 GitHub 기본 「Page not found」로 떨어지고 있었다
+2026-09-02T12:20:52Z	incheon-port-analysis	user	445f9ee3	chore(gitignore): 힉스필드 스킬을 공개 저장소 밖에 둔다
+2026-09-02T14:15:00Z	incheon-port-analysis	user	f31b359a	docs: 새 사이트 「측심」 라운드 — 경위와 B-9(push·deploy 는 운영자)
+2026-09-02T14:35:30Z	incheon-port-analysis	user	16eb656d	docs: 측심 — 헤드리스 검증 결과와 배포 감시 루프를 적는다
+2026-09-02T14:36:13Z	incheon-port-analysis	user	4c79680b	docs(STATUS): 상한 밑으로 — B-9 문장을 줄인다
+2026-09-02T14:49:37Z	incheon-port-analysis	user	32af0cf2	fix(공개 파일): 사이트 링크를 측심으로 — 옛 허브 루트는 한 번도 발행된 적이 없다
+2026-09-02T14:51:13Z	incheon-port-analysis	user	9c0e73a7	fix(공개 파일): 옛 허브 참조 둘을 마저 측심으로
+2026-09-02T15:04:04Z	incheon-port-analysis	user	6222923e	docs: 9/6 출시 체크리스트 — B-1 에서 허브 push 를 빼고 B-9 를 순서로 다시 쓴다
+2026-09-02T15:04:33Z	incheon-port-analysis	user	adaa0035	docs(STATUS): 상한 밑으로
+2026-09-02T15:07:14Z	incheon-port-analysis	user	ee0c9943	docs(STATUS): 착수점을 9/6 출시 순서로 — 다음 세션이 B-9 에서 시작한다
+2026-09-02T15:12:32Z	incheon-port-analysis	user	048aa85b	feat(링크): --live-url — SITES 밖의 실물(측심)을 주소로 눌러 본다
+2026-09-02T15:13:42Z	incheon-port-analysis	user	3c815ff4	docs: 다음 세션 준비 — 런북 포인터·A-0(배포 뒤 실물 검사)
+2026-09-02T15:14:21Z	incheon-port-analysis	user	51d1d25a	docs(STATUS): 상한 밑으로 — A-0 를 런북 포인터로
+2026-09-02T15:24:50Z	incheon-port-analysis	user	cf7541c9	docs(STATUS): 상한 밑으로 (실측 42,064 → 줄임)
+2026-09-02T21:57:12Z	incheon-port-analysis	user	045b1341	docs: 사고 92 · STATUS 13차(측심 관할 · A-1 닫힘 · 9/6 앞 상태) · 작업기록
+2026-09-02T21:57:12Z	incheon-port-analysis	user	028d74b7	fix(pre-push): 난간 ③④⑤ 가 말할 수 없었다(사고 92) · ②④⑤ 형제 저장소에서도 돈다(A-1) · 측심을 관할에
+2026-09-02T21:57:12Z	incheon-port-analysis	user	6b7edeee	fix(유출 검사): 측심을 본다 — 정작 나갈 저장소를 안 보고 있었다
+2026-09-02T22:35:44Z	incheon-port-analysis	user	087d0532	docs: 사고 93 · STATUS(B-9 push.py · 폼 도구 · 착수점) · 작업기록(측심 배포 전 검사)
+2026-09-02T23:45:25Z	incheon-port-analysis	user	9da2955c	docs: 측심 디자인 다듬기 경위(빌린 것 장부 · 확인 목록 · 모바일 넘침) · 사고 84 관찰 · STATUS 착수점
+2026-09-03T00:50:10Z	incheon-port-analysis	user	761bcae8	docs: 모바일 최종 점검 경위(감사 도구 · 첫 실측 → 0 · 자체 업그레이드 · 미확인) · STATUS 착수점
+2026-09-03T00:50:10Z	incheon-port-analysis	user	89486262	feat(개시 검사): 소요 로그 — 스크립트마다 시작·끝 줄, 멈춘 실행은 마지막 「시작」 줄로 자리를 남긴다(사고 84)
+2026-09-03T02:39:24Z	incheon-port-analysis	user	ff9782e0	docs: 클릭 QA 경위(도구 · 결함 둘 · 외부 링크 17 실측 · 검사 도구 자체의 결함 셋) · STATUS 착수점
+2026-09-03T03:26:55Z	incheon-port-analysis	user	d71473f6	docs: 배포본 로컬 런타임 전수검사 경위 · 측정표 · 완성도 자평(장점 6 · 단점 9) · STATUS 착수점
+2026-09-03T04:43:33Z	incheon-port-analysis	user	acedca35	feat(검사): 사이트 상수 ↔ 대장 — check_site_facts.py · pre-push 난간 ⑧ · STATUS 33종
+2026-09-03T04:43:34Z	incheon-port-analysis	user	297e17e5	docs: 단점 아홉의 처분표 · 배포본 재검사 결과 · 사고 84 처분(훅 인수시험) · STATUS 33종·착수점 압축
+2026-09-03T06:06:23Z	incheon-port-analysis	user	9434a4e8	docs: 「100점」 마감 경위 — 더 찾아 고친 일곱 · 안 한 것과 근거 · 최종 성적표 · 못 잰 것
+2026-09-03T06:39:53Z	incheon-port-analysis	user	2b4cafee	docs(작업기록): 「백그라운드 셸 실패」의 정체 · 템플릿 CSS 를 렌더 경로에서 뺀 경위와 실측
+2026-09-03T08:11:40Z	incheon-port-analysis	user	9423e48c	docs: 측심 배포됨(운영자 결정 · 정지선 1회 예외) · 로그인 벽 실측 · #08·#09 표기 행을 「검수 미수행」으로
+2026-09-03T08:13:27Z	incheon-port-analysis	user	208a9dd2	docs: 인천 push 는 권한 계층이 막음 — #08·#09 표기 행 원상 복구 · 지침 분량 트리거 켜짐
+2026-09-03T08:51:27Z	incheon-port-analysis	user	195fe303	docs: 지침 분량 제로섬으로 닫음(boot 전부 통과) · publish 가설 방증(등재 사이트 둘 비로그인 200)
+2026-09-03T08:51:52Z	incheon-port-analysis	user	f9923eba	docs(STATUS): 상한 밑으로
+2026-09-03T09:28:26Z	incheon-port-analysis	user	28a138ea	docs: 측심 공개됨(피드 게시 = 공개 스위치) · 공개 표면 실물 검사 전부 통과 · 남은 것은 인천 push
+2026-09-03T09:32:16Z	incheon-port-analysis	user	98be47e4	docs(#08·#09): 표기 행 — 발행 결정은 운영자, 통독·대조는 아직 미수행(§2.2-3·5) · 운영자 지시 push 앞
+2026-09-03T09:32:57Z	incheon-port-analysis	user	4a2aef44	docs: 「Push 해」 — 권한 계층 세 번째 거부 · 표기 행은 push 전제(98be47e)
+2026-09-03T09:33:13Z	incheon-port-analysis	user	e5b0b760	docs(STATUS): 상한 밑으로
+2026-09-03T09:34:00Z	incheon-port-analysis	user	dd6b1e81	docs(STATUS): 상한 밑으로 (2)
+2026-09-05T17:58:32Z	incheon-port-analysis	user	f001d46f	feat(인천 Pages): 자체 레이아웃 — 발행본 아홉 편의 그릇을 측심과 같은 결로
+2026-09-05T17:58:33Z	incheon-port-analysis	user	f8c85960	fix(render_preview): index.md 가 없으면 README.md 를 첫 화면으로 — 인천 미리보기에서 첫 화면을 못 열고 있었다
+2026-09-05T17:58:34Z	incheon-port-analysis	user	d310afdf	docs(README): 저장소 구조 트리에 빠져 있던 report_09 를 넣는다
+2026-09-05T17:58:35Z	incheon-port-analysis	user	82925205	docs(STATUS·기준선·작업기록): 2026-09-06 라운드 — 인천 레이아웃 · 측심 마감 2차 · B-6 포인터화 · 새 렌더 지문
+2026-09-06T03:48:26Z	incheon-port-analysis	user	b321e750	fix(인천 Pages a11y): 옆으로 흐르는 표에 키보드 접근 — 흐르는 표에만 tabindex, 포커스 링
+2026-09-06T03:48:27Z	incheon-port-analysis	user	6452581a	docs(STATUS·작업기록): 2026-09-06 전수 검사 라운드 — 배포본 로컬 런타임 QA 전부 통과 · 인천 레이아웃 axe 0
+2026-09-06T04:17:41Z	incheon-port-analysis	user	cd339957	docs(STATUS·작업기록): 배포 전 최종점검 — 측심 원격 인증 무응답(토큰 만료 의심 · 미확인) · 크레딧 0 · 운영자 선행 둘
+2026-09-06T04:50:36Z	incheon-port-analysis	user	c4961527	docs(STATUS·작업기록): 인수인계 — 다음 세션 첫 동작을 두 명령으로 가른다 · 경위 블록 넷 이관(상한 밑으로)
+2026-09-06T15:27:28Z	incheon-port-analysis	user	2d7d181d	docs(STATUS·사고기록·작업기록): 사고 94 — 인수인계가 가리킨 A-2 는 #10 W4 가 이미 닫은 축 · 착수점 「아니면 멈춘다」 · 상한 이관 한 번 더
+2026-09-06T15:54:07Z	incheon-port-analysis	user	9a9c8844	feat(인천 첫 화면·미리보기): README 를 브랜드 어조로 — #09 등재 · 보고서 행 목록 · 히어로 · 코드 블록 키보드 접근 · 미리보기가 .md 링크·그림·펜스를 잇는다
+2026-09-06T15:59:53Z	incheon-port-analysis	user	e51ae817	docs(STATUS·작업기록): 2026-09-07 「애플처럼 · 완벽하게」 라운드 — 인천 첫 화면 개편 경위 · 두 표면 전수 확인 결과 · 닿지 않는 곳
+2026-09-06T16:15:43Z	incheon-port-analysis	user	b7a19fe9	feat(인천 지면 2차): 보고서 머리 정보 패널(결론 행 강조) · 마스트헤드 브랜드 기호 · 스크롤 리빌(감속 모션 존중) · README 「사용 기술」을 검증 방식에 합침
+2026-09-06T16:24:20Z	incheon-port-analysis	user	21b1943b	feat(인천 지면 3차): 표 숫자 열 오른쪽 정렬 · 그림 캡션 · 흐르는 표의 그늘 힌트 · 첫 열 nowrap · 인쇄에서 리빌 강제 표시 · apple-touch-icon
+2026-09-06T16:32:01Z	incheon-port-analysis	user	cf395f55	feat(인천 지면 4차): 보고서 차례(현재 절 강조) · 이전/다음 편(첫 화면을 읽어 만든다) · 「보고서」 현재 표시
+2026-09-06T16:32:38Z	incheon-port-analysis	user	de751217	fix(레이아웃 주석): 링크 검사기가 주석 속 속성 리터럴을 링크로 읽던 것 — 풀어 씀
+2026-09-06T17:42:33Z	incheon-port-analysis	user	fe7ac497	feat(인천 지면 5차): 첫 화면 계보 타임라인 · 표 이름(aria-labelledby)·머리 scope · 인쇄 에뮬레이션 확인 — STATUS 미해결 둘을 고쳐 적음
+2026-09-06T17:46:53Z	incheon-port-analysis	user	01bdd085	feat(인천 지면 6차): 지면별 description — 보고서의 한 줄 결론이 채널 카드 설명이 된다 · 미리보기 Liquid 에 배열 필터·숫자 리터럴·.size
+2026-09-06T17:50:23Z	incheon-port-analysis	user	7727cda7	chore(마감): 렌더 기준선 2026-09-07 절(push 뒤 대조 셋) · STATUS 착수점 · check_links 가 스크립트·주석 속 href 를 안 센다(인수시험 3건)
+2026-09-06T17:52:21Z	incheon-port-analysis	user	88f939fb	docs(작업기록): 뒷정리 둘 — serve.sh 부모 프로세스 · heredoc 백슬래시 함정
+2026-09-07T00:17:36Z	incheon-port-analysis	user	cbe0f2ad	feat(인천 지면 7차): 보고서 제목 눈썹줄(편 번호 분리) · 어두운 테마 차트 밝기 · 미리보기가 README.md 링크를 첫 화면으로 잇는다 · 전체 크롤 0
+2026-09-07T00:50:56Z	incheon-port-analysis	user	474979c2	feat(개명): 브랜드 = 측심(Sounding) — Vidimus · 비디무스 폐기 [운영자 선언 · 지침 v6.3]. 제호·추 기호·파비콘·터치 아이콘·OG(측심 카드)·설정·푸터·소개·CITATION · 강조색 측심 팔레트 · vidimus.css → sounding.css · 발행본 본문 불변
+2026-09-07T01:06:57Z	incheon-port-analysis	user	fa47194f	feat(인천 첫 화면·지면): 애플 대조 점검 격차 넷 마감 — 중앙 정렬 히어로 타일 · 행동 유도 짝(알약+›) · 절 여백 확대 · 긴 표 머리 행 부유(가로 스크롤 추종)
+2026-09-07T01:17:08Z	incheon-port-analysis	user	268cfbaa	feat(인천 지면 9차): 행 「›」 · 핵심 요약 크기 · 모바일 접힌 차례 · 패널 위 링크 대비(개명 뒤 4.4→AA)
+2026-09-07T02:09:45Z	incheon-port-analysis	user	98c16e62	docs(작업기록): 측심 장단점 보고 정정(무게는 도구 셈 오류) · 아이콘 WebP · 최신 배지 · 운영자 손 목록
+2026-09-07T02:22:20Z	incheon-port-analysis	user	6fbc15e4	docs(STATUS): 착수점 — 2026-09-07 최종점검 결과와 커밋 범위
+2026-09-07T03:06:56Z	incheon-port-analysis	user	cc1371d3	fix(인천 지면 전수검사): 머리 패널 선택자를 첫 h2 앞 목록으로 한정(§5 목록 오염) · 코드 블록 그늘 힌트 · 핵심 요약 ol · 미리보기가 들여쓴 코드 블록을 낸다(인수시험 2건)
+2026-09-07T04:41:46Z	incheon-port-analysis	user	71aec9bb	docs(STATUS·작업기록)·tools(site_qa): 인수인계 — 착수점을 2026-09-07 상태로(판별 URL 개명 반영 · 미리보기 --site .) · 헤드리스 검사 도구 넷을 저장소로
+2026-09-07T04:45:19Z	incheon-port-analysis	user	524af26f	docs(STATUS·작업기록): 다음 세션은 push 없이 이어간다 — A-4~A-7(측심 밝은 테마 · 채널 문안 개명 · 「개발 참고」 처분안 · 검수 시트) · 끝난 A-0 이관
+2026-09-07T04:46:46Z	incheon-port-analysis	user	8ecd422d	docs(STATUS): 상한 재초과 정정 — A-4~A-7 압축 · 404 지면 항목 이관
+2026-09-07T17:11:49Z	incheon-port-analysis	user	d879d663	docs(STATUS·사고기록·작업기록): 18차 마감 — A-4~A-7 닫힘 · 사고 95(검사 도구의 기본 팔레트) · B-10 신설
+2026-09-07T17:14:23Z	incheon-port-analysis	user	22391afe	feat(session_snapshot): 인수인계를 세션 끝의 사람 동작에서 매 턴의 부작용으로 — 훅 넷 · boot_check 한 줄 · 사고 96
+2026-09-07T23:22:47Z	incheon-port-analysis	user	d9407873	fix(인천 지면·첫 화면): 표기 절의 생성 주체 문단 제거(v6.2) · 줄표 전부 제거 · 404·소개의 없는 절 참조 → 실제 앵커 · #01 주석을 대장 값으로
+2026-09-07T23:22:50Z	incheon-port-analysis	user	2385efc5	feat(check_site_facts): 부두 몫 셋을 대장에서 찾는다 · 자료 창 하나(DATA_WINDOW ↔ 대장 최신 단월 ↔ 사이트 단월 문구) — 대장에 23.4%·11.3% 등재
+2026-09-07T23:35:16Z	incheon-port-analysis	user	a1e7809b	docs(STATUS·사고기록·작업기록): 19차 — 인수인계 자동화(사고 96) · 측심·인천 지면 전수 마감 결과 · 사고 97(워크플로가 세션 한도에 죽었다) · 장치 절 둘 압축 이관
+2026-09-08T04:59:39Z	incheon-port-analysis	user	694b066d	docs(작업기록·STATUS)·analysis(session_snapshot): 2차 실측 결과(대비 203곳 AA · 밝은 테마 장 이동 바) · 스냅샷 md 에 Bash 편집 안내
+2026-09-08T05:01:13Z	incheon-port-analysis	user	d128c7db	docs(STATUS): 상한 정정 — 42,009 B 로 넘은 채 커밋된 것을 줄인다(사고 31 계열 · 실측치 갱신)
+2026-09-08T06:23:38Z	incheon-port-analysis	user	721aa2ad	docs(STATUS·사고기록·작업기록): 20차 — 공개 둘은 그대로 운영자 손 · STATUS 이관 장치 등재(35종) · 착수점 3) 압축 · 취소선 블록 여섯 이관(장치가 옮겼다) · 사고 98·99
+2026-09-08T06:23:38Z	incheon-port-analysis	user	d5dc6e6e	fix(session_snapshot): 개시 검사가 자기 턴을 「끊김」으로 읽지 않는다 — CLAUDE_CODE_SESSION_ID 로 이 세션의 턴을 가른다(사고 98) · 인수시험 넷
+2026-09-08T06:23:38Z	incheon-port-analysis	user	43dc959f	feat(status_archive): STATUS 이관 장치 — 취소선 표제 블록을 작업기록으로 원문 그대로, 원장 한 줄 · boot_check 는 LF 기준으로 재고 개시 검사에 --check 를 든다
+2026-09-08T07:03:19Z	incheon-port-analysis	user	1ad94066	fix(render_preview): 발행본 그림을 `images/` 에도 둔다 — 평평한 주소로 직접 열면 본문 그림이 전부 404 였다(첫 화면 경로에선 살아 크롤이 못 봤다 · 실물 Jekyll 은 무관)
+2026-09-08T07:03:20Z	incheon-port-analysis	user	b817b1ae	chore(site): CLAUDE.md 를 Pages 렌더에서 제외 · 그 안의 본부 절대경로를 상대경로로 — 배포 전 전수검사에서 /CLAUDE.html 이 지면으로 서는 것을 봤다(check_private 경고 1 → 0)
+2026-09-08T07:03:21Z	incheon-port-analysis	user	6c7d7dd4	docs(STATUS·작업기록): 21차 — 배포 전 전수검사 결과표 · 측심·인천 둘 다 배포 가능 · 조건 둘(인천 push 선행 · #08·#09 검수 기록) · 배포 뒤에만 되는 것 · 주소
+2026-09-08T11:17:50Z	incheon-port-analysis	user	763d2dfa	docs(STATUS·사고기록·작업기록): 「너가 배포해」 턴 마감 — 사고 100(B-1 의 검수 게이트는 낡은 문장이었다 · push 를 막는 것은 없다) · 착수점 「조건 둘」→「순서 하나」 · 이관 원문
+2026-09-08T16:20:56Z	incheon-port-analysis	user	5591c34d	feat(권한·docs): 22차 — 인천 push·측심 배포 완료 · 운영자 위임으로 push·deploy 권한 개통(프로젝트 deny 비움 · hook_stopline 이 VIDIMUS_PUSH_OK env 를 읽는다 · 인수시험 4건) · check_links 인수시험 고정물을 임시 파일로(실물 push 로 낡았다) · STATUS 이관 셋(B-1·B-2·B-9) · 사고 101(토큰이 대화록에) · CLAUDE.md 정지선 문단
+2026-09-08T17:29:30Z	incheon-port-analysis	user	860fb571	docs(작업기록): 측심 낮은 뷰포트(≤700px) 제목·챕터 컨트롤 간격 — 재현 시도·수정·실측표(4a86399 배포)
+2026-09-08T17:30:02Z	incheon-port-analysis	user	5d26a02a	docs(작업기록): 작은 탭 영역 2 → 재측정 0(오탐) 정정
+2026-09-09T06:10:25Z	incheon-port-analysis	user	6599ff87	feat(자율 운영): 23차 — Claude Code 구성 실측·재구성 (지침 v6.4)
+2026-09-09T06:30:37Z	incheon-port-analysis	user	afb69fba	docs(STATUS): 정지선표 재생성 — v6.4 기전 반영 (B-11 ② 적용)
+2026-09-09T10:19:16Z	incheon-port-analysis	user	4bd522fe	feat(지침): v7.0 규제 해제 — 승인 게이트·형식 규정·도구 지정·사문 조항을 걷는다
+2026-09-09T10:22:48Z	incheon-port-analysis	user	ca51f1ec	fix(check_refs): 자기 인수시험 픽스처를 결함으로 신고하던 것 · STATUS 권한 문단 갱신
+2026-09-09T10:25:48Z	incheon-port-analysis	user	b8fea153	docs: 참조 파손 건수를 실측으로 정정 — 「24건」은 손으로 센 편집 횟수였다
+2026-09-09T12:16:45Z	incheon-port-analysis	user	97cf1f5a	feat(채널): 발행 파이프라인 — 폰에서 한 줄, 승인 한 마디로 게시까지
+2026-09-09T16:09:42Z	incheon-port-analysis	user	d04fd492	fix(채널): 붙여넣기에서 전사를 없앤다 — 「그런」이 「그럵」으로 나간 사고와 그 대조 결함
+2026-09-09T16:23:53Z	incheon-port-analysis	user	a260b2f8	fix(채널): 카드 규칙 확정 — 위치가 아니라 「입력 순서」다 · li-01 낡을 값 제거
+2026-09-09T16:37:05Z	incheon-port-analysis	user	e035c2d4	docs(채널): 한 달 전 게시물의 편수 — 안 고친다. 그 판단을 규칙으로 내린다
+2026-09-09T17:04:54Z	incheon-port-analysis	user	39fcd30a	feat(채널): 기고 문의 메일 수치 한 벌 · 채널 유형 email 추가
+2026-09-09T17:56:52Z	incheon-port-analysis	user	0cff315c	docs(도구): 도입 판정 기준 선커밋 — 실물을 보기 전에 적는다
+2026-09-09T18:15:59Z	incheon-port-analysis	user	b242e4a2	feat(도구): 16건 검토 — 설치 2 · 지움 1 · 보류 5 · 안 함 8
+2026-09-09T18:25:00Z	incheon-port-analysis	user	3ea712d6	docs(도구): G5 개정 선커밋 — 금지 축에서 가시성 축으로
+2026-09-09T18:28:29Z	incheon-port-analysis	user	15157af9	feat(가시성): 세션 지시문 자리 상시 장치 + 설치 전 기준선
+2026-09-09T18:36:55Z	incheon-port-analysis	user	4e6a8ac7	feat(도구): G5 가시성 축 재판정 — Agent-Reach PASS · 보류 5건 전부 확정
+2026-09-09T19:16:49Z	incheon-port-analysis	user	b6b868ef	feat: 조사 출처 경계(§3-12) · 전역/저장소 한 장 · 기준선 안내 · 표식 상시 검사 · #10 지위
+2026-09-09T20:28:06Z	incheon-port-analysis	user	028631b5	feat(도구·지침): 32차 — 도구 다섯 실측 설치 · 지침 §0-6(외부 지시문의 지위) · 사고 112
+2026-09-09T20:46:45Z	incheon-port-analysis	user	f5f38187	docs(도구): 그래피파이 동일성 · 선커밋 해시 대조 — 위임의 의심 둘을 닫는다
+2026-09-09T20:58:46Z	incheon-port-analysis	user	dc56847c	fix(지시문 자리): 플러그인 명령 15 · 에이전트 4 가 안 보이고 있었다 — 63 → 82
+2026-09-09T21:04:45Z	incheon-port-analysis	user	b3a0007a	docs(STATUS): B-13 — 측심 push 토큰 만료. 갱신은 정지선이라 운영자 손
+2026-09-10T04:39:52Z	incheon-port-analysis	user	17a92703	fix(가시성): 어제 만든 장치가 두 번 연속 통과할 수 없었다 — 사고 113
+2026-09-10T04:40:14Z	incheon-port-analysis	user	bb24fd24	feat(표식): 이미지·PDF 156개를 세기만 하던 것을 연다 — 경계를 안 무르고
+2026-09-10T04:40:35Z	incheon-port-analysis	user	f00f8b52	docs(선커밋): G6 효용 — 「없었으면 안 남았을 커밋이 있는가」
+2026-09-10T04:40:55Z	incheon-port-analysis	user	5deb4f3d	docs(도구): 닫음 — 남긴 셋 · 처분 셋(2,234 MB) · 사람 손 한 묶음 · 지시문 자리 80
+2026-09-10T04:43:02Z	incheon-port-analysis	user	1177df84	docs(도구): 닫음 문서 두 곳 정정 — 글자 대상 57 → 59 · grep 결과 정밀화
+2026-09-10T05:04:29Z	incheon-port-analysis	user	fad89378	docs(선커밋): Agent-Reach 판정 기준 — 판정 전에 박는다
+2026-09-10T05:10:01Z	incheon-port-analysis	user	32896458	feat(표식·가시성): C2PA 를 열었다 · 좁힘이 경로째 빼던 것을 고쳤다 · Agent-Reach 판정
+2026-09-10T05:15:31Z	incheon-port-analysis	user	21c136e8	docs(채널): mail-01 을 사람 손 앞까지 밀었다 — 막힌 자리 둘을 대기열이 든다
+2026-09-10T05:45:06Z	incheon-port-analysis	user	23236405	chore(전역): B-12 를 닫는다 — ruflo 가 남긴 전역 지시문을 지웠다
+2026-09-10T06:24:40Z	incheon-port-analysis	user	369acdac	docs(채널): mail-01 — 본문이 안 와서 보류로 내린다 · 관세청 문단은 뺐다
+2026-09-10T06:51:55Z	incheon-port-analysis	user	8b7b139e	docs(채널): mail-01 — 본문 파일이 지정 경로에 없다(두 번째) · 제목은 확정했다
+2026-09-10T07:05:38Z	incheon-port-analysis	user	88709613	docs(채널): mail-01 이 전문이 됐다 — 표기 문단 한 곳을 §2.2 로 고쳤다
+2026-09-10T07:46:09Z	incheon-port-analysis	user	9e258e75	feat(대기열): 게시 지면이 없는 채널 — 1:1 서신에 가짜 주소를 넣지 않는다
+2026-09-10T07:48:03Z	incheon-port-analysis	user	14572347	docs(STATUS): mail-01 이 나갔다 · B-13 이 닫혔다 · 판정 지면의 근거를 지면에 적었다
+2026-09-10T08:00:51Z	incheon-port-analysis	user	23ea50f6	docs: 측심 배포가 착지했다 — 밖에서 확인했다
+2026-09-10T08:17:54Z	incheon-port-analysis	user	685226df	feat(채널): 링크드인 스페셜 한 장 — 파는 것이 수치가 아니라 방식이라 차트가 그렇게 섰다
+2026-09-10T08:28:55Z	incheon-port-analysis	user	b14ee41a	docs(채널): 링크드인 스페셜 문면 정본 — 모집단 한 자리를 붙였다
+2026-09-10T08:44:22Z	incheon-port-analysis	user	77be75e4	fix(README): 보고서 절에 #10 이 없었다 — 판정표가 가리키는 곳에 표지를 세운다
+2026-09-10T09:14:59Z	incheon-port-analysis	user	509173fa	docs: 밖에서 다시 쟀다 — 탭 FAIL 0 · 배포 착지 · 리빌은 감속 모션에서도 뜬다
+2026-09-10T15:52:04Z	incheon-port-analysis	user	f07ec9c9	feat(장치): 공유 카드의 선언 ↔ 실물 — check_site_facts 7번
+2026-09-10T15:55:51Z	incheon-port-analysis	user	0941ec6c	docs(STATUS): 40차 — 공유 카드의 선언과 실물이 갈려 있었다
+2026-09-10T17:04:54Z	incheon-port-analysis	user	738f0044	docs(선커밋): #11 주제검증 — 항 전체에서 터미널 층으로 내려간다
+2026-09-10T17:14:31Z	incheon-port-analysis	user	db77d2c9	feat(#11): 터미널 층 판정 — T1·T2 PASS · T3·T4 FAIL · 부두 평면 도해
+2026-09-10T17:21:32Z	incheon-port-analysis	user	68acf738	feat(#11): 보고서 본문 — 합계 한 줄은 다섯 곳을 대표하지 않는다
+2026-09-11T03:00:49Z	incheon-port-analysis	user	e2b3d6cc	fix(도판): 스페셜 한 장이 #10 을 네 줄 드는데 표지가 없었다
+2026-09-11T08:21:01Z	incheon-port-analysis	user	9bdf4fc2	fix(#11): 창이 왜 10개월인가 · T3 의 사전 난이도 · 제목의 범위
+2026-09-11T08:21:18Z	incheon-port-analysis	user	658fcd80	docs(절차): 선커밋 앞에 대장을 두고, 창을 수집기 기본값에 안 맡긴다 (사고 114)
+2026-09-11T16:34:33Z	incheon-port-analysis	user	56c1590a	feat(#11): 건다 — 측심 목록·README 에 올리고, 셈 검사가 죽은 지면을 세고 있었다
+2026-09-11T16:57:29Z	incheon-port-analysis	user	32c77977	docs(선커밋): #12 주제검증 — 창을 되찾는다 · 터미널 층을 41개월로
+2026-09-11T17:07:58Z	incheon-port-analysis	user	8b7bac66	feat(#12): 창 41개월을 받아 냈다 — 39개월 수집 · #11 파일은 안 건드렸다
+2026-09-11T18:12:08Z	incheon-port-analysis	user	9fbee2e8	refactor(허브): 없앤다 — 지운 것 여섯 · 돌린 것 여섯 (사고 115·116)
+2026-09-12T05:15:43Z	incheon-port-analysis	user	fd791216	docs(측심): 열 편이 됐다 — 밖에서 확인 · 토큰 수명 관측 셋째
+2026-09-12T15:15:15Z	incheon-port-analysis	user	359ec944	feat(#12): 판정과 본문 — S1·S2·S3 전부 FAIL · 셋 다 귀무기대와 가까웠다
+2026-09-12T15:21:48Z	incheon-port-analysis	user	f6f16675	docs: 측심 push 가 저쪽 서버에서 막혔다 · 내 관측기가 거짓 관측을 만들던 것을 고쳤다
+2026-09-12T15:38:22Z	incheon-port-analysis	user	a7c67116	fix(#11): 정정 — 「합계 부호 6번 바뀐다」가 틀렸다 (바뀐 횟수 5 · 구간 6 · 사고 117)
+2026-09-12T16:00:40Z	incheon-port-analysis	user	93d91572	feat(#12): 건다 — README 목록·계보에 올리고 셈 검사를 같은 커밋에서 닫는다
+2026-09-12T16:08:36Z	incheon-port-analysis	user	201f0772	docs: #12 를 걸었다 · li-05 를 세웠다 (li-03 은 덮지 않았다)
+2026-09-12T16:41:27Z	incheon-port-analysis	user	712f21c8	fix(#12): 220 과 239 를 갈라 적는다 — 「220개월이 다 있고」는 거짓이었다
+2026-09-18T05:51:35Z	incheon-port-analysis	user	538f5f82	docs(48차): 측심 X-CHECK 위임문 점검 — 관찰 셋 재확인, README #12 220 정의 보강
+2026-09-18T06:14:45Z	incheon-port-analysis	user	4dcb9245	docs(49차): 통합 위임 처리 — 검토 3 채움, 채널 기록 정합, mail-01 닫음·mail-02 세움
+2026-09-18T07:30:16Z	incheon-port-analysis	user	5b5b4e65	docs(49차 이어서): 측심 #10 문단 재확인 — 계산값이라 이미 맞았다
+2026-09-19T05:10:11Z	incheon-port-analysis	user	bbf8cae8	docs(50차): 커넥터스가 수기로 바꿔 왔다 — 마감 9/23, 사실 뼈대를 세웠다
+2026-09-19T06:13:00Z	incheon-port-analysis	user	325e628a	docs(50차 이어서): 위임이 내 기록 셋을 정정했다 — 마감 출처·답장 여부·비공개 경계
+2026-09-19T07:03:27Z	incheon-port-analysis	user	7af79e67	docs(50차 이어서 2): 정정을 정정했다 — 넷 중 둘은 저장소가 이미 답을 들고 있었다
+2026-09-20T23:08:17Z	incheon-port-analysis	user	0663fb7f	docs(50차 닫음): 초고 v0 이 안 와서 멈췄다 — 받는 즉시 돌 순서를 박았다
+2026-09-21T00:57:35Z	incheon-port-analysis	user	8616b100	docs(51차): 커넥터스 초고 발송 반영 — mail-02 회신 대기 · 지시문 기준선 갱신
+2026-09-23T18:32:15Z	incheon-port-analysis	user	a6c57f89	feat: 측심 주간 물동량 루틴 신설 — 첫 회분(물동량 페이지 + li-06 초안)
+2026-09-23T19:18:19Z	incheon-port-analysis	user	3b865ae6	docs: 주간 루틴에 측심 사이트(sounding) 반영 단계 추가
+2026-09-24T06:36:45Z	incheon-port-analysis	jisangj03-dev	ac6e9004	Merge pull request #1 from jisangj03-dev/weekly-throughput/2026-09-24-first-edition
+2026-09-25T10:11:32Z	incheon-port-analysis	jisangj03-dev	429b5161	채팅: 진행 방식 — 저장소 변경은 claude/ 브랜치 → PR, 댓글 교정은 올린 세션이 (jota PR #18 ②)
+2026-09-25T10:12:24Z	incheon-port-analysis	jisangj03-dev	23730d13	Merge pull request #2 from jisangj03-dev/claude/chat-pr-rule-2026-09-25
+2026-09-28T01:06:05Z	incheon-port-analysis	jisangj03-dev	4e75e070	feat: 측심 주간 물동량 루틴 2회차 — 공컨 비율 12개월 추이 단면
+2026-09-28T01:32:07Z	incheon-port-analysis	jisangj03-dev	6f3c824c	docs: li-07·물동량 갱신에 맞춰 FACTS·채널대기열 나머지 반영
+2026-09-28T01:37:10Z	incheon-port-analysis	Claude	24e7aa51	fix(stopline): 봉인 파일 부재를 환경 한계와 정지선 위반으로 가른다
+2026-09-28T02:12:03Z	incheon-port-analysis	Claude	0ed7d6c1	fix(#4 검수 반영): 클라우드 판정을 「본부 폴더 없음」이 아니라 적극 확인으로 바꾼다
+2026-09-28T02:15:20Z	incheon-port-analysis	jisangj03-dev	f2bec7f8	fix(#3 검수 반영): 채널대기열 li-03·04·05·gn-01·li-06 행을 main 값으로 되돌린다
+2026-09-28T02:17:21Z	incheon-port-analysis	Claude	375f6550	fix(#3 검수 반영·재시도): 채널대기열 li-03·04·05·gn-01·li-06 행을 main 값으로 되돌린다
+2026-09-28T02:21:46Z	incheon-port-analysis	jisangj03-dev	0ddc70cf	Merge pull request #3 from jisangj03-dev/claude/trusting-cannon-pex1qv
+2026-09-28T02:23:08Z	incheon-port-analysis	jisangj03-dev	a69ae536	Merge pull request #4 from jisangj03-dev/propose/sealed-file-env-check
+2026-09-28T05:27:26Z	incheon-port-analysis	Claude	56cabd26	docs(채널): li-07을 예약됨(10/1 08:00 LinkedIn)으로 표시 — 재게시 방지
+2026-09-28T08:35:57Z	incheon-port-analysis	jisangj03-dev	b32c27cb	Merge pull request #5 from jisangj03-dev/claude/li-07-scheduled
+2026-09-28T08:41:16Z	incheon-port-analysis	Claude	5e5b7820	docs(채널): li-06을 게시됨으로 기록 · li-07 메모의 사실 오류 정정
+2026-09-28T08:58:44Z	incheon-port-analysis	jisangj03-dev	e950312e	Merge pull request #6 from jisangj03-dev/claude/li-06-published
+2026-09-30T07:13:57Z	incheon-port-analysis	Claude	6caf6aaa	주소→좌표 변환 판정 기준 선커밋 (데이터 0건 시점)
+2026-09-30T07:19:18Z	incheon-port-analysis	Claude	2278cca7	주소→좌표 변환 기반: 도로명주소 API 캐시 모듈 · 인천 창고 목록 정제 · 키 안내
+2026-09-30T08:46:20Z	incheon-port-analysis	jisangj03-dev	7260adbd	Merge pull request #7 from jisangj03-dev/claude/trusting-hamilton-8ypo8q
+2026-09-30T10:18:08Z	incheon-port-analysis	Claude	79ce89a1	주소→좌표: 정제만 모드(--refine-only) · 창고 목록 원천이 nlic 링크형임을 실측 · 키 안내에 발급 기록·환경 설정
+2026-09-30T12:05:14Z	incheon-port-analysis	Claude	0d6dfb02	측심: 창고 시도 집계 수집 · 지도 도구(warehouse_map.py) · 범위 확장 문서
+2026-09-30T16:20:23Z	incheon-port-analysis	jisangj03-dev	26491376	Merge pull request #8 from jisangj03-dev/claude/pensive-sagan-h0nlvp
+2026-09-30T19:58:54Z	incheon-port-analysis	Claude	a77038e4	측심 창고 축: 수집기 별칭·면적 합, 정제(curl 재시도·병렬·구 토큰 변형 97.8%), 구·동 집계, 원본 비공개 ignore, 축 전진 절차
+2026-10-01T05:11:33Z	incheon-port-analysis	jisangj03-dev	91d6e334	Merge pull request #9 from jisangj03-dev/claude/intelligent-brown-bzp2os
+2026-10-01T08:54:41Z	incheon-port-analysis	Claude	5dfaf08f	주간물동량: 링크드인 초안 첫 140자 대비·변화 숫자 + 끝 질문 한 줄 (li-06 157 vs li-07 8시간 2 근거)
+2026-10-03T06:28:31Z	incheon-port-analysis	jisangj03-dev	7207b19e	Merge pull request #10 from jisangj03-dev/claude/linkedin-draft-hook-20261001
+2026-10-03T06:45:20Z	incheon-port-analysis	Claude	c2b90d3a	측심 창고 축: 공개 초안 reports/물류창고.md · 정제 재현(444/454) · 좌표 개발 키 짧은 길 · li-08 초안
+2026-10-03T06:47:02Z	incheon-port-analysis	Claude	ebfc8387	3번 축 후보 비교 · 후보 A(관세청 시도별 품목별) 판정 기준 선커밋 — 수집 0건 시점
+2026-10-03T06:54:04Z	incheon-port-analysis	jisangj03-dev	14fed789	Merge pull request #11 from jisangj03-dev/claude/hopeful-thompson-8zc286
+2026-10-03T07:09:08Z	incheon-port-analysis	Claude	85ea0281	범위 문서: 무역 금액은 물류 흐름(품목·방향·변화)을 보는 도구로만 — 3축 A 확정 반영 (2026-10-03 오너)
+2026-10-03T07:19:03Z	incheon-port-analysis	Claude	67d9c081	#13 3번 축 첫 편: 인천 품목별 수출입 — I1 집중 PASS · I2 차량 PASS · I3 방향 FAIL (2025-09~2026-08)
+2026-10-03T07:28:18Z	incheon-port-analysis	jisangj03-dev	51eb7907	채팅 검수: #13 제목을 「인천광역시」로(인천항·통과 오해 방지) + 외부 공표치 크기 검산 추가
+2026-10-03T07:29:06Z	incheon-port-analysis	jisangj03-dev	555c981d	채팅 검수: README #13 제목 맞춤
+2026-10-03T07:29:31Z	incheon-port-analysis	jisangj03-dev	5fbd4b49	채팅 검수: li-09 「인천을 지나는」 → 「인천 지역」
+2026-10-03T07:30:58Z	incheon-port-analysis	jisangj03-dev	96a67c13	Merge pull request #12 from jisangj03-dev/claude/hopeful-thompson-8zc286
+2026-10-04T21:06:59Z	incheon-port-analysis	Claude	f11ef063	4번 축(물류단지) 원천 확인 · 판정 기준 선커밋
+2026-10-07T07:03:52Z	incheon-port-analysis	jisangj03-dev	97e7a80f	Merge pull request #13 from jisangj03-dev/claude/amazing-heisenberg-h3qdmm
+2026-10-09T06:06:03Z	incheon-port-analysis	Claude	0c791fe2	측심 물류 사업 갈래 4개 — 성공·폐기 기준 선커밋 (계산기·창고 지도·항만 대시보드·카드)
+2026-10-09T06:12:34Z	incheon-port-analysis	Claude	62ef9897	갈래 2: 인천 물류창고 구·동 배치도 — 공개 집계만, 개략 배치(경계·좌표·원본 행 0), M1·M2 통과
+2026-10-09T06:12:34Z	incheon-port-analysis	Claude	11d19fed	갈래 1: 셀러 물류비 자가진단 계산기 — 3PL 견적 10칸·숨은 비용 4종, 엑셀 가상 샘플과 같은 답(C1~C3 통과)
+2026-10-09T06:12:35Z	incheon-port-analysis	Claude	79865e21	범위 문서·README: 셀러 물류 도구 갈래(10/7 오너 결정) 기록, 도구 두 지면 연결
+2026-10-09T06:12:55Z	incheon-port-analysis	Claude	0a270642	작업기록: 2026-10-09 셀러 물류 도구 갈래 착수
+2026-10-09T07:46:05Z	incheon-port-analysis	jisangj03-dev	cbc4f05c	Merge pull request #14 from jisangj03-dev/claude/dazzling-pascal-is1ldq
+2026-10-09T07:47:31Z	incheon-port-analysis	jisangj03-dev	ad14fa26	계산기: 무료 비교표 링크 LIVE 켬(블로그 /79 공개 확인), 829076은 승인 대기 유지
+2026-10-09T07:48:12Z	incheon-port-analysis	jisangj03-dev	10c6f7df	Merge pull request #15 from jisangj03-dev/jisangj03-dev-patch-1
+2026-10-09T07:50:35Z	incheon-port-analysis	jisangj03-dev	eb86008e	도구 지면 레이아웃 누락 고침: layout: default (계산기)
+2026-10-09T07:50:57Z	incheon-port-analysis	jisangj03-dev	4b8250a4	도구 지면 레이아웃 누락 고침: layout: default (배치도)
+2026-10-09T07:52:03Z	incheon-port-analysis	jisangj03-dev	53502fb6	Merge pull request #16 from jisangj03-dev/jisangj03-dev-patch-2
+2026-10-10T07:59:38Z	incheon-port-analysis	jisangj03-dev	d5756e9b	전면 개편 판정 기준 선커밋 + 개편 전 기준선(53502fb)
+2026-10-10T08:00:36Z	incheon-port-analysis	jisangj03-dev	3d7a209f	기준선 캡처는 Claude Code가 착수 직후 재촬영하도록
+2026-10-10T08:01:13Z	incheon-port-analysis	jisangj03-dev	ca329893	Merge pull request #17 from jisangj03-dev/claude/chat-overhaul-precommit-1010
+2026-10-10T08:33:51Z	incheon-port-analysis	jisangj03-dev	ad214b4b	개편용 도구 도입 판정(버전 고정·외부 요청 검수)
+2026-10-10T08:34:13Z	incheon-port-analysis	jisangj03-dev	6c283e58	skills: frontend-design (anthropics/skills@dbd4588, Apache-2.0)
+2026-10-10T08:34:48Z	incheon-port-analysis	jisangj03-dev	dcdb2afc	skills: frontend-design LICENSE
+2026-10-10T08:35:25Z	incheon-port-analysis	jisangj03-dev	f394c613	skills: webapp-testing SKILL.md (anthropics/skills@dbd4588, Apache-2.0)
+2026-10-10T08:35:57Z	incheon-port-analysis	jisangj03-dev	9af98424	skills: webapp-testing LICENSE
+2026-10-10T08:36:20Z	incheon-port-analysis	jisangj03-dev	e5a1a959	skills: webapp-testing scripts/with_server.py
+2026-10-10T08:36:51Z	incheon-port-analysis	jisangj03-dev	1d0360b3	skills: webapp-testing examples/element_discovery.py
+2026-10-10T08:37:05Z	incheon-port-analysis	jisangj03-dev	c85a0326	skills: webapp-testing examples/static_html_automation.py
+2026-10-10T08:37:20Z	incheon-port-analysis	jisangj03-dev	6cc44dd2	skills: webapp-testing examples/console_logging.py
+2026-10-10T08:37:53Z	incheon-port-analysis	jisangj03-dev	54685d97	위임문: 도구는 도입 판정 문서 버전 그대로
+2026-10-10T08:38:47Z	incheon-port-analysis	jisangj03-dev	9342992b	Merge pull request #18 from jisangj03-dev/claude/chat-tools-1010
+2026-10-10T09:50:07Z	incheon-port-analysis	Claude	eec89f75	측심 개편 준비: 도구 설치·실행 시험 + 검사 장치 클라우드 정비
+2026-10-10T09:51:16Z	incheon-port-analysis	github-actions[bot]	9e1c8da8	개편 전 캡처 8장 (공개 화면 · Actions 러너가 찍음)
+2026-10-10T09:52:36Z	incheon-port-analysis	Claude	ce0a49fd	기록: 사고 118 · 작업기록 51차 · STATUS 갱신 · 판정 문서 Lighthouse 행 / 캡처가 리빌 블록을 깨운 뒤 찍게
+2026-10-10T09:53:51Z	incheon-port-analysis	github-actions[bot]	8170c6a2	개편 전 캡처 8장 (공개 화면 · Actions 러너가 찍음)
+2026-10-10T09:54:08Z	incheon-port-analysis	Claude	0a0d2620	훅 분류 순서(commit 먼저) · 임시 캡처 워크플로 제거 · 기록 보강
+2026-10-10T09:57:45Z	incheon-port-analysis	Claude	055a2725	Lighthouse: HttpsUpgrades 끄기(첫 CI 에서 세 지면 모두 interstitial) · 실패 사유 코드를 요약에 남김
+2026-10-10T10:00:49Z	incheon-port-analysis	Claude	e23dfb79	Lighthouse: CI 는 러너의 Chrome 안정판으로 · HttpsUpgrades 가설 철회 · 실패 때 진단 줄
+2026-10-10T10:07:56Z	incheon-port-analysis	Claude	440cdd1c	Lighthouse: Local Network Access 검사 끄기(기본 플래그에 합쳐서) · 실패 때 크롬 --dump-dom 으로 오류 이름 진단
+2026-10-10T10:09:05Z	incheon-port-analysis	Claude	8df425dc	Lighthouse CI: 원인은 서버(포트 4173 재사용) — with_server.py·4175·홈 200 선확인 · 브라우저 가설 둘 되돌림
+2026-10-10T10:09:24Z	incheon-port-analysis	Claude	2c37e631	작업기록: CI Lighthouse 원인을 브라우저로 잘못 짚은 경위
+2026-10-10T10:19:16Z	incheon-port-analysis	jisangj03-dev	22fdfebf	Merge pull request #19 from jisangj03-dev/claude/eager-edison-mistkg
+2026-10-10T10:24:32Z	incheon-port-analysis	jisangj03-dev	afdbb079	개편 정본: 착수 전 확인된 사실(안전망·기준선 실측·Higgsfield는 로컬 몫)
+2026-10-11T21:13:45Z	incheon-port-analysis	Claude	baf7cd98	주간 물동량: 2026-08 갱신(281천TEU −7.1%) · 물류단지 축 원천 재확인 · li-10 초안 · 수집기 curl 재시도
+2026-10-12T02:25:09Z	incheon-port-analysis	Claude	831898ba	개편 확장 선커밋: 성공·폐기 기준 12~31 · 도구 판정 §v2 · 도구 탐색 표 · 디자인 브리프 · 범위 확장(무역·유통 경계 폐기)
+2026-10-12T02:25:23Z	incheon-port-analysis	Claude	4fdb5bfb	측심 개편 1단계: Jekyll → Astro · 계산기 v2 · 사람별 입구 · 신뢰·출처 대장 · 배포 워크플로
+2026-10-12T02:25:58Z	incheon-port-analysis	Claude	bf3aaa8b	check_private: 공개가 설계인 식별자 목록(값 하나 · Cloudflare 분석 비컨 · 개편 기준 17) + selftest 두 줄
+2026-10-12T02:27:27Z	incheon-port-analysis	Claude	20dbf0a7	개편 기준 11: 항공화물 축 원천 확인·판정 기준 선커밋(Q1 환적 · Q2 노선 집중 · Q3 수출 방향 교차) — 데이터는 아직 안 봤다
+2026-10-12T02:27:29Z	incheon-port-analysis	github-actions[bot]	cb6d84ae	히어로 영상 웹판(1080/720·포스터) — media-fetch 워크플로가 받아 다시 누름
+2026-10-12T02:32:16Z	incheon-port-analysis	Claude	5377c836	히어로 영상 다시 누르기(1600 2.3MB · 960 1.3MB · 포스터 srcset 720w 51KB) · 모바일 가림막·AI 표기 자리 · media-fetch 는 fetch.json 변경에만
+2026-10-12T02:37:20Z	incheon-port-analysis	Claude	0a07ddba	CI: astro check 가 public/(복사한 maplibre 등)까지 형 검사해 메모리 초과 — src 만 보게
+2026-10-12T02:40:20Z	incheon-port-analysis	Claude	4d973b5a	측심 개편 2단계: 3D 지도 구조판(PMTiles 내장·deck.gl·시간축) + 셀러 물류비 몬테카를로
+2026-10-12T02:48:18Z	incheon-port-analysis	Claude	faf712a5	52차 기록: STATUS · 작업기록 · 사고 119·120 · 다음 세션 위임문 · C 후보 카드 / check_links exclude 주석 줄 · 세션 지시문 기준선(CLAUDE.md)
+2026-10-12T02:48:28Z	incheon-port-analysis	Claude	41f0fa8f	릴스 녹화 파일(webm)을 실수로 담았다 — 추적에서 빼고 무시 규칙(reel 브랜치와 같은 줄)
+2026-10-12T02:48:37Z	incheon-port-analysis	Claude	079339eb	Merge branch 'claude/busy-lovelace-e073jj' into claude/busy-lovelace-e073jj-s2
+2026-10-12T05:52:44Z	incheon-port-analysis	jisangj03-dev	c8b6f840	Merge pull request #22 from jisangj03-dev/claude/busy-lovelace-e073jj
+2026-10-12T05:53:29Z	incheon-port-analysis	Claude	b55a61fb	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-s2
+2026-10-12T05:53:44Z	incheon-port-analysis	jisangj03-dev	b118f867	Merge pull request #23 from jisangj03-dev/claude/busy-lovelace-e073jj-air
+2026-10-12T05:55:55Z	incheon-port-analysis	Claude	136985a0	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-s2
+2026-10-12T05:57:27Z	incheon-port-analysis	Claude	53b6ffb0	A-2: channel_queue --check 클라우드 안전화(사고 119) · 채널 규칙에 instagram·threads 추가
+2026-10-12T05:57:52Z	incheon-port-analysis	Claude	6e434390	channel_queue: 머리 문서를 raw 문자열로(SyntaxWarning '\`' 제거)
+2026-10-12T05:58:49Z	incheon-port-analysis	Claude	91c8399c	A-3: 인천 물류 지수 방법론 선커밋(확장 기준 13) — 하위 지수 둘 + 합성 · 원천 고르는 규칙 R1~R4 · 발표 전 판정 G1~G4 · 값은 아직 안 봤다
+2026-10-12T06:00:17Z	incheon-port-analysis	jisangj03-dev	18dbe6e2	Merge pull request #24 from jisangj03-dev/claude/busy-lovelace-e073jj-s2
+2026-10-12T06:04:37Z	incheon-port-analysis	jisangj03-dev	646e0ea1	Search Console 소유권 확인 파일 추가(채팅, 선장님 지시)
+2026-10-12T06:05:56Z	incheon-port-analysis	Claude	8d6bb50f	A-4: 보고서 ② 층 위젯 — 원시 CSV 로 범위·보기 바꾸기(공컨 방향·규격·터미널·품목) + 계열 CSV 내려받기
+2026-10-12T06:10:18Z	incheon-port-analysis	Claude	e3d6ffcb	A-5: B6 보고서 공유 카드(1200×630 · 빌드 때 자동) + B7 차트 퍼가기(iframe 지면 · 코드)
+2026-10-12T06:11:27Z	incheon-port-analysis	Claude	8f43849f	A-6 준비: 3D 지도 자리표를 OSM(Overpass · ODbL)에서 찾는 질의·스크립트·워크플로 — 후보만 커밋, places.json 은 사람이 고른다
+2026-10-12T06:12:14Z	incheon-port-analysis	Claude	d88d3a6d	A-7 준비: 공개 사이트 실물 점검 워크플로(지면 응답 · PMTiles range · Cloudflare 비컨 · Lighthouse 실물 · 권장 감점 항목 이름)
+2026-10-12T06:13:03Z	incheon-port-analysis	github-actions[bot]	c25f83c2	3D 지도 자리표 후보(OSM · ODbL) — places-fetch 워크플로가 Overpass 에서 찾음
+2026-10-12T06:13:33Z	incheon-port-analysis	Claude	88115eb4	A-6: 자리표 질의 2회 — 면·시설 태그만 · 남항·공항은 좁은 범위(1회에 길·상점이 섞였다)
+2026-10-12T06:13:43Z	incheon-port-analysis	Claude	07ca4d75	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-charts
+2026-10-12T06:14:04Z	incheon-port-analysis	github-actions[bot]	01d939aa	실물 점검 결과 — live-check 워크플로
+2026-10-12T06:14:35Z	incheon-port-analysis	jisangj03-dev	f32780c5	Merge pull request #26 from jisangj03-dev/claude/busy-lovelace-e073jj-queue
+2026-10-12T06:15:13Z	incheon-port-analysis	github-actions[bot]	88f00afe	3D 지도 자리표 후보(OSM · ODbL) — places-fetch 워크플로가 Overpass 에서 찾음
+2026-10-12T06:15:22Z	incheon-port-analysis	Claude	ab039a73	기준 24: 전 지면 바닥글 뉴스레터 구독 = 물류로그 beehiiv(UTM 붙임 · /go/newsletter.html 로 클릭 셈) — 2026-10-12 선장님 지정
+2026-10-12T06:15:25Z	incheon-port-analysis	Claude	9cebb7b2	Merge branch 'claude/busy-lovelace-e073jj-charts' into claude/busy-lovelace-e073jj-share
+2026-10-12T06:16:44Z	incheon-port-analysis	jisangj03-dev	634fb450	Merge pull request #27 from jisangj03-dev/claude/busy-lovelace-e073jj-index
+2026-10-12T06:20:26Z	incheon-port-analysis	Claude	fa012026	A-6: 3D 지도 자리표 — 신항·국제여객부두·공항화물 OSM(ODbL) 중심점 · 남항 개략 유지
+2026-10-12T06:21:16Z	incheon-port-analysis	jisangj03-dev	c0928157	Merge pull request #28 from jisangj03-dev/claude/busy-lovelace-e073jj-charts
+2026-10-12T06:21:24Z	incheon-port-analysis	Claude	d4031786	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-charts
+2026-10-12T06:24:20Z	incheon-port-analysis	Claude	741f2912	Merge branch 'claude/busy-lovelace-e073jj-charts' into claude/busy-lovelace-e073jj-share
+2026-10-12T06:27:30Z	incheon-port-analysis	Claude	06b7b613	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-share
+2026-10-12T06:34:03Z	incheon-port-analysis	jisangj03-dev	d7d3331a	Merge pull request #29 from jisangj03-dev/claude/busy-lovelace-e073jj-share
+2026-10-12T06:35:40Z	incheon-port-analysis	jisangj03-dev	9f1d20cb	Merge pull request #30 from jisangj03-dev/claude/busy-lovelace-e073jj-places
+2026-10-12T06:36:14Z	incheon-port-analysis	jisangj03-dev	01657198	Merge pull request #31 from jisangj03-dev/claude/busy-lovelace-e073jj-live
+2026-10-12T06:43:33Z	incheon-port-analysis	Claude	39a091cc	운영 문서를 공개 지면에서 뺀다 — docs 허용 목록 · 빌드 검사 · 저장소 원문 링크
+2026-10-12T06:47:08Z	incheon-port-analysis	Claude	20546c99	Merge remote-tracking branch 'origin/claude/amazing-heisenberg-abtahi' into tmp-21
+2026-10-12T06:50:00Z	incheon-port-analysis	Claude	4e5c85a5	옛 PR #20 의 세션 준비 훅(PEP 668) 이식 · 보고서 위젯 시험의 마지막 달을 데이터에서 읽기
+2026-10-12T06:51:51Z	incheon-port-analysis	github-actions[bot]	7d03dc3b	3D 지도 자리표 후보(OSM · ODbL) — places-fetch 워크플로가 Overpass 에서 찾음
+2026-10-12T06:55:19Z	incheon-port-analysis	Claude	307de25f	자동 커밋 워크플로 셋(media-fetch·live-check·places-fetch)에 관문 — 설정 파일이 main 과 다를 때만 · push 전 rebase
+2026-10-12T06:55:19Z	incheon-port-analysis	Claude	e18cce95	Revert "3D 지도 자리표 후보(OSM · ODbL) — places-fetch 워크플로가 Overpass 에서 찾음"
+2026-10-12T07:02:08Z	incheon-port-analysis	jisangj03-dev	84045e02	Merge pull request #33 from jisangj03-dev/claude/busy-lovelace-e073jj-docs
+2026-10-12T07:03:12Z	incheon-port-analysis	jisangj03-dev	d7fba208	Merge pull request #34 from jisangj03-dev/claude/busy-lovelace-e073jj-port
+2026-10-12T07:12:11Z	incheon-port-analysis	jisangj03-dev	449049b3	예약 수집 워크플로(확장 기준 14) — DATA_GO_KR_KEY · 선박입출항·시도별 품목(인천)·품목별 국가별 (#35)
+2026-10-13T16:10:27Z	incheon-port-analysis	jisangj03-dev	0c9f5e37	예약 수집 — 응답이 지난번과 같으면 manifest 줄을 안 건드린다(수집 시각만 바뀐 PR 0) (#37)
+2026-10-13T16:11:34Z	incheon-port-analysis	jisangj03-dev	c16cc86b	53차 기록 — STATUS · 작업기록 · 위임문 · 사고 121 (#32)
+2026-10-13T17:10:37Z	incheon-port-analysis	jisangj03-dev	5cc82b1d	측심 정체성 전환 — 정체성 한 장 + 1차 콘텐츠 판정 기준 선커밋 (2026-10-14) (#38)
+2026-10-13T17:23:39Z	incheon-port-analysis	jisangj03-dev	cd2f19c7	맥주 게임(채찍효과 체험) — 규칙 데이터·엔진·lab 지면·시험 (정체성 전환 정본 §3-1) (#40)
+2026-10-13T17:25:26Z	incheon-port-analysis	jisangj03-dev	ffb4d8ce	STATUS 인계 — 맥주 게임 = 측심 세션 몫(1차 #40 머지 · 남은 일) (#39)
+2026-10-14T04:36:20Z	incheon-port-analysis	jisangj03-dev	32251272	위임문 — 10/14 정체성 전환 뒤 순서 · 아직 안 한 말 다듬기 PR 지시 원문 요약 (#42)
+2026-10-14T04:37:25Z	incheon-port-analysis	jisangj03-dev	7f446468	디자인 도구 층 — 판정 §v3 + 설치(dembrandt · ui-ux-pro-max) + 화면 비교 + flexport 시험 추출 (#41)
+2026-10-14T04:38:05Z	incheon-port-analysis	Claude	aa897d93	수요예측 실험실 방법론 선커밋 — 대상 계열·모델 B(계절 나이브)·M1(×12개월 성장비)·덧붙이기만 원장·채점·폐기 (첫 예측 전)
+2026-10-14T04:39:45Z	incheon-port-analysis	Claude	fd08dec8	수요예측 실험실 첫 예측 — 기준월 2026-08 → 09·10·11월(B·M1) · 덧붙이기만 원장 · CI 검사
+2026-10-14T04:40:49Z	incheon-port-analysis	Claude	e3b4b440	정체성 전환 정본 개정 두 줄 — 사이트 이름 측심 유지 · 소개 연락처(LinkedIn + Gmail, 평문 금지 · 실제 값은 §5-4 PR)
+2026-10-14T04:43:18Z	incheon-port-analysis	Claude	0e01b84a	정체성 전환 정본 개정 ③ — 커리어 성공 기준 최소 5건(jota 12주 게이트와 통일) · 세는 범위·출처 채널
+2026-10-14T04:43:32Z	incheon-port-analysis	Claude	8bad25b1	개정 ③ — 재검토 문턱 1~4건은 세션 추론이라 결정과 갈라 적음
+2026-10-14T04:46:21Z	incheon-port-analysis	Claude	85cf9026	수요예측 실험실 시험 지면 — 원장·적중 기록·만든 사람 노트(lab/ · 구조·데이터·로직)
+2026-10-14T04:47:12Z	incheon-port-analysis	Claude	e3ec10d9	디자인 위임 — 기준 사이트 8곳 수치 추출(design-lab · 원리·수치만)
+2026-10-14T04:55:34Z	incheon-port-analysis	Claude	bf8bd297	디자인 시스템 「해도」 시안 — 토큰(studio.css) · Studio 레이아웃 · lab/ds 3면(홈·맥주 게임·지도) · 시험 · 비교 쌍 지원
+2026-10-14T04:55:38Z	incheon-port-analysis	github-actions[bot]	440b29df	기준 사이트 수치 추출 결과(색·글꼴·크기만) — design-lab 워크플로
+2026-10-14T04:56:13Z	incheon-port-analysis	Claude	0b97bd7c	디자인 위임 — 시안 3면 ↔ 기준 사이트 나란히 캡처(추출은 끔)
+2026-10-14T04:57:29Z	incheon-port-analysis	Claude	69263438	디자인 시스템 문서 「해도」 — 방향·이유 · 기준 사이트 8곳별 가져온 것 · 토큰(색 대비 실측) · 쓰지 않을 것
+2026-10-14T05:06:13Z	incheon-port-analysis	Claude	aae11b85	시안 지도 — 신호색 점(신항)이 첫 화면 안에 들게 지도 높이를 화면에 맞춤 · 제목 균형 줄바꿈
+2026-10-14T05:12:18Z	incheon-port-analysis	Claude	48a97755	비교 캡처 — 합성 이미지 풀림을 기다리고 한 번 더 찍기 · 실패한 쌍을 요약에 적기
+2026-10-14T05:36:07Z	incheon-port-analysis	Claude	8b2f4f09	지도 픽셀 판정 시험 · 맥주 게임 첫 장면을 만지자마자 움직이는 그림으로
+2026-10-14T05:36:07Z	incheon-port-analysis	Claude	6c0f0042	시안 지도 렌더 수리 — 글자 층이 스타일 전체를 무효로 만들던 것 · 비교 캡처에 WebGL 소프트웨어 인자
+2026-10-14T05:42:07Z	incheon-port-analysis	Claude	bba6cb30	홈 첫 문장을 숫자에 맞춰 낮춤 · 선 그림에 최고·최저 달 · 비교 캡처에 전체 페이지
+2026-10-14T05:45:07Z	incheon-port-analysis	Claude	32caaf9f	위임문 — 디자인 「해도」 확정 뒤 확장 순서와 상태(70% 멈춤 대비)
+2026-10-14T05:46:07Z	incheon-port-analysis	Claude	a63873f5	등심선 받기 — bathy 워크플로(ERDDAP 격자 · 라이선스 문구 확인 뒤에만 · 안 되면 해안선만)
+2026-10-14T05:46:51Z	incheon-port-analysis	github-actions[bot]	c99d314d	인천 앞바다 등심선 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json)
+2026-10-14T05:48:35Z	incheon-port-analysis	Claude	0b45e66e	지도를 해도처럼 — 등심선(옅게 · 있을 때만) · 테두리 위경도 눈금(분 단위 흑백 막대) · 데이터 숫자를 수심 표기처럼 기울임
+2026-10-14T05:48:52Z	incheon-port-analysis	Claude	739882bc	Merge branch 'claude/busy-lovelace-e073jj-ds' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-ds
+2026-10-14T05:50:47Z	incheon-port-analysis	Claude	a631a875	등심선 다듬기(Chaikin 2회 · 보기용) · 더 고운 격자 후보(ETOPO 2022 15″ · GEBCO_2020 · SRTM15+) · 503 재시도 · 맥주 게임 좁은 화면 그림 높이
+2026-10-14T05:51:24Z	incheon-port-analysis	github-actions[bot]	a1e8732e	인천 앞바다 등심선 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json)
+2026-10-14T06:00:06Z	incheon-port-analysis	Claude	e75aa2d4	장면 부품 체계 · 콘텐츠 목록 하나 · 해도 홈(스크롤 주홍 선) · 자라는 노트 · 모든 차트에 갱신일·출처·CSV
+2026-10-14T06:01:44Z	incheon-port-analysis	github-actions[bot]	626cf592	인천 앞바다 등심선 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json)
+2026-10-14T06:08:12Z	incheon-port-analysis	Claude	58525769	글꼴 두 안(?type=serif · Noto Serif KR 700 · lab 빌드에만) · 비교 쌍 7개 · 전체 페이지 = 스크롤 이어 찍기 · 문서 §7(기준별·해도 바탕·장면 부품·글꼴·밤 해도 설계)
+2026-10-14T06:08:21Z	incheon-port-analysis	Claude	59782557	Merge branch 'claude/busy-lovelace-e073jj-ds' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-ds
+2026-10-14T06:10:04Z	incheon-port-analysis	Claude	12e4e1a5	지도 캡션 데이터셋 이름(ETOPO 2022 v1 15s) · 문서 §7.2 를 세 번째 실행 결과(15″ · 393줄)로
+2026-10-14T06:11:07Z	incheon-port-analysis	Claude	273da510	홈 스크롤 시험 — 정해진 200ms 대신 조건 대기(expect.poll)
+2026-10-14T06:19:02Z	incheon-port-analysis	Claude	ccf05725	위임문 — 디자인 확장 상태표 마감(비교 28장 · 남은 일 여섯)
+2026-10-14T06:25:23Z	incheon-port-analysis	Claude	05c2b4ab	등심선 정리(10·20·50m · 3km 미만 섬 등선 버림 · 단순화) · 홈 육지 실루엣(OSM 땅 면·큰 길 · ODbL) 추출 — bathy 워크플로
+2026-10-14T06:26:56Z	incheon-port-analysis	github-actions[bot]	a20256e1	인천 앞바다 등심선 · 육지 실루엣 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json · 땅·길은 OSM ODbL)
+2026-10-14T06:36:12Z	incheon-port-analysis	Claude	e83b33e1	제목 명조 확정(토큰 하나) · 지도에 숨 쉬는 달·흐름선(개념선) · 등심선 정리 393→69줄 · 닫힌 고리 단순화 버그
+2026-10-14T06:37:50Z	incheon-port-analysis	github-actions[bot]	01d18a03	인천 앞바다 등심선 · 육지 실루엣 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json · 땅·길은 OSM ODbL)
+2026-10-14T06:46:16Z	incheon-port-analysis	Claude	a39c65fb	최종본 마무리 — 홈 인천→서울 한 장면(땅·고속도로 실루엣 · 화면 비율 맞춤) · 우리 면 조작 녹화(mp4) · 문서 §8
+2026-10-14T06:47:56Z	incheon-port-analysis	Claude	44835470	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-forecast-2' into claude/busy-lovelace-e073jj-identity-dec
+2026-10-14T06:48:26Z	incheon-port-analysis	Claude	c33bd5b0	Merge branch 'claude/busy-lovelace-e073jj-identity-dec' into claude/busy-lovelace-e073jj-ds
+2026-10-14T06:53:05Z	incheon-port-analysis	Claude	e8ab3751	선박 입출항 원천 구조 확인 워크플로(수동 · 항만·선종 이름과 개수만 · 키 안 찍음)
+2026-10-14T06:53:20Z	incheon-port-analysis	Claude	0c745879	선박 원천 확인 — 이 파일이 바뀐 push 로 한 번 돈다(수동 실행은 main 에 있어야 한다)
+2026-10-14T06:53:40Z	incheon-port-analysis	Claude	6d77c2a1	위임문 — 공개 직전 위임: PR 쌓기·남은 순서·다음 한 걸음
+2026-10-14T06:54:09Z	incheon-port-analysis	Claude	f7317d0b	선박 원천 확인 — XML 로 읽고 항만·선종·입항 척수 · 2020-01 까지 거슬러 본다
+2026-10-14T06:55:33Z	incheon-port-analysis	Claude	4924e6f5	선박 원천 확인 — details 안쪽(인천·부산 한 달) · 2015-01 까지
+2026-10-14T06:56:38Z	incheon-port-analysis	Claude	fe37c0d3	선박 입출항 월 집계 수집(2015-01~ · 전 항만·선종) · 확인 워크플로 걷음 · AI 운영실 집계 스크립트
+2026-10-14T07:12:11Z	incheon-port-analysis	Claude	02d29c92	1차 콘텐츠 — 공급망 따라가기(HS 85 · 7구간) · AI 운영실 1쪽 · 해도 부품 · 출처 대장 원천 4
+2026-10-14T07:14:11Z	incheon-port-analysis	Claude	b6500683	선박 수집 — 달마다 바로 기록 · 진행 즉시 출력 · 요청 20초 제한 · 작업 40분 · 리플레이 지면·계산(lab/ds/vessels · vessel_derive.py)
+2026-10-14T07:16:53Z	incheon-port-analysis	github-actions[bot]	7172537c	선박 입출항 월 집계 2015-01~ — vessel 워크플로(해양수산부 · 월·항만·선종 합계)
+2026-10-14T07:20:29Z	incheon-port-analysis	Claude	b7dc5b91	공개 전환 작업 중 — 해도 전면 · 경로 이동 · 실명 자리(profile.json) · 판매 동선 끄기(미완 · 시험 전)
+2026-10-14T07:24:55Z	incheon-port-analysis	Claude	035e791b	선박 리플레이 숫자 — vessel_replay.json(2015-01~2026-08 · 원천 12,867행) · 시험(원천 대조·막대·재생·반대 지표) · 자동 갱신 없음을 지면에 적음
+2026-10-14T07:25:22Z	incheon-port-analysis	Claude	d8cfb8cf	Merge branch 'claude/busy-lovelace-e073jj-content' into claude/busy-lovelace-e073jj-public
+2026-10-14T07:44:50Z	incheon-port-analysis	Claude	7c5c898b	공개 전환 — 구조 넷(지도·시뮬레이션·노트·소개) 공개 경로 · 소개 실명(profile.json) · 연락처(LinkedIn 앞·메일은 누를 때 조립) · 반대 지표(지도·노트·AI 운영실) · 옛 주소 돌려보내기(/reports/ · /tools/ · /for/* · /go/kmong-*) · 공개 CSV 통합 · 시험 새 경로(148 통과)
+2026-10-14T08:44:09Z	incheon-port-analysis	Claude	71b55f85	출고 검사 — 라벨 겹침 0(배치기 · 지시선 · 모든 면×두 폭 시험) · 그림 속 글자 명암비 4.5:1(글자용 짝 색 · 시험) · 지도 정지 해도 먼저 · 글꼴은 첫 그림 뒤 · 출처 줄 공공누리 · 출고 검사 시험(링크·외부 자원·개인정보·AI 표기·고지·자산) · Lighthouse 3회 중앙값
+2026-10-14T08:44:32Z	incheon-port-analysis	Claude	d6dd86a8	위임문 갱신 — 공개 전환 단계 2(끝난 것·남은 것·다음 한 걸음)
+2026-10-14T08:56:47Z	incheon-port-analysis	Claude	afee7982	채팅 검수 ③ — design-lab 녹화를 공개 주소로 · 면 6(따라가기·선박 더함) · 영상마다 중간 프레임 2장(35%·65%) · 공개 지면 전체 페이지(두 폭) · 소개 여백 정리 · 화면 밖 점은 가장자리 표지(서울 →) · 바닥글 content-visibility 걷음(전체 캡처에서 비어 찍힘)
+2026-10-14T08:57:53Z	incheon-port-analysis	Claude	780544b5	기록 — 정체성 전환 문면을 CLAUDE.md·README·about.md 같은 커밋으로(사고 108): 한 줄 정의 · 실명은 profile.json 한 곳 · AI 표기 「AI 정리 · 실명 검수」 · 수요예측 실험실은 「전망하지 않는다」의 예외(실험) · 옛 셀러 도구 = 메뉴에서 뺌·주소 유지 · STATUS 장치 목록 forecast_teu.py(check_counts 일치)
+2026-10-14T08:58:23Z	incheon-port-analysis	Claude	e6ee9640	CI Lighthouse — 공개 지면 13 · 1회(작업 시간 40분 안 · 3회 중앙값은 출고 검사가 잰다)
+2026-10-14T08:59:42Z	incheon-port-analysis	Claude	9a4de5f6	STATUS 지금 상태(정체성 전환 공개 직전 · 머지 순서) · 작업기록 10-14 밤 경위
+2026-10-14T09:19:06Z	incheon-port-analysis	Claude	0a30dc7a	사고 122(검수 그림 orphan 브랜치에 저장소 사본 커밋 · 정리 커밋으로 처분) · 위임문 마감 갱신(#49 열림 · 남은 것 · 다음 한 걸음)
+2026-10-14T09:28:34Z	incheon-port-analysis	Claude	7b3bca75	CI qa 빨강 고침 — astro check ts(5076)(Studio.astro 의 ?? 와 || 에 괄호) · 출고 검사 시험의 lab 판정을 산출물로(CI 는 빌드에만 SOUNDING_LAB=1)
+2026-10-14T09:38:15Z	incheon-port-analysis	Claude	16ed3c3a	CI qa 빨강 고침(2) — 따라가기 단계 판정을 스크롤마다 직접(화면 한가운데 줄) · IntersectionObserver 콜백이 느린 CI 에서 늦거나 빠져 단계가 안 넘어갔다 · 라벨 시험은 꼬리표 전환(0.5초)을 최대 3초 기다림 · CPU 6배 감속에서 두 폭 9단계 확인
+2026-10-14T10:42:00Z	incheon-port-analysis	Claude	dfb7aa87	공공누리 확인 워크플로 — 「미확인」 7곳의 공식 제공 화면(공공데이터포털 상세 · 해양수산부 게시판)에서 이용허락범위·공공누리 유형을 읽어 온다(세션은 막힌 호스트 · Actions 에서)
+2026-10-14T10:42:17Z	incheon-port-analysis	github-actions[bot]	a5d3bfb6	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-14T10:44:42Z	incheon-port-analysis	Claude	5e79278f	LinkedIn 주소(채팅이 선장님 계정에서 확인) — 소개·홈 연락처 버튼 복구(LinkedIn 앞 · 메일 뒤)
+2026-10-14T10:44:43Z	incheon-port-analysis	Claude	904ccaaf	Merge branch 'claude/busy-lovelace-e073jj-public' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-public
+2026-10-14T10:45:02Z	incheon-port-analysis	Claude	21dd058c	kogl_check — User-Agent 의 긴 줄표가 HTTP 헤더(latin-1)에 안 실려 첫 실행이 전부 실패 · ASCII 로 · 자체 시험에 헤더 검사
+2026-10-14T10:46:12Z	incheon-port-analysis	github-actions[bot]	0e758c51	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-14T11:00:00Z	incheon-port-analysis	Claude	ae4959e0	kogl_check — 데이터 제목 기록 · 검색 후보 중 제목 낱말이 맞는 것만 · 시간 초과 재시도 · 게시판 링크 진단
+2026-10-14T11:00:41Z	incheon-port-analysis	github-actions[bot]	8f2c5d8e	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-14T11:01:15Z	incheon-port-analysis	Claude	7493d916	kogl_check — 공컨테이너 원천 후보 둘(해양수산부 검색 · 15157693)을 다 읽고 화면의 API 이름을 기록(검색 첫 결과 「합성데이터」 오인 방지)
+2026-10-14T11:01:55Z	incheon-port-analysis	github-actions[bot]	d3357753	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-14T11:06:10Z	incheon-port-analysis	Claude	aaf2ed0e	출처 대장 — 「공공누리 미확인」 7곳을 공식 화면으로 확인(kogl-check): 관세청 셋·국토부 물류창고·해양수산부 선박 = 이용허락범위 「제한 없음」 · 공공누리 마크 없음 → 「유형 표시 없음」 · 공컨테이너(서비스 동일성 [미확인])·인천청 게시판(마크 없음) = 「미확인」 유지 · 2·3·4유형 0 · design-lab 캡처 갱신
+2026-10-14T11:20:52Z	incheon-port-analysis	Claude	7bc0ea97	기록 — 채팅 검수 #49 ② 닫기 경위(작업기록) · STATUS 남은 손 · 위임문 갱신 4
+2026-10-14T12:35:05Z	incheon-port-analysis	Claude	62fb8132	채팅 검수 — 수요예측 실험실 해도화(상자 0 · 첫 화면 = 실제 선 + 예측 점선 3개월 · 신뢰 꼬리 · 원장 CSV) · 선박 리플레이 인천 주홍 맨 앞·부산 회색 대비선·1440 첫 화면 안 · 갱신일 줄바꿈 고침(inline-flex) · 보고서 차트 상자·눈금 잘림·표 숫자 쪼개짐 · 눈 검사 시험(주 계열 가시 · 잘린 글자 · 상자) · 숫자 검사 범위를 바닥글 앞까지
+2026-10-14T12:44:16Z	incheon-port-analysis	Claude	0826b0e9	기록 — 채팅 검수(design-lab #13 눈 검사) 닫기 경위(작업기록) · 위임문 갱신 5
+2026-10-14T14:10:55Z	incheon-port-analysis	Claude	fb96d475	선장님 판정(10/14 「동적·목적」) A·B·C 1차 — 홈 첫 화면 = 살아 있는 인천 물류 지도(기울인 원근 캔버스 · 교역국 항로·항공 아크 → 인천항·인천공항 → 수도권 창고 · 점 빈도 = 관세청 항구·공항별 월 수출입액 · 숫자가 돈다 · 끌면 돌고 누르면 관문 숫자 · 정지 해도 먼저 · 좁은 화면은 만진 뒤) · 첫 문장 = 한국 수입의 46.4%가 인천으로 · 같이 푸는 질문 일곱 · 모든 지면 끝 연락 꼬리 · 소개 이력서급(학업·자격·기고·만든 것) · 맥주 게임 직접 해 보기(공급망 띠 · 빠른 주문 · 내 점수 vs 논문 습관 · 공유 카드) · 공급망 따라가기 = 스크롤 지도 여행(카메라가 상자를 따라 난다) · 파생: flows_derive.py · world_land.py(Natural Earth 1:50m · world-atlas 2.0.2 고정)
+2026-10-14T14:32:14Z	incheon-port-analysis	Claude	9fcf0727	A·B·C 다듬기 — 따라가기 이름표 가장자리 붙잡기 · 맥주 게임 「직접 해 보기」 단추를 막대 아래로(390 첫 화면 막대) · 느린 기기 한 걸음 상한 0.25초 · 홈 시험(달 넘김 결정적) · 출처 대장 Natural Earth 행 · 녹화기(홈 둘러보기·맥주 게임 한 판·지도 여행 · GIF) · 기록(STATUS · 작업기록 · 위임문)
+2026-10-14T14:39:04Z	incheon-port-analysis	Claude	cf992c8c	Cloudflare 분석 비콘 — 채팅이 준 코드로 site.ts CF_BEACON 한 줄 채움(#49 ② 채팅 몫) · 출고 검사 ② = 비콘 하나만 허용(지면마다 많아야 한 번 · 모양 고정 · 그 밖 바깥 자원 0 — 일부러 넣은 외부 스크립트로 실패 확인) · 외부 요청 시험 둘(ds · share)도 비콘만 빼고 센다
+2026-10-14T14:39:09Z	incheon-port-analysis	Claude	60a30cf4	Merge branch 'claude/busy-lovelace-e073jj-public' into claude/busy-lovelace-e073jj-alive
+2026-10-14T14:45:11Z	incheon-port-analysis	Claude	cf168bf0	홈 지도 — 지난 열두 달만 돈다(마지막 달 → 열한 달 전 · 오래된 달로 건너뛰지 않게) · 녹화기 GIF 구간·8fps · Cloudflare 비콘은 세지 않음 · design-lab 다시 돌림
+2026-10-14T14:48:06Z	incheon-port-analysis	Claude	b31d1594	기록 — #50(살아 있는 사이트) 열림 · Cloudflare 비콘 채움 · STATUS · 위임문 갱신 2
+2026-10-14T14:51:45Z	incheon-port-analysis	Claude	b6be6581	선장님 최종 위임 정본을 위임문 맨 위 「현재 정본」으로(진행판 포함) · 커넥터스 기고 주소·제목(profile.json writing[0] · 소개·홈 링크)
+2026-10-14T14:56:33Z	incheon-port-analysis	Claude	a8ad8f92	판정 v3(데이터 가공 층) — rasterio·osmium·duckdb·scipy·numpy·pillow 고정판(14일 규칙 · pip-audit 0 · 실행 증명 5/5) · OSRM/Valhalla 대신 자체 그래프 탐색(이유 기록) · 출처 대장 선커밋 7(PortWatch·세계은행 밀도·Sentinel-2·인천공항 2·관세환율·KCCI) · 실무 도구 판정 기준 선커밋(실무 질문 9 · 남김 7 · 보류 1 · 뺌 1 · 완료 기준 9 · 원천별 미리 정한 판정)
+2026-10-14T15:00:13Z	incheon-port-analysis	Claude	aaf229ad	data-v3 수집 워크플로 — PortWatch(서비스 주소 검색 · 인천·부산·평택 일별 · 초크포인트 · 인천 품질 판정) · 세계은행 선박 밀도(카탈로그 목록에서 zip · 서해 창만 rasterio · 0.025° 로그 눈금) · OSM 수도권 등시선(osmium · 자유 흐름 속도 · scipy 다익스트라 · 0.01° 도착 분) · 공공데이터포털(새 API 주소·요청 변수 찾기 · 시도별 품목별 인천 연도 이력) · 약관 원문 대조 · 키 원문 산출물 검사 · 예약 갱신
+2026-10-14T15:03:23Z	incheon-port-analysis	Claude	e2f20a6d	data-v3 고침 — PortWatch 검색 결과 해석(빈 properties) · 보조 후보 주소 · 밀도 zip 보조 후보 · 큰 파일은 디스크로 바로(curl) · 일 실패가 초록으로 보이지 않게(pipefail) · 트리맵 레이스 파생(race_derive.py · 자체 시험 2/2)
+2026-10-14T15:04:57Z	incheon-port-analysis	Claude	0f998cc2	등시선 — 수도권 18개 도시 도착 분을 출발지마다 함께(표로 낸다)
+2026-10-14T15:32:40Z	incheon-port-analysis	Claude	32f967cb	data-v3 — 결과를 저장소 기준 tar 로 넘김(첫 실행은 산출물 경로 기준이 data/ 라 커밋이 비었다) · 위성 묘박지 일(Sentinel-2 L2A · 52SBG · 달마다 가장 맑은 장면 · 먼바다 상자 배 어림 · 구름 3% 넘으면 신뢰 낮음) · 트리맵 파생을 apis 일 뒤에 · media README 에 Copernicus 표기
+2026-10-14T15:36:08Z	incheon-port-analysis	Claude	c855ab82	선커밋: 인천항 일일 맥박 「평소」 정의 — 데이터 받기 전
+2026-10-14T16:13:20Z	incheon-port-analysis	github-actions[bot]	972d3904	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-14T16:26:50Z	incheon-port-analysis	Claude	4f0bf609	data-v3 2회차 손질 — PortWatch 항만별·2024년 이후로 물음(첫 실행은 6000행에서 끊겨 최근이 비었다) · 맥박 파생(평소 = 선커밋 §4) · 등시선 출발지 규칙(정류장·충전소·부천 빼기)·속도를 선커밋 §3 에 맞춤 · 공공데이터포털: 빈 해 재시도·덮어쓰기 금지·탐색은 --probe 때만·관세환율 주간 · HS 2단위 짧은 이름 · 품목 실적 11해와 API 탐색(이 세션에서 받음)
+2026-10-14T16:33:47Z	incheon-port-analysis	github-actions[bot]	6c30ec2f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-14T16:39:02Z	incheon-port-analysis	Claude	ce4b2744	실무 도구 1차 지면 넷 + 수입원가 계산기 — 메뉴 「도구」 · 도구 꼴(ToolShell: 질문 → 3초 답 → 조작 → 원문·CSV·갱신일 → 자문 아님)
+2026-10-14T17:16:33Z	incheon-port-analysis	Claude	a87d4fd0	도구 시험·성능·접근성 — tools-v3 시험 26(질문·3초 답 첫 화면·조작·CSV·자문 아님·외부 요청 0·숫자=데이터) · 모바일 성능 97~100
+2026-10-14T17:21:27Z	incheon-port-analysis	Claude	53bf6f34	선커밋: 초크포인트 충격 — 나라 → 길목 경유 표 · 단순 비례 가정 · 인천×나라 API 부재로 전국 기준(계산 전)
+2026-10-14T17:25:37Z	incheon-port-analysis	Claude	0b5f87df	초크포인트 충격(2차) — 길목 통항(PortWatch 주 평균) × 그 길을 지나는 나라와의 교역(관세청 국가별 · 전국 12달) · 단순 비례 가정 조작 · 인천 관문 몫 병기
+2026-10-14T17:30:21Z	incheon-port-analysis	Claude	cf23ce77	기록 — 위임문 진행판(도구 여섯 · data-v3 · 선장님 손 · design-lab #15 원인) · STATUS 지금 참인 것 · 작업기록 · 사고 123~125 · 녹화에 도구 여섯·전체 캡처 90초 재시도 · forecast_teu 콘솔 전문 · 세션 지시문 기준선(ui-ux-pro-max · CLAUDE.md 정체성 전환 문면 — 둘 다 머지된 커밋)
+2026-10-14T17:41:34Z	incheon-port-analysis	github-actions[bot]	1dfddb2f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-14T17:51:42Z	incheon-port-analysis	Claude	e4466abc	PortWatch 수집 — 쪽마다 재시도 · 덜 오면 덮어쓰지 않음(data-v3 #8 이 부산 0행으로 덮었다 · 사고 126) · 온전한 파일(6c30ec2)로 되돌리고 맥박 다시 파생 · 초크포인트 2023 기준 반영(#8) · design-lab 40분
+2026-10-14T18:01:03Z	incheon-port-analysis	github-actions[bot]	057e0314	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-14T18:01:52Z	incheon-port-analysis	Claude	2c1b2207	그래프 눈금을 SVG 밖 HTML 로(390 에서 찌그러졌다 · 수입원가·초크포인트) · 초크포인트 나라 이름 칸 넓힘
+2026-10-14T18:23:17Z	incheon-port-analysis	Claude	a93d483a	기록 — #51 열림(진행판 · STATUS) · design-lab #16 run 38610277615
+2026-10-14T18:25:06Z	incheon-port-analysis	Claude	595501e2	타입 검사 오류 — 관문 판 열기 인수(hidden 은 boolean | "until-found") · #50 QA 112 빨강
+2026-10-14T18:25:11Z	incheon-port-analysis	Claude	d9355f80	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-14T18:28:52Z	incheon-port-analysis	Claude	0b7aa8c0	타입 검사 — 등시선 필드 선언이 주석에 먹혔다(grid·W·H·dpr) · 트리맵 칸 = HTMLButtonElement · #50 수정(595501e) 병합
+2026-10-14T18:38:11Z	incheon-port-analysis	Claude	6745ec2d	홈 지도 시험 — 장면 속도에 기대는 기다림만 고침(요소 캡처 안정 대기 → 영역 캡처 · 달 바뀜 20초 · 비행 25초) · QA 115: CI 소프트웨어 렌더+병렬에서 장면이 몇 초에 하나
+2026-10-14T18:38:24Z	incheon-port-analysis	Claude	5474ab40	Merge #50(홈 지도 시험 고침) into 실무 도구
+2026-10-14T18:42:12Z	incheon-port-analysis	Claude	3e2b7137	홈 지도 시험 — 비행도 지도 시계를 앞당겨 판정(QA 116: CI 장면 간격 2초+ 로 25초 대기도 부족)
+2026-10-14T18:42:17Z	incheon-port-analysis	Claude	878865da	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-14T18:45:49Z	incheon-port-analysis	Claude	8890a29d	채팅 검수(#51 판정 캡처) — 트리맵: 재생이 최신 온전한 해(2025)에서 멈춘다 · 묘박지: 큰 숫자 = 최신의 맑은 날 고정(넘겨 보기·구름 많은 날은 사진과 작은 줄만) · 시험 2
+2026-10-14T18:48:20Z	incheon-port-analysis	Claude	98e20a20	기록 — 채팅 검수(#51 판정 캡처 둘) 반영 · 다음 한 걸음 = #50·#51 QA 초록 확인
+2026-10-14T18:54:10Z	incheon-port-analysis	Claude	b63ff67b	홈 지도 시험 — 화면 캡처 대신 캔버스 픽셀 직접 읽기 + 지도 시계 손으로 한 걸음(QA 118: CI 합성기가 20초 넘게 장면을 못 내 영역 캡처도 시간 초과) · 4병렬 반복 8/8
+2026-10-14T18:54:15Z	incheon-port-analysis	Claude	aa9450d1	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-14T19:06:33Z	incheon-port-analysis	Claude	57959084	라벨 겹침 시험(따라가기) — 꼬리표 전환 대기 3초 → 15초(QA 122 · CI 장면 간격 2초+) · 판정은 그대로
+2026-10-14T19:06:38Z	incheon-port-analysis	Claude	0bf61c30	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-14T19:20:14Z	incheon-port-analysis	Claude	71701ec1	기록 — #50·#51 QA 초록 · 머지 가능
+2026-10-15T02:29:15Z	incheon-port-analysis	Claude	293157fc	선커밋: 출처 대장 — KCCI(공공데이터포털 15131881 · 제한 없음) · 인천공항 항공사별 노선별 운송실적(15062056 · 제한 없음) · 인천공항 API 두 개는 대체(데이터 반영 전) · 위임문 다음 한 걸음
+2026-10-15T02:35:00Z	incheon-port-analysis	Claude	efd9c145	하늘 아크 = 인천공항 실측 항공화물(15062056 · 나라별 도착·출발 톤 · 직화물+환적+우편 · 2026년 6월까지) — 관세청 전국 비중 대체 제거(바다는 그대로) · KCCI 수집기(KOBC 누리집 · Actions · 탐색 먼저) · data-v3 에 kcci·iiac 일 · 수동 실행 「only」
+2026-10-15T02:35:17Z	incheon-port-analysis	Claude	a10b7a23	위임문 현재 정본 덧붙임 — 10/15 선장님 전권 위임(①#52 ②배포 실물 검사 ③입찰 레이더·기업 카드 ④B6·B7·B10 ⑤시연 영상 3) · 끊기면 10/19 04:00 뒤
+2026-10-15T02:42:23Z	incheon-port-analysis	github-actions[bot]	8efdd621	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T02:43:15Z	incheon-port-analysis	Claude	12148f9f	KCCI 수집 — 엑셀 내려받기(excel/download.do)에 sDay=2022-11-07 · eDay=오늘 · xls 머리 줄을 탐색에 남김(첫 실행은 sDay 를 놓쳐 기본 4주만)
+2026-10-15T02:43:51Z	incheon-port-analysis	Claude	8b62b880	선커밋: 전권 위임 단계별 성공·폐기 기준(①#52 ②배포 실물 ③입찰 레이더·기업 카드 ④B6·B7·B10 ⑤시연 영상)
+2026-10-15T03:04:54Z	incheon-port-analysis	Claude	a97b4ba5	수입원가 파생에 KCCI 운임 파도 칸(마지막 반영 주 · 발표 예정 주와의 차이 · 항로 목록) — KCCI 8주 미만이면 비움
+2026-10-15T03:12:31Z	incheon-port-analysis	github-actions[bot]	eaa690c6	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T03:13:20Z	incheon-port-analysis	Claude	75f2b571	KCCI 수집 — 엑셀 표는 DATE 칸으로 날짜를 읽는다(첫 칸 「번호」에서 찾다 196주 · 항로 13 을 놓쳤다) · 자체 시험
+2026-10-15T03:15:36Z	incheon-port-analysis	Claude	98989763	수입원가 계산기에 「운임 파도」(KCCI · 한국해양진흥공사) — 항로 고르기 · 52주 변동 · 마지막 반영 주 그대로 · 운임 칸 제안 = 지수 변동률만 · 「지수는 달러 운임이 아님」 · 시험
+2026-10-15T03:56:49Z	incheon-port-analysis	Claude	765da4d3	data-v3 커밋 일 — 세션 커밋과 파생 파일이 겹치면 봇 쪽으로(-X theirs · #12 커밋 실패)
+2026-10-15T04:33:32Z	incheon-port-analysis	github-actions[bot]	f8f626ca	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T04:38:57Z	incheon-port-analysis	Claude	d733fa04	기록 — #52 열림 · 다음 = 전권 위임 순서
+2026-10-15T04:40:35Z	incheon-port-analysis	Claude	0a9a9c02	선커밋: 입찰 레이더 고르는 규칙(창 21일 · 넣는 말·빼는 말 · 개인정보 칸 받지 않음 · 목록은 검수 안 함 표기) · OpenDART 카드는 키 없어 미달
+2026-10-15T04:59:03Z	incheon-port-analysis	Claude	11b68d67	③ 공공입찰 레이더 — 나라장터 물류·무역 용역 스냅샷 도구 · 선커밋 규칙 · 출처 대장 pps-bid · data-v3 radar 일
+2026-10-15T05:00:41Z	incheon-port-analysis	Claude	26b40171	입찰 레이더 — 390 묶음 이름 줄바꿈 없앰
+2026-10-15T05:02:45Z	incheon-port-analysis	Claude	afc054bc	④ B6·B7·B10 상세 기준 선커밋(작업 전)
+2026-10-15T05:15:33Z	incheon-port-analysis	Claude	e66807f2	④ B6·B7·B10 — 도구 공유 카드 일곱 · 도구 퍼가기 · 콘텐츠 큐(초안만 · 게시 0)
+2026-10-15T05:17:16Z	incheon-port-analysis	Claude	85466fe1	⑤ 도구 시연 영상 상세 기준 선커밋(작업 전)
+2026-10-15T05:30:32Z	incheon-port-analysis	Claude	82c573c2	⑤ 도구 시연 영상 — 녹화(고해상도 스크린샷 · 조작 시각 표지) · Remotion 합성(4.0.530 고정) · reels 워크플로(Actions 렌더 · 산출물)
+2026-10-15T05:39:34Z	incheon-port-analysis	github-actions[bot]	cb03e792	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T05:43:59Z	incheon-port-analysis	Claude	f525e841	⑤ 수입원가 녹화 — 3초 답 애니메이션이 이번 주로 돌아온 뒤 자막 표지(자막 숫자 = 화면 숫자 · 검수에서 4초 = 2025-02 주였다)
+2026-10-15T05:48:21Z	incheon-port-analysis	Claude	c0801a02	⑤ 녹화 엮기 — fps 필터 대신 출력 -r 30(Remotion 동봉 ffmpeg 에 fps 필터가 없어 Actions 렌더 실패 · 로컬 재현 후 고침)
+2026-10-15T05:56:05Z	incheon-port-analysis	github-actions[bot]	4789c763	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T05:59:40Z	incheon-port-analysis	Claude	df378370	⑤ 콘텐츠 큐 — 시연 영상 목록(reels 실행 38688785985 · 여섯 편) · 기록
+2026-10-15T06:01:13Z	incheon-port-analysis	Claude	f8e97930	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:01:47Z	incheon-port-analysis	Claude	3f0b22cf	사고 127 — 위성 묘박지 수집이 덜 온 달로 덮어씀(2026-01 프레임 사라짐) → 되돌림 · 못 받은 달은 지난 프레임을 지킨다(carry · selftest 3)
+2026-10-15T06:03:33Z	incheon-port-analysis	Claude	67292679	사고 127 교훈 — v3 수집의 쓰기 14곳을 셌다: 등시선(출발지 수) · 선박 밀도(배 있는 칸 절반)에 「지난 것보다 나쁘면 안 쓴다」
+2026-10-15T06:03:42Z	incheon-port-analysis	Claude	e15e62a7	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:04:54Z	incheon-port-analysis	Claude	b0dde097	STATUS — 전권 위임 ①③④⑤ 끝 · PR 쌓기 #52~#55 · 남은 것 ② 배포 실물 검사
+2026-10-15T06:08:08Z	incheon-port-analysis	Claude	8be5cc60	PortWatch — 한 항만 질의가 실패해도 나머지는 새 자료로 · 못 받은 항만만 지난 자료(carried) · 맥박 지면에 「○까지」
+2026-10-15T06:08:08Z	incheon-port-analysis	Claude	2e48c497	PortWatch — 한 항만 질의가 실패해도 나머지는 새 자료로 · 못 받은 항만만 지난 자료(carried) · 맥박 지면에 「○까지」
+2026-10-15T06:08:53Z	incheon-port-analysis	Claude	75ceb1d1	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:08:54Z	incheon-port-analysis	Claude	757ae165	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:09:37Z	incheon-port-analysis	Claude	ce4df29c	작업기록 — PortWatch 평택 400 고침 경위
+2026-10-15T06:14:56Z	incheon-port-analysis	Claude	0d9b7223	인천공항 파일 — 데이터 상세 화면이 안 열리면 지난 파일 번호로 바로 받는다 · 원천에 닿지 못하면 경고만(반기 자료 · 지난 파일 유지)
+2026-10-15T06:15:01Z	incheon-port-analysis	Claude	6057b483	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:15:02Z	incheon-port-analysis	Claude	a6b08a76	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:15:03Z	incheon-port-analysis	Claude	dbe998ec	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:23:29Z	incheon-port-analysis	Claude	2a46ef55	콘텐츠 큐 — 기준일이 아니라 사실 묶음의 지문으로 다시 쓸지 정한다(같은 날 입찰 레이더 스냅샷이 바뀌어 낡은 숫자 초안이 남음 · QA content-queue.spec 빨강)
+2026-10-15T06:23:39Z	incheon-port-analysis	Claude	034df0ae	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:26:22Z	incheon-port-analysis	Claude	37f8bb44	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:26:26Z	incheon-port-analysis	Claude	677c5e12	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:26:31Z	incheon-port-analysis	Claude	5379c6b9	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:37:19Z	incheon-port-analysis	Claude	abc89c55	따라가기 라벨 시험 — 단계 고르기·지도 한 걸음을 시험이 직접 부른다(QA 142·147: 스크롤 뒤 단계 번호 5초 초과 · 꼬리표 자리 안 잡힘)
+2026-10-15T06:37:25Z	incheon-port-analysis	Claude	732ac8f5	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:37:30Z	incheon-port-analysis	Claude	2574065d	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:37:35Z	incheon-port-analysis	Claude	bc85ed4c	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:38:46Z	incheon-port-analysis	Claude	a494d9ab	따라가기 단계 시험(ds.spec) — 같은 스크롤 위치에서 단계 고르기를 직접 부른다(QA 149 · labels.spec 과 같은 rAF 대기)
+2026-10-15T06:38:51Z	incheon-port-analysis	Claude	2e1426b5	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:38:55Z	incheon-port-analysis	Claude	c143ad48	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:38:59Z	incheon-port-analysis	Claude	814d8c3d	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:44:05Z	incheon-port-analysis	github-actions[bot]	4f420f99	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T06:44:14Z	incheon-port-analysis	github-actions[bot]	d3adad43	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T06:49:22Z	incheon-port-analysis	github-actions[bot]	fdd5b35c	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T06:52:46Z	incheon-port-analysis	Claude	a0064abb	따라가기 라벨 시험 — 동작 줄이기로 연다(QA 155: 1440 지도 루프가 CI 주 스레드를 막아 확인 자체가 안 돌아옴) · 보이는 꼬리표 합계 > 5
+2026-10-15T06:52:53Z	incheon-port-analysis	Claude	5a1d085d	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:53:25Z	incheon-port-analysis	Claude	c5c3b168	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:53:52Z	incheon-port-analysis	Claude	0760fd24	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T06:58:23Z	incheon-port-analysis	Claude	c5de040a	PortWatch — 인천까지 못 받은 원천 장애는 경고(지난 파일 유지 · 지면은 ○ 기준으로 날짜를 밝힘) · 거꾸로 간 자료만 빨강
+2026-10-15T06:58:27Z	incheon-port-analysis	Claude	0e146568	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T06:58:32Z	incheon-port-analysis	Claude	e4b0233b	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T06:58:37Z	incheon-port-analysis	Claude	4ae111f8	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T07:24:39Z	incheon-port-analysis	github-actions[bot]	c6f9caca	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T07:25:15Z	incheon-port-analysis	github-actions[bot]	c5987de5	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T07:27:35Z	incheon-port-analysis	Claude	cdaeaafb	⑤ 영상 채팅 검수 — 자막 불투명·0.13초 통째 전환 · 조작 영역 1.6~2배 따라가기 카메라 · 자막은 초점 반대편 · 시험(자막 대비 ≥4.5:1 · 핵심 숫자 글자 높이 ≥40px)
+2026-10-15T07:27:55Z	incheon-port-analysis	Claude	ca82b46f	Merge branch 'claude/busy-lovelace-e073jj-reels' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-reels
+2026-10-15T07:29:53Z	incheon-port-analysis	github-actions[bot]	fb977fc7	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T07:35:57Z	incheon-port-analysis	github-actions[bot]	ae2a8cbd	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T07:48:01Z	incheon-port-analysis	Claude	a0a10fa2	STATUS·작업기록 — #44~#51 base 를 main 으로 · 머지별 공개판 변화 실측 · #51 비공개 미리보기 · OPENDART_KEY 등록됨
+2026-10-15T07:49:34Z	incheon-port-analysis	Claude	d18bfd7f	입찰 레이더 — 원천 시간 초과는 경고 · 지난 파일 유지(빨강은 데이터 결함만)
+2026-10-15T07:49:51Z	incheon-port-analysis	Claude	a7b29d5f	Merge radar → sharecards(입찰 레이더 경고 규칙 · 레이더 스냅샷은 새것)
+2026-10-15T07:50:01Z	incheon-port-analysis	Claude	555d048e	콘텐츠 큐 — 입찰 레이더 새 스냅샷으로 초안 갱신
+2026-10-15T07:50:16Z	incheon-port-analysis	Claude	55249233	Merge sharecards → reels(입찰 레이더 경고 규칙 · 새 스냅샷)
+2026-10-15T07:57:18Z	incheon-port-analysis	Claude	8aa5922b	#55 영상 — 카메라가 넓은 초점 상자 가운데에 서서 숫자를 자르던 것: 첫 핵심 숫자가 창에 온전히 들게 최소 이동 · 수입원가 운임 장면은 52주 변동률을 먼저 · 건너뛸 때 이유 출력 · REELS_DRY
+2026-10-15T08:05:09Z	incheon-port-analysis	github-actions[bot]	af2bf720	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:05:46Z	incheon-port-analysis	github-actions[bot]	8bff2bf4	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:10:24Z	incheon-port-analysis	github-actions[bot]	4903adae	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:16:33Z	incheon-port-analysis	github-actions[bot]	9bd54f38	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:39:27Z	incheon-port-analysis	Claude	642eb60a	#55 영상 — 넓은 초점 상자는 왼쪽 정렬로(가운데 맞춤이 왼쪽 큰 숫자 앞자리를 잘랐다) · 세로로 창 안인데 옆으로 잘린 숫자는 시험 실패
+2026-10-15T08:45:43Z	incheon-port-analysis	github-actions[bot]	53c74fbf	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:46:03Z	incheon-port-analysis	Claude	441cb011	#55 영상 카메라 — 반쯤 걸린 숫자를 남기지 않는다: 같은 창 높이의 숫자는 다 넣거나 다 뺀다(앞 숫자 우선 · 지면 가장자리면 넣기) · 옆 이동 시정수 0.2초 · 멈춘 채 0.5초 넘게 옆으로 잘린 숫자 = 시험 실패(요소마다)
+2026-10-15T08:46:21Z	incheon-port-analysis	github-actions[bot]	fb8b4fcd	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:50:55Z	incheon-port-analysis	github-actions[bot]	b144e12f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T08:56:13Z	incheon-port-analysis	Claude	10d54a6b	홈 히어로 — 낮은 창에서 글·연락 단추와 숫자판이 겹치던 것(채팅 검수 1536×640): 넓은 화면은 글과 무대를 한 칸에 겹쳐 두고 글 아래 숫자판 자리를 남긴다(글이 길면 무대가 늘어난다) · 시험 hero.spec(1280·1440·1536 × 640·720·900 겹침 0)
+2026-10-15T08:56:33Z	incheon-port-analysis	Claude	61488f5f	Merge branch 'claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-15T08:56:37Z	incheon-port-analysis	Claude	9ef87c37	Merge branch 'claude/busy-lovelace-e073jj-tools' into claude/busy-lovelace-e073jj-sources
+2026-10-15T08:56:42Z	incheon-port-analysis	Claude	717dd045	Merge sources → radar(데이터 충돌은 새것 · resolve.py)
+2026-10-15T08:56:47Z	incheon-port-analysis	Claude	a71ff827	Merge radar → sharecards(데이터 충돌은 새것 · resolve.py)
+2026-10-15T08:56:48Z	incheon-port-analysis	Claude	7b13a904	콘텐츠 큐 — 합친 데이터로 초안 갱신
+2026-10-15T08:56:54Z	incheon-port-analysis	Claude	831e166b	Merge sharecards → reels(데이터 충돌은 새것 · resolve.py)
+2026-10-15T08:57:22Z	incheon-port-analysis	Claude	3566e184	콘텐츠 큐 — 합치기에서 충돌 표시가 남은 입찰 레이더 초안을 같은 데이터(17:10 스냅샷)의 sharecards 판으로
+2026-10-15T09:01:04Z	incheon-port-analysis	Claude	5c14d246	기록 — 사고 128(합치기 묶음이 충돌 표시 남은 초안을 커밋) · 작업기록(최종판 미리보기 · 히어로 겹침 · 스택 정리) · STATUS
+2026-10-15T09:07:50Z	incheon-port-analysis	Claude	357a99c0	인계 — 위임문 맨 위 「★ 현재 정본 — 10/15 인계」(열린 PR 13 · 머지 순서 · #49 공개 · 최종 미리보기·철거 조건 · 기업 카드 상태 · OPENDART_KEY 등록됨 · 머지 후 할 일 성공/폐기 기준 · 게시 순서표 · 선장님 손 · 재개 단락)
+2026-10-15T09:08:42Z	incheon-port-analysis	Claude	56e3ef53	hero 시험 — CI 에서 홈 지도 움직임이 주 스레드를 막아 90초 초과(QA 185 · #52) → 동작 줄이기 + 240초(배치 판정은 같다)
+2026-10-15T09:08:46Z	incheon-port-analysis	Claude	09126160	Merge branch 'claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-15T09:08:51Z	incheon-port-analysis	Claude	ed619617	Merge branch 'claude/busy-lovelace-e073jj-tools' into claude/busy-lovelace-e073jj-sources
+2026-10-15T09:08:55Z	incheon-port-analysis	Claude	6a79b771	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T09:09:00Z	incheon-port-analysis	Claude	90fdb7cb	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T09:09:05Z	incheon-port-analysis	Claude	8215e98a	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T09:10:09Z	incheon-port-analysis	Claude	34326d1d	인계 갱신 — 기업 카드 미달(3,206곳 중 인천·물류 1곳 < 5 · 싣지 않음 · PR 없음) · hero 시험 CI 고침 커밋 · 선장님 손 = 머지 13개
+2026-10-15T09:17:24Z	incheon-port-analysis	Claude	ad9c0aa4	따라가기 시험 — #52 에서 고친 CI 대응(단계 고르기 손잡이 __followPick · 동작 줄이기 · 보이는 꼬리표 > 5)을 #50 으로 옮김(QA 192 빨강 = 같은 원인 · 판정 그대로)
+2026-10-15T09:17:28Z	incheon-port-analysis	Claude	72a056b8	Merge branch 'claude/busy-lovelace-e073jj-alive' into claude/busy-lovelace-e073jj-tools
+2026-10-15T09:17:33Z	incheon-port-analysis	Claude	16461f2f	Merge branch 'claude/busy-lovelace-e073jj-tools' into claude/busy-lovelace-e073jj-sources
+2026-10-15T09:17:37Z	incheon-port-analysis	Claude	b7ec66d7	Merge branch 'claude/busy-lovelace-e073jj-sources' into claude/busy-lovelace-e073jj-radar
+2026-10-15T09:17:42Z	incheon-port-analysis	Claude	daf28b21	Merge branch 'claude/busy-lovelace-e073jj-radar' into claude/busy-lovelace-e073jj-sharecards
+2026-10-15T09:17:46Z	incheon-port-analysis	Claude	0faf814e	Merge branch 'claude/busy-lovelace-e073jj-sharecards' into claude/busy-lovelace-e073jj-reels
+2026-10-15T09:18:05Z	incheon-port-analysis	Claude	57efe1e1	인계 — 채팅 최종 검수 셋(원가/납부 합계 · 레이더 제목 줄바꿈 · 빼는 말 선거물품)을 다음 한 걸음 1-1 로 · 기업 카드 후보안(외감 범위)은 판정만
+2026-10-15T09:24:23Z	incheon-port-analysis	Claude	4b86fdd5	채팅 최종 검수 셋 — ① 수입원가: 「합계(원가)」 → 「납부 합계(관세·부가세 포함)」 + 「원가(부가세 제외)」 · 큰 숫자·카드·초안·영상 자막의 원가 = 부가세 제외(사업자 매입세액 공제) · 한계 칸 한 줄 ② 도구 제목 가운뎃점이 줄머리에 오지 않게(낱말 잇개 · 시험 5폭×7도구) ③ 입찰 레이더 빼는 말 「선거물품」(바꿈 셋째 · 35 → 29건)
+2026-10-15T09:25:05Z	incheon-port-analysis	Claude	2df64b37	인계 — 머지 순서에 #57(채팅 최종 검수 셋) · 선장님 손 머지 14개 · 수입원가 영상은 #57 새 렌더로만
+2026-10-15T09:25:09Z	incheon-port-analysis	Claude	e2c68133	Merge branch 'claude/busy-lovelace-e073jj-reels' into claude/busy-lovelace-e073jj-polish
+2026-10-15T09:38:04Z	incheon-port-analysis	Claude	7c176d56	인계 — 다음 한 걸음 0 끝: #50~#55 · #57 QA 전부 초록
+2026-10-15T09:38:09Z	incheon-port-analysis	Claude	48218eed	Merge branch 'claude/busy-lovelace-e073jj-reels' into claude/busy-lovelace-e073jj-polish
+2026-10-15T09:41:43Z	incheon-port-analysis	Claude	3c2e935d	선커밋 — 공개 전 개편(10/15 선장님 판정): P0 자동 재생·수도권 첫 화면·물류 흐름 · P1 ⑤②①③④ · P2 범위·목적 전환 — 성공/폐기 기준(작업 전)
+2026-10-15T09:42:04Z	incheon-port-analysis	Claude	aad6b200	인계 — 공개 전 개편(선장님 판정)을 다음 한 걸음 맨 앞에 · #49 이후 머지 보류
+2026-10-15T09:42:08Z	incheon-port-analysis	Claude	d83db439	Merge branch 'claude/busy-lovelace-e073jj-reels' into claude/busy-lovelace-e073jj-polish
+2026-10-15T09:42:12Z	incheon-port-analysis	Claude	3081398e	Merge branch 'claude/busy-lovelace-e073jj-polish' into claude/busy-lovelace-e073jj-revamp
+2026-10-15T09:45:07Z	incheon-port-analysis	Claude	5c5e963d	선커밋 정정 — 등시선 대조: TomTom 취소 → ITS 공공 소통정보(Actions) + 카카오모빌리티 길찾기(키·약관·할당 조건) · 키 없으면 「내비 대조 미실시」
+2026-10-15T09:47:35Z	incheon-port-analysis	Claude	0ce81351	P0 바탕 넓힘 — 홈 실루엣 타일 범위를 평택·당진·이천·안성까지 · 고속도로 번호·이름 보존(수도권 화물 통로용)
+2026-10-15T09:48:07Z	incheon-port-analysis	github-actions[bot]	2762c7aa	인천 앞바다 등심선 · 육지 실루엣 — bathy 워크플로(출처·라이선스 원문은 bathy_incheon.json · 땅·길은 OSM ODbL)
+2026-10-15T09:56:39Z	incheon-port-analysis	jisangj03-dev	c576849a	Merge pull request #43 from jisangj03-dev/claude/busy-lovelace-e073jj-forecast
+2026-10-15T09:57:14Z	incheon-port-analysis	jisangj03-dev	ceed902d	Merge pull request #44 from jisangj03-dev/claude/busy-lovelace-e073jj-forecast-1
+2026-10-15T09:57:45Z	incheon-port-analysis	jisangj03-dev	c069b48a	Merge pull request #46 from jisangj03-dev/claude/busy-lovelace-e073jj-forecast-2
+2026-10-15T09:58:14Z	incheon-port-analysis	jisangj03-dev	8f4658c1	Merge pull request #45 from jisangj03-dev/claude/busy-lovelace-e073jj-identity-dec
+2026-10-15T09:58:46Z	incheon-port-analysis	jisangj03-dev	125b40dd	Merge pull request #47 from jisangj03-dev/claude/busy-lovelace-e073jj-ds
+2026-10-15T09:59:22Z	incheon-port-analysis	jisangj03-dev	b7658ebd	Merge pull request #48 from jisangj03-dev/claude/busy-lovelace-e073jj-content
+2026-10-15T10:05:01Z	incheon-port-analysis	github-actions[bot]	64d8b3b7	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T10:18:04Z	incheon-port-analysis	Claude	4d5b0d2d	P0 자동 재생 — 홈(수도권 첫 화면 · 둘러보기 수도권 안 · 만지면 멈췄다 6초 뒤 다시 · 좁은 화면 첫 장면 배율 1) · 지도(해도 그림 위 달 흐름 → 넓은 화면 maplibre 이어받기) · 따라가기(자동 미리보기) · 선박 리플레이(반복 재생) · 시험 autoplay.spec
+2026-10-15T10:18:05Z	incheon-port-analysis	Claude	e5187e8e	Merge branch 'claude/busy-lovelace-e073jj-revamp' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-revamp
+2026-10-15T10:19:45Z	incheon-port-analysis	Claude	9467550f	마감 인계 — #43~#48 머지 반영 · 새 머지 순서(#49→…→#57→개편) 충돌 0 · P0 끝/남은 것 · 모바일 성능 · KAKAO_REST_KEY 조건 · 선장님 손 · 재개 단락
+2026-10-15T10:20:02Z	incheon-port-analysis	Claude	2a9cb430	STATUS·작업기록 — 10/15 마감 인계(#43~#48 머지 · 개편 P0 자동 재생 · 모바일 성능 · 남은 것)
+2026-10-15T10:20:45Z	incheon-port-analysis	Claude	f5ec09e3	인계 — 개편 초안 PR #58 · dart 보관 초안 #59 번호 기록
+2026-10-15T10:23:11Z	incheon-port-analysis	Claude	1ecbb296	선커밋(호출 전) — ① 내비 대조: 카카오 미래 운행 길찾기 · OD 30쌍 × 2 시간대 · 상한 60 · 경로·OD별 값 저장 0 · 오차 통계만
+2026-10-15T10:26:20Z	incheon-port-analysis	Claude	8bed199a	① 내비 대조 — tools-build/navi_check.py + navi-check 워크플로(KAKAO_REST_KEY 는 이 일에만 · 상한 60 · 25일 안이면 0 · 401/403/429 즉시 멈춤 · 경로·쌍별 시간 저장 0 · 통계만) · 등시선 「한계」 칸 · 출처 대장 · 시험
+2026-10-15T10:27:46Z	incheon-port-analysis	github-actions[bot]	2bd5967e	등시선 내비 대조 — 오차 통계만(navi-check 워크플로 · 경로·OD별 시간 저장 0)
+2026-10-15T10:29:55Z	incheon-port-analysis	Claude	ea8d0429	등시선 내비 대조 결과 반영 — 「한계」 칸 통계 표기 · 인계·STATUS·작업기록(main 배포 실물 확인 포함)
+2026-10-15T10:30:20Z	incheon-port-analysis	Claude	9c98fea6	인계 — 내비 대조 PR #60 번호 기록
+2026-10-15T10:45:17Z	incheon-port-analysis	Claude	21b3e404	P0 수도권 물류 흐름 층 — 관문→목적지 OSM 고속도로 최단 길(corridors_derive.py) · 통로 굵기 = 지나는 몫(추정) · 경기 밀집지 여섯(몫 = 가정 표기) · 거점 다섯 · 고속도로 이름 다섯 · 홈 첫 화면 시점 조정 · 좁은 화면 단추 한 줄 + 시험
+2026-10-15T10:45:29Z	incheon-port-analysis	Claude	16aa1414	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T10:47:38Z	incheon-port-analysis	Claude	c30eb1ae	인계 — P0 끝(#58 초안 해제) · 미리보기 6판 · 다음 = P1 ⑤
+2026-10-15T11:00:11Z	incheon-port-analysis	Claude	be495c4c	P0 고침 — 320px 에서 지도 단추 다섯이 16px 넘침(출고 검사 가로 넘침) · 끌기 멈춤 시험을 「멈춘 기록」으로(CI 부하에 끌기가 6초 넘으면 이미 재개)
+2026-10-15T11:00:11Z	incheon-port-analysis	Claude	57f46ee7	P1 ⑤ 뉴스레터 「차단됨」 — 원인 = 미리보기 틀(샌드박스) 안에서 beehiiv 로 넘어가 beehiiv 가 틀 표시를 거부 · 공개판은 최상위 창 · 구독 링크 새 창(target=_blank · noopener · ↗) · 이동 지면 손 링크 _top · 시험
+2026-10-15T11:00:11Z	incheon-port-analysis	Claude	d23c983c	P0 고침 — 320px 에서 지도 단추 다섯이 16px 넘침(출고 검사 가로 넘침) · 끌기 멈춤 시험을 「멈춘 기록」으로(CI 부하에 끌기가 6초 넘으면 이미 재개)
+2026-10-15T11:00:15Z	incheon-port-analysis	Claude	6966f6c2	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T11:00:19Z	incheon-port-analysis	Claude	32bc6306	Merge branch 'claude/busy-lovelace-e073jj-navi' into claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-15T11:07:20Z	incheon-port-analysis	Claude	7bf56e6a	P1 ② 수입원가 — 내국세 넷(개별소비세·주세·교육세·농특세) · 과세가격 원 미만·세액 10원 미만 버림 · 적용 환율 = 신고일 주 관세환율 표기 · 기본값 0 의 출처 · 표 가운데 정렬(본문 :global) · 시험 · HS 관세율 원천 탐색기(tariff-probe 워크플로)
+2026-10-15T11:08:06Z	incheon-port-analysis	Claude	91f1f89b	콘텐츠 큐 — 수입원가 초안 숫자 갱신(세액 10원 미만 버림 반영 · −592,600원)
+2026-10-15T11:22:28Z	incheon-port-analysis	Claude	fbcffcee	P1 ① 등시선 — 시간대 배율(카카오 내비 대조 중앙값 보정 · reach_slots.json) · 상하차·준비 분 · 화물차 판(고속도로 80km/h · OSM hgv=no 제외 · osm_iso 가 두 판 계산) · ITS 오픈 API 키 신청서 초안 · 시험 [skip ci]
+2026-10-15T11:22:53Z	incheon-port-analysis	Claude	b7cff6d5	인계 — P1 ⑤·②·① 진행 · 선장님 손(ITS 키 · 관세사 표본 3건)
+2026-10-15T11:23:25Z	incheon-port-analysis	Claude	fd3f1451	관세율표 탐색기 — 첫 실행이 포털 지연으로 15분 한도에서 결과 0 → 전체 8분 상한 · 요청마다 25초·재시도 1 · 중간 저장 · 실패해도 결과 커밋
+2026-10-15T11:26:16Z	incheon-port-analysis	github-actions[bot]	722071b4	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T11:26:21Z	incheon-port-analysis	github-actions[bot]	0d64eea9	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:28:37Z	incheon-port-analysis	Claude	d7741e2b	P1 ③ 초크포인트 — 우회 거리·일수(searoute 해상 경로망 · 희망봉 +3,310해리 ≈ +8.6일 · 믈라카 +568해리 · 호르무즈 우회 길 없음) · 운임 충격 실측(홍해 사태 KCCI 북유럽 +612.3% · 지중해 +350.1%) · 품목 HS2 상위 · 경유 규칙 공개 · 항공 포함 표기 강화 · 시험 [skip ci]
+2026-10-15T11:33:03Z	incheon-port-analysis	Claude	232d5edf	QA 224 고침(P0 자동 재생 탓) — 지도: maplibre 가 다 그리기 전 지도 이름표·눈금 숨김(해도 그림과 겹침) · 눈 검사는 동작 줄이기로(선박 리플레이가 첫 달부터 다시 돈다) · 따라가기 자동 미리보기 벽시계(느린 CI 에서 단계가 늦게 넘어감)
+2026-10-15T11:33:08Z	incheon-port-analysis	Claude	47c84e45	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T11:33:13Z	incheon-port-analysis	Claude	2a510110	Merge branch 'claude/busy-lovelace-e073jj-navi' into claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-15T11:33:17Z	incheon-port-analysis	Claude	329c387a	Merge branch 'claude/busy-lovelace-e073jj-p1-newsletter' into claude/busy-lovelace-e073jj-p1-importcost
+2026-10-15T11:33:22Z	incheon-port-analysis	Claude	e4075b0f	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T11:33:26Z	incheon-port-analysis	Claude	e35e4f6d	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T11:34:32Z	incheon-port-analysis	github-actions[bot]	e839f269	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:34:36Z	incheon-port-analysis	github-actions[bot]	2f46ad67	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:35:22Z	incheon-port-analysis	github-actions[bot]	714f3e2d	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:35:59Z	incheon-port-analysis	Claude	5713f29e	P1 ① 등시선 — 화물차 판 시험(cities_truck)
+2026-10-15T11:36:21Z	incheon-port-analysis	Claude	2a49fc37	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T11:37:02Z	incheon-port-analysis	Claude	7c997668	관세율표 받기 1단계 — 15051179 파일을 받아 열 이름·표본·세율 구분 빈도만 적는다(해석기는 열을 본 뒤)
+2026-10-15T11:37:29Z	incheon-port-analysis	Claude	96760b74	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke (시험 덧붙임 충돌 = 둘 다 남김 · 탐색 결과 = 성공한 쪽)
+2026-10-15T11:37:43Z	incheon-port-analysis	github-actions[bot]	3e49627f	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:39:36Z	incheon-port-analysis	Claude	b844e633	인계 — 개편 PR #58·#60~#64 · 머지 순서 · ② HS 원천 확정
+2026-10-15T11:40:35Z	incheon-port-analysis	Claude	0ef2782f	P1 ④ 묘박지 SAR 수집기 — Sentinel-1 RTC(Planetary Computer 익명 서명) · VV 국소 배경 대비 검출 · 날짜별 척수·배 자리 · s1-anchorage 워크플로
+2026-10-15T11:41:11Z	incheon-port-analysis	Claude	3504f4a9	s1-anchorage 워크플로 추가(앞 커밋에서 빠짐)
+2026-10-15T11:41:42Z	incheon-port-analysis	Claude	5084a5cf	관세율표 받기 — 화면에 파일 번호가 없어(스크립트 방식) uddi 로 포털 내려받기 조회를 거친다 · 화면 단서 기록
+2026-10-15T11:43:12Z	incheon-port-analysis	github-actions[bot]	a6bd629a	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:46:39Z	incheon-port-analysis	Claude	a4fbd703	P2 범위·목적 개정안 — 「수도권 물류·무역·유통」(인천 = 관문) · 목적에 「사업」(중소기업·셀러 「문의 틀로 메일」 · mailto 제목·칸 미리 채움 · 양식 서버 0) · 설명·바닥글·홈·소개·방 소개·README·CLAUDE.md·정체성 문서 같은 커밋(사고 108) · 시험
+2026-10-15T11:47:56Z	incheon-port-analysis	github-actions[bot]	353d71bf	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-15T11:48:09Z	incheon-port-analysis	Claude	580705d1	P1 ④ 묘박지 지면 — 크로스페이드(두 장 겹쳐 풀린 뒤 0.6초) · 묘박지 구역 확대(기본 · 전체 보기 단추) · 날짜 슬라이더 · 미리 불러오기 유지
+2026-10-15T11:48:28Z	incheon-port-analysis	Claude	01a76f48	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T11:48:29Z	incheon-port-analysis	Claude	7758ca50	인계 — #65 P2 · ④ 진행 · 머지 순서
+2026-10-15T11:49:21Z	incheon-port-analysis	Claude	d0bc9991	관세율표 2단계 — 지금 유효한 줄만 HS 2단위별 스냅샷(data/derived/tariff/<류>.json) · 구분 코드 목록(tariff_codes.json) · 종량세는 표시만
+2026-10-15T11:51:05Z	incheon-port-analysis	github-actions[bot]	c20a446d	관세율표 원천 탐색 — tariff-probe 워크플로(후보·명세·시험 호출 · 키 0)
+2026-10-15T11:53:41Z	incheon-port-analysis	Claude	60dbad28	P1 ② HS 코드 → 관세율표 자동 채움 — 관세청 품목번호별 관세율표(15051179) 류별 스냅샷을 필요할 때만 받음 · 기본·WTO 중 낮은 쪽 · FTA 협정세율은 원산지증명 체크 때만 · 코드 원문 + 나라 이름 · 출처 대장 · 시험
+2026-10-15T11:53:59Z	incheon-port-analysis	Claude	e213838d	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T11:54:20Z	incheon-port-analysis	Claude	dc767797	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T11:54:25Z	incheon-port-analysis	Claude	8949275d	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-15T11:54:30Z	incheon-port-analysis	Claude	ad57214c	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T11:55:48Z	incheon-port-analysis	Claude	54582a33	P1 ④ 묘박지 — 레이더(S1) 배 원·날짜별 척수 막대·같은 달 사진 연동(자료가 있을 때만 켜짐)
+2026-10-15T12:06:31Z	incheon-port-analysis	Claude	01aa9db2	S1 수집기 — 장면마다 중간 저장(시간 한도에 끊겨도 남음 · 지난 장면 유지) · 달마다 고르게 24장 · GDAL 원격 읽기 설정 · 단계 30분 한도
+2026-10-15T12:08:34Z	incheon-port-analysis	github-actions[bot]	5383b000	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-15T12:08:56Z	incheon-port-analysis	Claude	febc6425	QA 225 고침 — 따라가기 자동 미리보기 표시를 실제 상태(맨 위·켜짐)에서 매 장면 정함(스크롤 이벤트가 늦어도 맞게) · 홈 6초 재개 시험은 CI 타이머 밀림에 25초까지
+2026-10-15T12:09:00Z	incheon-port-analysis	Claude	43396b65	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T12:09:04Z	incheon-port-analysis	Claude	664a28e3	Merge branch 'claude/busy-lovelace-e073jj-navi' into claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-15T12:09:09Z	incheon-port-analysis	Claude	b6cf9158	Merge branch 'claude/busy-lovelace-e073jj-p1-newsletter' into claude/busy-lovelace-e073jj-p1-importcost
+2026-10-15T12:09:13Z	incheon-port-analysis	Claude	3edbef0e	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T12:09:18Z	incheon-port-analysis	Claude	927b8afe	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T12:09:23Z	incheon-port-analysis	Claude	8a27dd8e	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-15T12:09:27Z	incheon-port-analysis	Claude	58185685	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T12:11:24Z	incheon-port-analysis	Claude	bad4c093	S1 수집기 — 기준값 진단(배경 대비 7·10·13dB × 절대 −14·−8·−4dB · 달마다 한 장 · S1_DIAG=1) · 첫 실행 장면당 14~534척은 얼룩 오검출 의심 [skip ci]
+2026-10-15T12:11:47Z	incheon-port-analysis	github-actions[bot]	b3c3cfe8	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-15T12:12:02Z	incheon-port-analysis	Claude	cfd2a072	작업기록·STATUS — 10/15 저녁 개편 진행(P0 끝 · P1 ⑤②①③ · P2 · ④ 진단 중)
+2026-10-15T12:18:41Z	incheon-port-analysis	github-actions[bot]	48d27102	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-15T12:19:18Z	incheon-port-analysis	Claude	7923110a	S1 기준값 확정(진단 근거) — 배경 대비 10dB · 절대 −4dB · 한 궤도만(시각이 다르면 척수가 뛴다) · 기준이 바뀌면 지난 장면 다시 셈
+2026-10-15T12:19:53Z	incheon-port-analysis	Claude	c47489b8	묘박지 「한계」 — 레이더 한 궤도 · 절대 밝기 기준 표기
+2026-10-15T12:20:33Z	incheon-port-analysis	Claude	e3c7ef86	묘박지 시험 — 확대·크로스페이드·슬라이더·레이더 배 원
+2026-10-15T12:33:23Z	incheon-port-analysis	github-actions[bot]	17b80719	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-15T12:36:19Z	incheon-port-analysis	Claude	34632a54	④ 정박지: 시험 데이터 목록에 s1_anchorage 를 넣는다(있을 때만)
+2026-10-15T12:36:59Z	incheon-port-analysis	Claude	5bfd10f8	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T12:44:05Z	incheon-port-analysis	Claude	aa0c97a0	인계 정본 — ④ #66 열림 · 개편 전부 PR · 미리보기 7판
+2026-10-15T12:47:39Z	incheon-port-analysis	Claude	b4e6909b	QA 247 고침 — 홈 숫자판 범례 폭 상한(밀도 문구가 붙으면 단추 줄 앞까지 늘어나 CI 글꼴에서 겹쳤다)
+2026-10-15T12:48:45Z	incheon-port-analysis	Claude	4bf9b32c	QA 251 고침 — 등시선 자료형에 화물차 판(cities_truck · b64_truck) 필드(astro check 오류 1)
+2026-10-15T12:51:52Z	incheon-port-analysis	Claude	24361f43	QA 249 고침 — 따라가기 자동 미리보기 단계 시계를 그리기(rAF)와 떼어 0.25초마다 센다(CI 에서 장면이 굶어 30초 넘게 안 넘어감)
+2026-10-15T12:51:56Z	incheon-port-analysis	Claude	8a7465d7	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T12:52:13Z	incheon-port-analysis	Claude	aab00982	Merge branch 'claude/busy-lovelace-e073jj-navi' into claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-15T12:52:18Z	incheon-port-analysis	Claude	a3995b84	Merge branch 'claude/busy-lovelace-e073jj-p1-newsletter' into claude/busy-lovelace-e073jj-p1-importcost
+2026-10-15T12:52:23Z	incheon-port-analysis	Claude	1d60cac0	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T12:52:28Z	incheon-port-analysis	Claude	ef6decb8	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T12:52:33Z	incheon-port-analysis	Claude	bb1738cc	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-15T12:52:38Z	incheon-port-analysis	Claude	9d3b07fe	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T12:53:35Z	incheon-port-analysis	Claude	5e5414c1	QA 250 고침 — 개인정보 검사: 관세율표 류별 파일의 HSK 10자리(0101…)는 전화번호가 아니다(메일·학번 검사는 그대로)
+2026-10-15T12:53:40Z	incheon-port-analysis	Claude	aa0eb099	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T12:53:45Z	incheon-port-analysis	Claude	5085db37	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T12:53:49Z	incheon-port-analysis	Claude	87829500	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-15T12:53:54Z	incheon-port-analysis	Claude	0069abbe	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T12:55:16Z	incheon-port-analysis	Claude	7f498e3a	작업기록 — 개편 PR QA 빨강 넷 고침 경위
+2026-10-15T13:03:40Z	incheon-port-analysis	Claude	792242e5	히어로 겹침 고침 — 글 블록이 남기는 숫자판 자리(--live-hud)를 실제 높이로(범례가 두 줄로 꺾이면 고정 168px 을 넘어 연락 단추와 겹쳤다 · hero.spec)
+2026-10-15T13:03:44Z	incheon-port-analysis	Claude	ebfbfc51	Merge branch 'claude/busy-lovelace-e073jj-revamp' into claude/busy-lovelace-e073jj-navi
+2026-10-15T13:03:49Z	incheon-port-analysis	Claude	e36a5143	Merge branch 'claude/busy-lovelace-e073jj-navi' into claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-15T13:03:53Z	incheon-port-analysis	Claude	836bfb87	Merge branch 'claude/busy-lovelace-e073jj-p1-newsletter' into claude/busy-lovelace-e073jj-p1-importcost
+2026-10-15T13:03:58Z	incheon-port-analysis	Claude	32aab330	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-15T13:04:03Z	incheon-port-analysis	Claude	36db3010	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-15T13:04:07Z	incheon-port-analysis	Claude	c7fbf67b	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-15T13:04:12Z	incheon-port-analysis	Claude	8cfe50d1	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-15T13:11:49Z	incheon-port-analysis	Claude	0a005777	작업기록 — 히어로 겹침 고침 · 홈 LH 대조
+2026-10-15T13:33:08Z	incheon-port-analysis	Claude	09859c7d	인계 정본 — 개편 PR 8개 QA 전부 초록 · 미리보기 8판
+2026-10-16T04:40:38Z	incheon-port-analysis	github-actions[bot]	8b536dd7	예약 수집 결과 2026-10-16 — collect 워크플로
+2026-10-18T21:12:29Z	incheon-port-analysis	Claude	70038726	주간 루틴 2026-10-18: 새 월 없음 → 누계 단면 li-11 초안 · 물류단지 원천 재확인(파일 수집 막힘)
+2026-10-20T03:36:47Z	incheon-port-analysis	Claude	f368a368	선커밋 — #67 머지 전 마지막 손질 셋(등시선 기본 낮 · 낡은 설명 걷기 · 히어로 라벨 겹침 0)
+2026-10-20T03:55:06Z	incheon-port-analysis	Claude	921b6c66	#67 ③ 히어로 — 이름표가 글 블록을 한 덩어리(+14px)로 피하고 글꼴·글 크기 변화 때 다시 잰다 · 글 뒤 지도 옅게 · 히어로 단추 바탕 · 「몫 가정」→「비중 추정」 · 시험(이름표×글 16크기 · 기본 낮 · 표 = isochrones×배율 · 개편 전 설명 0)
+2026-10-20T03:55:06Z	incheon-port-analysis	Claude	48d2981e	#67 ② 개편 전 설명 걷기 — 홈 02 카드 「혼잡 미반영」→ 시간대·화물차 선택 · 방 소개·지면 설명: 수입원가(내국세·HS 자동) · 초크포인트(우회·운임 충격) · 묘박지(S1 레이더) · 등시선 CSV 머리(자유 흐름 분 · 배율 파일)
+2026-10-20T03:55:06Z	incheon-port-analysis	Claude	1f28a203	#67 ① 등시선 기본 = 낮 시간대 — 첫 그림·표·첫 문장이 낮 배율(×1.38 · 카카오 대조 −27.4%) 값 · 「(낮 시간 보정, 카카오 내비 30구간 대조)」 · 시간대·차종·출발지·상하차를 바꾸면 첫 문장도 · 배율 값은 reach_slots.py table 에서(지면 숫자 = 데이터) · 콘텐츠 큐 초안도 같은 값
+2026-10-20T04:11:55Z	incheon-port-analysis	Claude	622b39a0	QA 287 고침 — 히어로 이름표 시험이 CI 에서 5분 초과(움직이는 지도가 주 스레드를 막음): 16크기는 동작 줄이기로(이름표 8개 그려짐 확인) · 1568×709 만 움직이는 지도로 6번
+2026-10-20T04:32:02Z	incheon-port-analysis	Claude	4c3a68b8	QA 288 고침 — 홈 자동 재생 시험 120초 초과: 1568×709 움직이는 지도 이름표 시험이 다른 작업자에서 동시에 지도를 돌려 CPU 를 나눴다 → 움직이는 지도 시험을 autoplay.spec 한 파일(한 작업자 · 차례로)에 모음 · 공용 함수 tests/label-hits.mjs
+2026-10-20T04:51:27Z	incheon-port-analysis	jisangj03-dev	95329ff8	Merge pull request #49 from jisangj03-dev/claude/busy-lovelace-e073jj-public
+2026-10-20T04:51:46Z	incheon-port-analysis	jisangj03-dev	f08f2cd8	Merge pull request #50 from jisangj03-dev/claude/busy-lovelace-e073jj-alive
+2026-10-20T04:51:51Z	incheon-port-analysis	jisangj03-dev	a72c1846	Merge pull request #51 from jisangj03-dev/claude/busy-lovelace-e073jj-tools
+2026-10-20T04:51:57Z	incheon-port-analysis	jisangj03-dev	9abb4637	Merge pull request #52 from jisangj03-dev/claude/busy-lovelace-e073jj-sources
+2026-10-20T04:52:03Z	incheon-port-analysis	jisangj03-dev	6b945380	Merge pull request #53 from jisangj03-dev/claude/busy-lovelace-e073jj-radar
+2026-10-20T04:52:09Z	incheon-port-analysis	jisangj03-dev	210c7b07	Merge pull request #54 from jisangj03-dev/claude/busy-lovelace-e073jj-sharecards
+2026-10-20T04:52:14Z	incheon-port-analysis	jisangj03-dev	402a796f	Merge pull request #55 from jisangj03-dev/claude/busy-lovelace-e073jj-reels
+2026-10-20T04:52:21Z	incheon-port-analysis	jisangj03-dev	e1fa3d5b	Merge pull request #57 from jisangj03-dev/claude/busy-lovelace-e073jj-polish
+2026-10-20T04:52:34Z	incheon-port-analysis	jisangj03-dev	4f67c86a	Merge pull request #58 from jisangj03-dev/claude/busy-lovelace-e073jj-revamp
+2026-10-20T04:52:40Z	incheon-port-analysis	jisangj03-dev	214c94b2	Merge pull request #60 from jisangj03-dev/claude/busy-lovelace-e073jj-navi
+2026-10-20T04:53:04Z	incheon-port-analysis	jisangj03-dev	565e52a3	Merge pull request #61 from jisangj03-dev/claude/busy-lovelace-e073jj-p1-newsletter
+2026-10-20T04:54:36Z	incheon-port-analysis	Claude	4678b257	Merge main into p1-importcost — 입찰 레이더 스냅샷 충돌(브랜치마다 돈 수집 봇) = 더 새 쪽(2026-10-15 20:07) · 콘텐츠 큐 초안·state 같이
+2026-10-20T04:56:30Z	incheon-port-analysis	Claude	4dd04294	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-20T04:56:31Z	incheon-port-analysis	Claude	b38fba25	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-20T04:56:31Z	incheon-port-analysis	Claude	6ea309f0	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-20T04:56:31Z	incheon-port-analysis	Claude	7b81233f	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-20T04:56:32Z	incheon-port-analysis	Claude	43682c6d	Merge branch 'claude/busy-lovelace-e073jj-p2-scope' into claude/busy-lovelace-e073jj-p3-polish
+2026-10-20T05:06:25Z	incheon-port-analysis	Claude	b69d585f	QA 290 고침 — 홈 지도 「흐르는 점」 기다림 5초 → 25초(CI 소프트웨어 렌더에서 점이 늦게 찬다 · 코드 변화 없는 데이터 머지에서 아이폰 판만 실패)
+2026-10-20T05:06:30Z	incheon-port-analysis	Claude	4ef6f552	Merge branch 'claude/busy-lovelace-e073jj-p1-importcost' into claude/busy-lovelace-e073jj-p1-reach
+2026-10-20T05:06:34Z	incheon-port-analysis	Claude	52b3565d	Merge branch 'claude/busy-lovelace-e073jj-p1-reach' into claude/busy-lovelace-e073jj-p1-choke
+2026-10-20T05:06:38Z	incheon-port-analysis	Claude	70a28f8d	Merge branch 'claude/busy-lovelace-e073jj-p1-choke' into claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-20T05:06:42Z	incheon-port-analysis	Claude	6e1ab930	Merge branch 'claude/busy-lovelace-e073jj-p1-anchorage' into claude/busy-lovelace-e073jj-p2-scope
+2026-10-20T05:06:46Z	incheon-port-analysis	Claude	8cc87dcf	Merge branch 'claude/busy-lovelace-e073jj-p2-scope' into claude/busy-lovelace-e073jj-p3-polish
+2026-10-20T05:23:01Z	incheon-port-analysis	jisangj03-dev	f0753c3c	Merge pull request #62 from jisangj03-dev/claude/busy-lovelace-e073jj-p1-importcost
+2026-10-20T05:23:04Z	incheon-port-analysis	jisangj03-dev	490a719a	Merge pull request #63 from jisangj03-dev/claude/busy-lovelace-e073jj-p1-reach
+2026-10-20T05:25:20Z	incheon-port-analysis	jisangj03-dev	491f2844	Merge pull request #64 from jisangj03-dev/claude/busy-lovelace-e073jj-p1-choke
+2026-10-20T05:25:23Z	incheon-port-analysis	jisangj03-dev	91e7db5a	Merge pull request #66 from jisangj03-dev/claude/busy-lovelace-e073jj-p1-anchorage
+2026-10-20T05:26:20Z	incheon-port-analysis	jisangj03-dev	988eff25	Merge pull request #65 from jisangj03-dev/claude/busy-lovelace-e073jj-p2-scope
+2026-10-20T05:27:10Z	incheon-port-analysis	jisangj03-dev	2e36a9d7	Merge pull request #69 from jisangj03-dev/claude/busy-lovelace-e073jj-p3-polish
+2026-10-20T05:31:02Z	incheon-port-analysis	Claude	4d1e8ad7	공개 뒤 — 실물 점검에 ⑤ 브라우저로 열기(홈·지도·도구 7·노트 · 외부 요청 0 · Cloudflare 비컨 예외) · 공개 알림 초안(LinkedIn·블로그·Threads · 숫자 = 데이터 · 게시 = 채팅) · 대기열 li-11·th-01
+2026-10-20T05:33:52Z	incheon-port-analysis	github-actions[bot]	4ffbf11a	실물 점검 결과 — live-check 워크플로
+2026-10-20T05:37:54Z	incheon-port-analysis	Claude	302154d0	인계 정본 — 10/20 공개(머지 17건 · main 2e36a9d · 실물 점검 12지면 외부 요청 0) · 28일 재검토 2026-11-17 · 대기열 li-11→li-12(주간 루틴 #68 이 먼저 잡음) · STATUS 상한 — 10/14~10/15 단락을 작업기록으로 원문 이관 · 세션 지시문 기준선(CLAUDE.md P2 개정)
+2026-10-20T05:39:12Z	incheon-port-analysis	jisangj03-dev	a9538b70	Merge pull request #67 from jisangj03-dev/claude/collect-20261016-0440
+2026-10-20T05:39:18Z	incheon-port-analysis	jisangj03-dev	6863658d	Merge pull request #68 from jisangj03-dev/claude/amazing-heisenberg-tnr1uy
+2026-10-20T05:39:56Z	incheon-port-analysis	Claude	65e08b33	main 합침(#67 예약 수집 · #68 주간 루틴 머지 뒤) — 대기열 li-11(#68)·li-12(이 PR) 두 행 다 남김 · 인계 정본 열린 PR 정리(#25 닫음 · #59 보관) · supply 파생 재계산은 별도 PR
+2026-10-20T05:49:20Z	incheon-port-analysis	Claude	2529cb55	홈 공유 카드 — og/home.jpg(한국 수입의 46.4%가 인천으로 · 2026-07 기준 · 수도권 흐름 지도 · 숫자 = home_flows) · 지면 기본 카드를 og/home.jpg 로(53쪽) · 옛 주소 assets/og.jpg 를 같은 그림으로 덮어씀(빌드 때 복사 + 원본 교체) · 보고서 카드 14장도 옛 남색 「SOUNDING」 틀 → 종이 틀 · 시험 B6 홈
+2026-10-20T06:25:29Z	incheon-port-analysis	Claude	71db3c8c	시험 — 홈 자동 재생 두 번째 「둘러보기」 누름: CI 에서 stable 대기가 120초를 넘김(QA 304 · 두 번 · 로컬 3/3 통과) → 첫 누름이 클릭 가능성을 이미 쟀으니 여기는 상태 전환만 본다(force) · 단추 자리 흔들림은 기록에 남김
+2026-10-20T06:45:59Z	incheon-port-analysis	jisangj03-dev	ffe8ac41	Merge pull request #71 from jisangj03-dev/claude/busy-lovelace-e073jj-og
+2026-10-20T08:43:05Z	incheon-port-analysis	Claude	e3fcfd18	품질 기준 선커밋(docs/품질기준.md · 채점 전) — 지면마다 Q1 첫 3초 질문·답 · Q2 표시=데이터 · Q3 개념선·가짜 서사 0 · Q4 신선도=질문 시제 · Q5 출처 본문 아래 접기 · Q6 네 폭 접힘선 · Q7 동작 줄이기에서도 움직임 · Q8 실무 용어 · 독립 화면 판정+사실 대조 · 처분(고침/내림) · QA 고정 · 홍보 동결(li-11 보류)
+2026-10-20T08:48:35Z	incheon-port-analysis	Claude	8d1ea20b	품질 재정비 1 — 공급망 따라가기 내림(지도로 넘김 · 메뉴·질문·소개·사이트맵·출처 대장에서 뺌) · 지도 지면 개념선(항만→서울 흐름선) 뺌 · 묘박지 레이더 땅·해안 반사 빼기(1,339점 중 554 · 원점은 ships_raw) · 사이트맵에 도구 목록·도구 일곱 · 품질 스크린샷 도구(tests/capture/quality-shots.mjs)
+2026-10-20T08:49:06Z	incheon-port-analysis	github-actions[bot]	e87b5171	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-20T08:52:32Z	incheon-port-analysis	github-actions[bot]	7a1bda3a	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T09:07:30Z	incheon-port-analysis	Claude	8e9fff20	품질 재정비 2 — 홈 첫 화면(글 5단·지도 7단 · 지도 칸 모양에 맞춘 카메라로 인천→서울→경부·영동축 한 장 · 큰 숫자 글 기둥 안 · 행동 둘 · 이름표 이름만 · 인천 안 이름은 가까이서만) · 동작 줄이기에서도 흐름(점 느리게 · 카메라만 멈춤 · 멈춤 단추 기억 · lib/motion.ts · 지도·선박·트리맵·묘박지·등시선·수입원가·맥주 게임 같은 규칙) · 바다 길 = searoute 계산(손 경유점 걷음) · 출처 줄 한 줄 + 이용 조건 접기 · 사실 대조 고침(관세청 항구·공항별 예약 수집 · 52주 전 = 날짜 기준 · 초크포인트 막힘을 자료에서 찾음 · 입항지 용어 · 보세창고 제174조 · 입찰 레이더 분류 · AI 운영실 역할 문장 · 트리맵 시도 기준 [미확인] · 묘박지 질문) · 홈 공유 카드 「비중 추정」 뺌 · 시험(동작 줄이기 프레임 차이 · 멈춤 기억 · 첫 화면 안 · 인천이 지도 칸 안)
+2026-10-20T09:08:55Z	incheon-port-analysis	Claude	05e306bc	품질 재정비 3 — 맥박 질문 시제 = 자료(PortWatch 공개 마지막 일주일 · 약 열흘 늦게 공개) · 홈 방법 칸에 수출 분모 [미확인] · 등시선 속도 전부 · 맥박 선종 차이 기준 · 출처 대장 은퇴 행 숨김 · IMF 상업 이용 재판단 [선장님 대기] · Claude Design 브리프(홈·도구 목록·지도) · PR 템플릿(품질 채점표)
+2026-10-20T09:10:27Z	incheon-port-analysis	Claude	fc83ba99	기록 — 품질 재정비 인계(위임문 맨 위 · STATUS 한 단락 · 작업기록 판단 근거) · STATUS 상한 이관 · CLAUDE.md 진행 방식에 독립 판정 머지 조건 한 줄
+2026-10-20T09:11:32Z	incheon-port-analysis	github-actions[bot]	8cd19ce3	예약 수집 결과(실행 증명) — collect 워크플로
+2026-10-20T09:24:58Z	incheon-port-analysis	github-actions[bot]	67982e27	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T09:41:59Z	incheon-port-analysis	Claude	21346e9f	품질 재정비 ③ — 내림 마무리 + 유지 지면 손질(독립 화면 판정 지적)
+2026-10-20T09:45:26Z	incheon-port-analysis	Claude	8b95734f	품질 재정비 — 사실 대조 지적 반영(홈 나라 몫 전국 분모 · 경기 창고 실측 수집기 · 소개 지도 설명)
+2026-10-20T09:45:42Z	incheon-port-analysis	Claude	51070291	Merge branch 'claude/busy-lovelace-e073jj-audit' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-audit
+2026-10-20T09:55:10Z	incheon-port-analysis	github-actions[bot]	43e2967b	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T09:55:37Z	incheon-port-analysis	Claude	8350acc4	병합 충돌 표지가 남은 파생 두 개(입찰 레이더·초크포인트)를 원천에서 다시 냄 · 노트 눈금·선박 연도 눈금 잘림·맥주 게임 휴대폰 첫 화면
+2026-10-20T09:55:54Z	incheon-port-analysis	Claude	16e91598	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-audit' into claude/busy-lovelace-e073jj-audit
+2026-10-20T09:57:30Z	incheon-port-analysis	github-actions[bot]	5b72265f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T10:02:38Z	incheon-port-analysis	Claude	597e6d12	콘텐츠 큐 숫자 대조는 최신 날짜 폴더만(지난 폴더는 그날 데이터 기록)
+2026-10-20T10:02:48Z	incheon-port-analysis	Claude	44ce8f1c	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-audit' into claude/busy-lovelace-e073jj-audit
+2026-10-20T10:03:20Z	incheon-port-analysis	Claude	560c1f6a	gg-warehouse: 요청 머리글 latin-1 · 결과 파일 하나씩 git add(첫 실행에서 진단도 못 남겼다)
+2026-10-20T10:03:33Z	incheon-port-analysis	Claude	d774535f	gg-warehouse: bash -e 아래에서도 안전한 if 문
+2026-10-20T10:03:35Z	incheon-port-analysis	github-actions[bot]	c2ae473f	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-20T10:03:42Z	incheon-port-analysis	Claude	934f10cb	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-audit' into claude/busy-lovelace-e073jj-audit
+2026-10-20T10:04:03Z	incheon-port-analysis	Claude	83f6f60e	gg-warehouse: 다운로드 응답에서 파일 id 를 여러 칸에서 찾고 응답 머리를 진단에 남김
+2026-10-20T10:04:26Z	incheon-port-analysis	github-actions[bot]	80a41245	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-20T10:09:49Z	incheon-port-analysis	Claude	7db9e045	gg-warehouse: 화면 세션 쿠키를 지닌 채 내려받기 · 고른 파일 id 를 진단에
+2026-10-20T10:11:35Z	incheon-port-analysis	github-actions[bot]	ac110256	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-20T10:29:50Z	incheon-port-analysis	github-actions[bot]	49550fe1	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-20T10:37:44Z	incheon-port-analysis	Claude	d8e59b50	품질 재정비 ④ — 독립 판정(화면 19칸 미달 · 사실 대조) 반영
+2026-10-20T10:41:51Z	incheon-port-analysis	Claude	4a04f097	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-audit' into claude/busy-lovelace-e073jj-audit
+2026-10-20T10:51:16Z	incheon-port-analysis	Claude	99c67da3	홈 첫 화면 = 동북아(관측된 흐름 — 교역국 ↔ 인천 관문 — 이 보이는 넓이) · 가까이서도 계산한 길 위 점(해상망 끝 마디까지·하늘 길 눌러 그림) · 이름표 없는 부두군 원 숨김 · 그림 속도 조정 · fitCam 줌 하한 · 시험·디자인 브리프 갱신
+2026-10-20T10:57:09Z	incheon-port-analysis	Claude	65573161	기록 — 사고 129(충돌 표시가 남은 파생 두 개 푸시) · 작업기록 「독립 판정 1차 반영 · 판단 근거」
+2026-10-20T11:20:37Z	incheon-port-analysis	Claude	539d8356	품질 재정비 ⑤ — 2차 독립 판정(화면 12칸 · 사실 대조) 반영
+2026-10-20T11:22:27Z	incheon-port-analysis	github-actions[bot]	62a3be80	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T11:32:40Z	incheon-port-analysis	github-actions[bot]	592e661a	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T11:46:33Z	incheon-port-analysis	Claude	872e77c6	품질 재정비 ⑥ — 3차 독립 판정(화면 4칸 · 사실 대조 4건+경미) 반영
+2026-10-20T11:53:47Z	incheon-port-analysis	Claude	63f6a4f5	gg-warehouse: 포털 응답의 비어 있지 않은 칸만 진단에 남김(파일 id 자리 찾기)
+2026-10-20T11:54:04Z	incheon-port-analysis	github-actions[bot]	848e1b37	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-20T11:57:20Z	incheon-port-analysis	Claude	174fd640	품질 재정비 ⑦ — 3차 사실 대조 경미 항목(스파크라인 빈 달 끊기 · 전년대비 공표값 주석 · 내린 지면 출처 은퇴 · 공표된 마지막 달 감지)
+2026-10-20T12:04:03Z	incheon-port-analysis	github-actions[bot]	552027db	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T12:08:37Z	incheon-port-analysis	Claude	c5ab394d	해양수산부 국가별 컨테이너 탐색 — 인천항 나라별 실측이 있는가(홈 지도 Q3)
+2026-10-20T12:09:00Z	incheon-port-analysis	Claude	9b4a0105	홈 흐름 — 9월 전국 분모로 나라 몫 다시 계산(7~9월)
+2026-10-20T12:10:21Z	incheon-port-analysis	github-actions[bot]	34d887e4	해양수산부 국가별 컨테이너 탐색 — mof-probe 워크플로
+2026-10-20T12:19:26Z	incheon-port-analysis	Claude	114a848f	품질 재정비 ⑧ — 4차 독립 판정 반영(도구·노트): 도구·노트 목록에 지금의 답 · 레이스 그 밖=작은 품목 · 맥박 시제·이름표 · 등시선 점 피함 · 예측 원장 390 · 전년비 축 · 초크 호르무즈 문구 · 수입원가 TRQ 세율
+2026-10-20T12:29:05Z	incheon-port-analysis	github-actions[bot]	d4fd712c	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T12:34:27Z	incheon-port-analysis	Claude	cbb07518	품질 재정비 ⑨ — 홈 지도 점 = 인천공항 항공화물 실측(나라별 톤) · 나라 몫 가정 걷음 · 바다 점 없음 · 화면 밖 나라 = 하늘길 방위 8방 · 이름표·범례 바탕 상자
+2026-10-20T12:44:35Z	incheon-port-analysis	Claude	33674f64	작업기록 — 독립 판정 3·4차 반영 판단 근거
+2026-10-20T13:04:42Z	incheon-port-analysis	Claude	76073c13	품질 재정비 ⑩ — 5차 독립 판정 반영: 홈 하늘길 이름표 나라마다 · 지도 설명 = 실제 그림 · 컨테이너 선 축·빈 달 · 맥주 눈금·접기·첫 화면 · 맥박 머리 줄이기·그림 안 이름표 걷음 · 외항선 입항 추이(옛 선박 리플레이) · 노트 단계 이름 · 초크 % 반올림 전 값 · 내부어
+2026-10-20T13:09:34Z	incheon-port-analysis	github-actions[bot]	7ea8942a	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T13:10:29Z	incheon-port-analysis	Claude	edc28e32	인계 — STATUS·위임문 맨 위를 10/20 밤 상태로(6차 독립 판정 진행 중)
+2026-10-20T13:24:52Z	incheon-port-analysis	github-actions[bot]	8c456a3c	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T13:38:24Z	incheon-port-analysis	Claude	492e9807	품질 재정비 ⑪ — 6차 독립 판정 반영: 수입원가 두 표식 이름 · 운임 52주 대비 = 날짜로 맞춘 값 · TRQ = W1·W2 둘 다 · 등시선 도시 18곳 틀 안(4:3)·표 잘림 · 예측 이름표 · 맥주 이음선 · 레이스 % 줄 높이 · 홈 정지 그림 하늘길 · 초크 카드 기간 · 맥주 연습용 수요 표시
+2026-10-20T13:43:59Z	incheon-port-analysis	Claude	e7f3d021	채점표 초안 — 지면 14 · 내린 24 · 차수별 미달 칸(7차 진행 중)
+2026-10-20T14:08:29Z	incheon-port-analysis	Claude	f0f15778	품질 재정비 ⑫ — 7차 독립 판정 반영: 맥박 내림(원천 약 열흘 지연 · Q4 세 번 미달) · 홈 공유 카드 가정 흐름선 걷음 · 예측 첫 화면 · 수입원가 점·이름표 · 등시선 차종 · 노트 단계·문구 · 출처 대장 정리
+2026-10-20T14:13:11Z	incheon-port-analysis	Claude	6ed3d421	채점표 — 7차 판정 · 맥박 내림 반영
+2026-10-20T14:36:20Z	incheon-port-analysis	Claude	572d0f3c	품질 재정비 ⑬ — 8차 독립 판정 반영: 홈 선그래프 주석 390 · 외항선 커서 날짜 · 목록 숫자마다 출처 한 줄+접기 · 등시선 출발지 이름표 · 수입원가 양허세율(제50조③ 단서) · 범례 시간 기준 · CSV 머리줄 · 레이스 그 밖 셈 · 공유 카드 장식 곡선 · 작업 주석 비공개
+2026-10-20T14:40:59Z	incheon-port-analysis	Claude	2595d4bc	채점표 8차 · 작업기록 5~8차 판단 근거
+2026-10-20T14:56:18Z	incheon-port-analysis	Claude	85498e65	품질기준 §5 보정 — 미달을 중대·경미로 나눠 판정, 중대 0 이면 머지(운영자 채팅 10/20 밤)
+2026-10-20T15:11:12Z	incheon-port-analysis	Claude	91ab3f26	품질 재정비 ⑭ — 9차 판정 중대 6건: 홈 겹친 하늘길 이름표 묶음·창고 원 범례(가까이만)·이름 없는 점 · 초크 교역 몫 기준 달 · 트리맵 그 밖 셈(소수 셋째) · 노트 비교 함의 · 트리맵 CSV 단위 + 경미(도구·등시선 리드 각주 · 등시선 CSV 시간대 열 · 내린 지면 CSV 비공개 · 외항선 원천 표기)
+2026-10-20T15:26:06Z	incheon-port-analysis	github-actions[bot]	f7c3184f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-20T15:33:33Z	incheon-port-analysis	Claude	5e3c041f	채점표 9차(중대·경미 분류)
+2026-10-20T15:37:09Z	incheon-port-analysis	Claude	6a7a9b6f	브리프 정정 — 2026-09 홈 숫자·항공화물 톤 지도·맥박 내림 반영·도구 표를 목록 다섯과 맞춤·끝나는 조건 중대 0
+2026-10-20T15:41:06Z	incheon-port-analysis	Claude	d5bc3be3	채점표 10차(중대 0) · 넘긴 경미 · STATUS·작업기록
+2026-10-20T15:41:27Z	incheon-port-analysis	Claude	536e42e1	작업기록 — 10차 판정 밖 정보 문면 바로잡음
+2026-10-20T15:53:22Z	incheon-port-analysis	jisangj03-dev	a7b22ef7	품질 전수조사·재정비 — 지면 37→13 · 10차 독립 판정 중대 0 (#72)
+2026-10-20T16:03:42Z	incheon-port-analysis	Claude	53847c6f	홈 답을 관문별로 가름(하늘 77%·바다 23%) · 지도 범례 「그중 하늘길」 · AI 표기 한 줄을 뜻이 읽히는 문장으로(공통 부품)
+2026-10-20T16:22:15Z	incheon-port-analysis	Claude	1885de8a	낮은 노트북 창에서 글 사이 줄임 — 관문별 막대 두 줄로 지도 단추가 접힘선 밑으로 밀림(hero 시험 1536×640)
+2026-10-20T16:23:08Z	incheon-port-analysis	Claude	d267ce0a	작업기록 — #72 공개판 검수 반영 경위
+2026-10-20T16:52:52Z	incheon-port-analysis	Claude	20fd0ce6	11차 판정 반영 — 홈 지도 설명을 글 기둥으로(390 접힘선 위 · 「그중」 걷고 단위·기간 다름 명시) · 동작 줄이기 범례 초 · AI 표기 문장을 모든 지면에 참인 문장으로 · 낮은 창 제목 크기
+2026-10-20T16:53:35Z	incheon-port-analysis	Claude	aee2aa9d	작업기록 — 11차 결과·반영·12차 판정 밖 정보
+2026-10-20T17:06:26Z	incheon-port-analysis	Claude	d7efb3a7	Claude Design 시안 2회차 채택분 — 도구 목록 표(그림·질문·지금 답·기준·누구에게 · 기준 최신 순 · 직무 묶음 칩 · 그 줄 숫자 두 값 막대) · 홈 위계(질문 → 답 → 기준 한 줄 → 작은 지표 둘 + 관문별 막대)
+2026-10-20T17:06:53Z	incheon-port-analysis	Claude	ce98e626	채점표 11·12차 · 넘긴 경미(6절)
+2026-10-20T17:12:13Z	incheon-port-analysis	Claude	53881e18	작업기록 — Claude Design 시안 2회차 받은 것·버린 것
+2026-10-20T17:17:27Z	incheon-port-analysis	jisangj03-dev	50d8b7e1	홈 답을 관문별로 가름 · 지도가 무엇인지 첫 화면에 · AI 표기 한 줄 — 12차 판정 중대 0 (#73)
+2026-10-20T17:26:50Z	incheon-port-analysis	Claude	1996ada3	13차 판정 반영 — 도구 목록 초크 큰 답 = 교역 몫(수입 8.3%) · 외항선 큰 답 = 인천 전년 같은 달 대비 + 세 항만 막대 · 정렬 문구 · 막대 순서·소수 · 홈 「흐르는 점은 하늘 쪽뿐」·막대 = 각각 100%
+2026-10-20T17:36:26Z	incheon-port-analysis	Claude	ec65d374	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-mockup
+2026-10-20T17:36:44Z	incheon-port-analysis	Claude	6966f760	채점표 13·14차 · 넘긴 경미(7절) · STATUS
+2026-10-20T17:39:09Z	incheon-port-analysis	Claude	b603fc5f	작업 트리용 node_modules 링크가 커밋됐던 것 걷음 · .gitignore 가 링크도 거르게 · 사고 130
+2026-10-20T17:49:37Z	incheon-port-analysis	jisangj03-dev	8e414128	Claude Design 시안 2회차 채택분 — 도구 목록 표 · 홈 위계 · 14차 판정 중대 0 (#74)
+2026-10-20T17:51:58Z	incheon-port-analysis	Claude	dcbc83a3	STATUS·작업기록 — #73·#74 머지·배포 · 다음 라운드
+2026-10-20T18:00:51Z	incheon-port-analysis	jisangj03-dev	d704d911	STATUS·작업기록 — #73·#74 머지·배포 반영 (#75)
+2026-10-20T23:47:47Z	incheon-port-analysis	Claude	7e2e86cf	홈 제목 「50.5%」와 조사 「가」를 한 덩어리로 — 데스크톱에서 「가」가 둘째 줄 맨 앞에 혼자 감(채팅 공개판 검수) · 소개 「」를 같은 처리 · 크기 열둘 시험
+2026-10-20T23:51:28Z	incheon-port-analysis	Claude	9d373e47	main 합침 · 공개 알림 초안을 10/21 공개판 숫자·지면으로 다시 씀(50.5% · 66.6% · 하늘길 277.0억 · 도구 다섯) · 대기열 li-12·th-01 · 실물 점검 지면을 지금 13 으로
+2026-10-20T23:59:44Z	incheon-port-analysis	Claude	eb708ca6	npm audit — @modelcontextprotocol/sdk 고정판 1.31.0 → 1.32.1(새 권고 4건 · <=1.31.0 · dembrandt 경유 개발 의존성)
+2026-10-21T00:10:04Z	incheon-port-analysis	jisangj03-dev	99a8cc3e	홈 제목 「50.5%가」 한 덩어리 · npm audit 고정판 — 15차 판정 중대 0 (#76)
+2026-10-21T00:10:14Z	incheon-port-analysis	Claude	0c608fe6	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-launch
+2026-10-21T00:12:22Z	incheon-port-analysis	github-actions[bot]	975d8939	경기 시·군별 물류창고 개소 — gg-warehouse 워크플로(공공데이터포털 15083282 · 개수만)
+2026-10-21T00:12:39Z	incheon-port-analysis	github-actions[bot]	7c1b4c7f	위성 묘박지 SAR — s1-anchorage 워크플로(Sentinel-1 RTC · 배 자리·척수)
+2026-10-21T00:13:54Z	incheon-port-analysis	github-actions[bot]	c819a774	해양수산부 국가별 컨테이너 탐색 — mof-probe 워크플로
+2026-10-21T00:15:09Z	incheon-port-analysis	github-actions[bot]	30c6fbb9	실물 점검 결과 — live-check 워크플로
+2026-10-21T00:19:29Z	incheon-port-analysis	github-actions[bot]	9bde1070	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-21T00:39:58Z	incheon-port-analysis	Claude	b447cfaa	자동 갱신 — 매일 refresh 워크플로(받기→파생→신선도→전체 시험→main·배포) · 원천별 「마지막 확인 · 다음 공표 예정」 · 숫자를 감싼 문장 데이터에서
+2026-10-21T00:41:01Z	incheon-port-analysis	Claude	6f344591	봇 결과 넷 되돌림(data-v3 · mof-probe · s1-anchorage · gg-warehouse) — main 병합 push 가 경로 거르개를 깨워 이 PR 에 얹었다 · 범위 밖(공개 알림 초안 PR) · 실물 점검(live-check)은 남김
+2026-10-21T00:41:49Z	incheon-port-analysis	github-actions[bot]	9eb6ff5d	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-21T00:50:28Z	incheon-port-analysis	Claude	53a22756	data-v3 봇 결과 되돌림 — 첫 push 에 깨어난 것을 취소했으나 늦어 커밋됐다(확인 시각만 7줄 · 사고 131) · 받기는 refresh 하나로
+2026-10-21T00:51:26Z	incheon-port-analysis	Claude	01dcc9ae	data-v3 봇 결과 되돌림(9eb6ff5 · 확인 시각 7줄) — 첫 push 에 깨어난 것을 취소했으나 늦어 커밋됐다(사고 131) · 받기는 refresh 하나로
+2026-10-21T01:14:12Z	incheon-port-analysis	github-actions[bot]	f14b4044	자동 갱신 2026-10-21 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-21T01:25:35Z	incheon-port-analysis	Claude	a2a685e1	refresh — 수동 실행 deploy 입력(새 공표가 없어도 시험 뒤 main 이면 배포 · 배포 구간 증명) · 원천표 실행 실적 둘 · STATUS
+2026-10-21T01:43:10Z	incheon-port-analysis	github-actions[bot]	4122ce2c	자동 갱신 2026-10-21 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-21T01:47:23Z	incheon-port-analysis	Claude	fbd56873	16차 판정 경미 반영 · refresh 시각만 바뀐 날 커밋 0
+2026-10-21T01:59:17Z	incheon-port-analysis	Claude	06e2c073	16차 판정 기록 — 채점표 8절 · 작업기록 · 원천표(원천 마지막 기준기가 성립하는 까닭)
+2026-10-21T02:10:08Z	incheon-port-analysis	jisangj03-dev	7cfdc22b	자동 갱신 — 원천이 내면 사람 손 없이 지면이 바뀐다 · 16차-b 중대 0 (#77)
+2026-10-21T02:30:47Z	incheon-port-analysis	Claude	d8c5592b	전수조사 고침 — 접근성 위반 0(로고 이름 · 트리맵 대비·역할·칸 이름) · 출처명 중복 · 날짜 쪼개짐 · 쉼표 · 외항선 첫 3초 · 홈 규모 맥락 · 봇 워크플로 문지기(사고 131)
+2026-10-21T02:30:53Z	incheon-port-analysis	Claude	abe2d90a	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-final
+2026-10-21T02:52:15Z	incheon-port-analysis	github-actions[bot]	664dc427	자동 갱신 2026-10-21 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-21T03:40:31Z	incheon-port-analysis	Claude	74f86db0	전수조사 17차 — 판정 뒤 고침(출처 줄 「외 N」 오분류 · 카카오 내비 출처 · 홈 신선도 인천공항 · 옛 보고서 넘김 문구) · 한 장 보고 · 채점표 9절 · STATUS · 작업기록
+2026-10-21T03:51:59Z	incheon-port-analysis	jisangj03-dev	76f29cff	공개판 전수조사·최종 점검 — 17차 중대 0 · 사이트 전체 통과 (#78)
+2026-10-21T03:52:16Z	incheon-port-analysis	Claude	6b14b8bf	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-launch
+2026-10-21T03:52:54Z	incheon-port-analysis	Claude	24ef6cb7	공개 알림 초안 — 외항선 2026-09(502척 · −15.8%) · 자동 갱신 뒤 게시 직전 대조 안내 · main 합침(문지기 들어간 뒤)
+2026-10-21T10:21:48Z	incheon-port-analysis	Claude	05b42b56	PortWatch — 사업 문의 동선 끔(초크포인트 꼬리·바닥글 문장 · 홈 「귀사 숫자로」 목록 · 도구 목록 PortWatch 숫자) · 데이터 출처 「비상업 지면에만 씀」 · IMF 문의 초안 · 이용허락 시험
+2026-10-21T10:48:12Z	incheon-port-analysis	Claude	28ff46b4	PortWatch — 도구 목록 머리말에서 이름 뺌 · 데이터 출처 「허락 필요 → 비상업 지면에만 씀」 · 공개 문장 「숫자를 싣지 않는다」 · 채점표 10절(18차-b 중대 0)
+2026-10-21T10:59:48Z	incheon-port-analysis	jisangj03-dev	14534642	PortWatch — 사업 문의 동선 끔 · 데이터 출처 처리 표기 · IMF 문의 초안 · 18차 중대 0 (#79)
+2026-10-21T11:00:27Z	incheon-port-analysis	Claude	eb677946	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-launch
+2026-10-21T11:02:16Z	incheon-port-analysis	Claude	dc030181	실물 점검 — 공개 직전 최종판(#79 배포 뒤) 한 번 더
+2026-10-21T11:02:31Z	incheon-port-analysis	Claude	4ffb8933	실물 점검 목록 — 공개 지면 13(#70 브랜치와 같은 목록) · 회차 올림
+2026-10-21T11:04:36Z	incheon-port-analysis	github-actions[bot]	43da9f74	실물 점검 결과 — live-check 워크플로
+2026-10-21T11:05:59Z	incheon-port-analysis	Claude	b683afeb	공개 직전 준비 완료 한 장 · STATUS · 실물 점검 결과(13지면 200 · Lighthouse 실물 99/100/100/100)
+2026-10-21T11:14:49Z	incheon-port-analysis	jisangj03-dev	06b41396	공개 직전 준비 완료 — 한 장 · 실물 점검(문서만) (#80)
+2026-10-21T11:36:56Z	incheon-port-analysis	Claude	714e3b2b	지면 숫자 전수 분류(흔들어 보기 실측) — 326개 중 ① 184 · ② 116 · ③ 26(전부 배송 등시선) · ③ 0 방안 · 지면별 개편 판단
+2026-10-21T11:48:44Z	incheon-port-analysis	jisangj03-dev	5a67d8c1	Merge pull request #81 from jisangj03-dev/claude/busy-lovelace-e073jj-numbers
+2026-10-21T11:59:19Z	incheon-port-analysis	Claude	c2edc0ba	홈 세 축 데이터 — 수도권 시도별 수출입 · KOSIS 유통(키 오면 켜짐) · 세 축 파생
+2026-10-21T12:43:37Z	incheon-port-analysis	github-actions[bot]	9eb18630	자동 갱신 2026-10-21 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-21T13:01:16Z	incheon-port-analysis	Claude	604e1062	홈 첫 화면 세 축 개편 — 물류·무역·유통 · 축별 질문 묶음 · 등시선·관세율표 월 1회 자동 재계산
+2026-10-21T13:04:20Z	incheon-port-analysis	Claude	5e8ea6cf	숫자 전수 — 개편 뒤 다시 셈(③ 0 · 홈 ① 67)
+2026-10-21T13:12:41Z	incheon-port-analysis	Claude	d63732c7	홈 세 축 — 19차 판정 반영: 화주 정의를 모든 폭에 · 질문 대상 맞춤 · 생활소비재 · 뺀 류 공개 · 출처에 물류창고 · 하늘길 = 대권 계산
+2026-10-21T13:25:41Z	incheon-port-analysis	Claude	90862c36	홈 세 축 — 20차 판정 반영: 390 접힘선 위 인천 · 무역 줄 수출 % 뺌 · 화주 정의(수입자·수출자) · 짧은 판 · 281 · CI 바닥글 시험 안정화
+2026-10-21T13:26:41Z	incheon-port-analysis	Claude	3e529626	채점표 11절(19~21차 홈 세 축) · STATUS — KOSIS 키 = 선장님 손
+2026-10-21T13:56:13Z	incheon-port-analysis	github-actions[bot]	fc690ce5	자동 갱신 2026-10-21 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-21T13:57:10Z	incheon-port-analysis	jisangj03-dev	638f9e06	Merge pull request #82 — 홈 첫 화면 세 축 개편 · 등시선·관세율표 월 1회 자동 재계산
+2026-10-21T13:59:03Z	incheon-port-analysis	Claude	243e30d0	공개 알림 초안 — main(#82 홈 세 축) 합침 · 등시선 서울시청 52분 → 51분(월 1회 재계산) · 세 축 한 문장
+2026-10-21T13:59:38Z	incheon-port-analysis	Claude	9c657072	실물 점검 5회차 — #82 홈 세 축 배포(13:58Z) 뒤 공개판
+2026-10-21T14:01:53Z	incheon-port-analysis	github-actions[bot]	1b848ebc	실물 점검 결과 — live-check 워크플로
+2026-10-21T14:11:14Z	incheon-port-analysis	Claude	21ee7ce8	공개 직전 한 장 — 홈 세 축 개편 배포(22:58 KST) · 실물 점검 5회차
+2026-10-21T14:20:48Z	incheon-port-analysis	jisangj03-dev	30f51551	Merge pull request #83 from jisangj03-dev/claude/busy-lovelace-e073jj-live
+2026-10-22T01:14:37Z	incheon-port-analysis	github-actions[bot]	bfc8c51c	자동 갱신 2026-10-22 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-22T01:52:50Z	incheon-port-analysis	Claude	09a53b2a	품질기준 Q9 선커밋 — 홈 첫 화면 3초 = 정체성·대상·얻는 것·연락 이유(10/22 선장님 방향 전환 · 채점보다 먼저)
+2026-10-22T02:08:11Z	incheon-port-analysis	Claude	d230aa98	홈 첫 화면 정체성 v2 — 무엇·누구·얻는 것·연락 이유 · 통계 두 몫·세 축 줄은 첫 화면 아래 절(#now-axes) · 공유 카드도 정체성
+2026-10-22T02:09:12Z	incheon-port-analysis	Claude	68418adf	원천표 실행 실적 — 월 1회 층 첫 실행(10/21) · main 예약 첫 실행(10/22 00:51Z · 2시간 14분 지연 · 성공 · 배포)
+2026-10-22T02:11:21Z	incheon-port-analysis	Claude	c43710b3	품질기준 Q9(누가 더함)·Q10(살아 있는 작업실) 선커밋 — 홈 시안 v3(10/22) 구현 전
+2026-10-22T02:30:52Z	incheon-port-analysis	Claude	739911ce	품질기준 Q9 다시 씀·Q10 정적이지 않은가·Q11 개인 사이트가 아니라 측심 — 선장님 최종 결정(10/22) 구현 전 선커밋
+2026-10-22T02:41:02Z	incheon-port-analysis	Claude	7ca6359d	홈 첫 화면 최종(선장님 10/22 최종 결정) — 측심이 무엇·누구·얻는 것·왜 연락 · 실명·학교·자격·채용 줄은 홈·지면 꼬리·바닥글에서 걷음(소개 지면에만)
+2026-10-22T02:41:14Z	incheon-port-analysis	Claude	fa035bc4	공개 알림 초안 — 홈 첫 화면 최종(10/22 선장님 결정)에 맞춤 · 측심이 무엇·누구 · 지도는 「지금 숫자」 절 · 「숫자마다 CSV」 주장 걷음
+2026-10-22T02:55:22Z	incheon-port-analysis	Claude	e7640318	홈 24차 화면 판정 경미 반영 — 띠 그림 16:9·제 크기 촬영(이름표 읽힘 · 가장자리 잘린 이름표 숨김) · 설명 줄은 그림 아래 · 「얻는 것」 문구 · 넘김 멈춤 · 지면 꼬리 문의 메일이 주 단추 · 출처 꼬리 접기 · 노트 0 단계 숨김 · 최신 공표 숫자
+2026-10-22T03:06:04Z	incheon-port-analysis	Claude	bd81a028	홈 24차 사실 대조 반영 — 첫 화면 표에서 초크포인트(PortWatch 상업 허락 필요) 뺌·시험 · 띠 셋째 = 맥주 게임(환율 선이 원가로 읽혔다) · 「공공 데이터를 바탕으로」 · 지면 꼬리 메일만(LinkedIn 은 소개) · 축 작은 말·절 머리 사슬 서사 걷음 · 그림 2:1·지면 글 숨김 · 홈 og:type website · 제목 중복
+2026-10-22T03:18:25Z	incheon-port-analysis	Claude	bd097815	홈 25차 판정 반영 — 트리맵 띠 그림 통째로(본래 비율 · 지면 재배치) · 화주 정의를 미공개 배정 기준으로 낮춤 · 「공공 통계와 공개 지도」 · 연락 문장 「물동량·원가」 · 공유 카드 연락 줄 · 관문 몫 최고 달 표기 · 「해외 소싱」 · reviewed() 정확 맞춤 · 대장 used_by
+2026-10-22T03:30:12Z	incheon-port-analysis	Claude	7ce739c1	홈 26차 화면 판정 반영 — 띠 첫 그림 화물차·낮(「배송」 표제와 맞춤) · 「1·2·3시간 도달 범위」 · 띠 표지 「실제 지면 화면」(시뮬레이션 포함) · 「자동 넘김 멈춤」 · 1920 첫 화면 높이(아래 숫자 절이 걸리지 않게) · 좁은 화면 등시선 390 폭 촬영·자르는 자리 보정
+2026-10-22T03:32:11Z	incheon-port-analysis	Claude	515d4987	홈 한 문장 줄바꿈 — 「시뮬레이션 2개」 덩어리
+2026-10-22T03:37:46Z	incheon-port-analysis	Claude	6b42ee28	홈 27차 화면 판정 반영(소스) — 390 접힘선 여유 · 지금 마디 진하게 · 트리맵 2:1 재배치 · 「실무 도구 5개 · 시뮬레이션 2개」 한 덩어리 · 「시뮬레이션」 용어 통일 · 연락 문장 「메일로 숫자를 보내 주세요」 · 맥주 게임 그림 차트만 · 숫자 절 정의 한 줄
+2026-10-22T03:45:52Z	incheon-port-analysis	Claude	601a9fa7	홈 27차 사실 대조 반영 — 트리맵 설명 줄 「관세청이 인천으로 집계한 업체」(소재 단정 걷음) · 「주로 공공 통계와 공개 지도로」 · 최고 달 「이 지면 자료 22개월(기간)」 · 「최신 공표분으로 잰 숫자」 · 독자 줄 = 도구 지면 who · 바닥글 검수 표기 조건
+2026-10-22T03:51:32Z	incheon-port-analysis	Claude	74148751	홈 28차 화면 판정 반영(소스) — 띠 그림 560 폭 촬영(이름표 제 크기) · 맥주 게임 그린 것만 · 마디 누를 자리 32px · 「이런 분께」 머리 진하게 · 1920 첫 화면 높이 상한 860 · 「공공 통계와 공개 지도, 시뮬레이션으로」 · 연락 「메일로 알려 주세요」 · 지면 꼬리 「물동량·원가」 · 카드 연락 줄 폭
+2026-10-22T04:00:51Z	incheon-port-analysis	Claude	efb4bb8f	홈 28차 사실 대조 반영 — 숫자 절 CSV(home-now · 절의 숫자 전부 한 줄씩) · 바닥글·meta 「공공 통계와 공개 지도로」 · 등시선 설명 「계산한 도달 시간」
+2026-10-22T04:09:39Z	incheon-port-analysis	Claude	88c4bf98	홈 29차 화면 판정 반영 — 좁은 화면 띠 그림 셋 모두 390 폭 촬영(제 크기 글자) · 독자 표 링크 밑줄 · 숫자 절 머리 줄바꿈
+2026-10-22T04:19:41Z	incheon-port-analysis	Claude	dfd470ba	홈 29차 사실 대조 반영 — 좁은 화면에도 「22개월 중 가장 높은 달」 · 유통 짧은 줄 「수도권 화주」 · 트리맵 설명(rooms) 「관세청이 인천으로 집계한 업체」 · meta 「도구·시뮬레이션·노트」 · 숫자 절 CSV 수출·공항 몫 줄
+2026-10-22T04:28:41Z	incheon-port-analysis	Claude	bdfb8920	트리맵 지면·도구 목록 「인천 소재 기업」 → 「인천으로 집계된 업체」(배정 기준 미공개와 맞춤 · 30차 사실 대조 기존 경미)
+2026-10-22T04:29:48Z	incheon-port-analysis	Claude	1c875c1d	기록 — 홈 첫 화면 정체성 22~30차 채점표 · 작업기록 · STATUS
+2026-10-22T04:41:29Z	incheon-port-analysis	jisangj03-dev	83931b19	Merge pull request #84 — 홈 첫 화면 = 측심이 무엇·누구·얻는 것·왜 연락(10/22 선장님 최종 결정 · 30차 독립 판정 만점)
+2026-10-22T04:45:52Z	incheon-port-analysis	Claude	deed2ec4	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-launch
+2026-10-22T04:46:26Z	incheon-port-analysis	Claude	43422925	공개 알림 초안 — main(#84 홈 첫 화면 최종) 합침 · 독자·연락 문구를 홈과 맞춤(공공 통계와 공개 지도 · 물동량·원가 · 메일)
+2026-10-22T04:47:21Z	incheon-port-analysis	Claude	0724a22a	공개 알림 초안 — 「인천 소재 기업」 → 「관세청이 인천으로 집계한 업체」 · 「최신 공표분으로 잰 숫자」
+2026-10-22T06:53:06Z	incheon-port-analysis	Claude	089e5cd5	갱신 무인화 판정 기준 선커밋 — ①생성 ②대조 ③해석 ④실패 ⑤정기 점검 · 모의 3종 기대값 · 폐기 기준
+2026-10-22T07:08:59Z	incheon-port-analysis	Claude	5ecb2170	갱신 무인화 ①~⑤ — 핵심 숫자 한 곳(facts) · 초안 틀 생성 · 해석 문장 대장·문장확인 PR · 갱신 지연 표시·자동경보 · 주 1회 실물 점검 · 띠 그림 guard(사고 133)
+2026-10-22T07:12:00Z	incheon-port-analysis	github-actions[bot]	a5473a0d	실물 점검 결과 — live-check 워크플로
+2026-10-22T07:15:45Z	incheon-port-analysis	Claude	535af18c	live-check 링크 점검 고침 — User-Agent 한국어가 fetch 예외(153 건 「연결 실패」 오탐) · 경보는 main 실행만 · 브랜치 실행은 결과 커밋 · 작업기록
+2026-10-22T07:18:43Z	incheon-port-analysis	github-actions[bot]	a706c8d7	실물 점검 결과 — live-check 워크플로
+2026-10-22T07:31:43Z	incheon-port-analysis	Claude	f5232a7f	판정 반영 — 받기 실패를 숨기던 종료 코드(kr_apis · vessel 최근 달 삭제) · 공표 예정 10일 넘김 안전망 · 갱신 지연 문구를 원천 하나로 · 분류 낱말 · 대부분 70% · 초안 조사 · 짧은 값 검사 · 띠 그림 180분 숨김
+2026-10-22T07:33:29Z	incheon-port-analysis	Claude	822043c8	갱신 지연 문구 — 공표 예정 넘김은 「새 자료를 아직 못 받음(마지막 확인)」 · 끊김 이유와 날짜를 한 번만
+2026-10-22T07:34:10Z	incheon-port-analysis	Claude	d9e3a10b	Merge branch 'claude/busy-lovelace-e073jj-autorefresh' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-autorefresh
+2026-10-22T07:36:23Z	incheon-port-analysis	github-actions[bot]	c69ddb2b	선박 입출항 월 집계 2015-01~ — vessel 워크플로(해양수산부 · 월·항만·선종 합계)
+2026-10-22T07:37:58Z	incheon-port-analysis	Claude	58d75a4b	판정 반영 2 — 갱신 지연을 자료 이름 전체로 · 상태별 줄(갱신 지연 / 자동 받기 실패) · 날짜 줄바꿈 막음 · kr_apis 401 을 인증으로 · 초안 갈래 조사
+2026-10-22T07:38:39Z	incheon-port-analysis	Claude	29ffa877	Merge branch 'claude/busy-lovelace-e073jj-autorefresh' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-autorefresh
+2026-10-22T07:39:06Z	incheon-port-analysis	Claude	1f110291	자동 받기 실패 상자를 갱신 지연보다 약하게(회색) — 화면 3차 판정 경미
+2026-10-22T07:51:28Z	incheon-port-analysis	Claude	67470816	refresh 커밋 단계 — 예측 원장(data/forecast)을 add 목록에 · pull --autostash
+2026-10-22T07:52:00Z	incheon-port-analysis	github-actions[bot]	ede01417	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-22T07:57:42Z	incheon-port-analysis	Claude	f5bd0ebf	모의 판정 요약을 로그에도(tee) — main 대비 바뀐 핵심 숫자 · live 초안 · 지면 답 · 띠 그림 · 지연 상자 · 해석 문장 상태
+2026-10-22T07:57:51Z	incheon-port-analysis	Claude	d9d4b422	Merge branch 'claude/busy-lovelace-e073jj-autorefresh' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-autorefresh
+2026-10-22T07:57:57Z	incheon-port-analysis	github-actions[bot]	019b9170	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-22T07:58:25Z	incheon-port-analysis	Claude	4802724d	data-v3 도 live 초안 · 핵심 숫자 · 홍보 초안을 다시 만든다(날짜 폴더 0) — 브랜치 실행이 만든 content-queue/2026-10-22(내린 도구 초안 포함) 걷음
+2026-10-22T07:58:40Z	incheon-port-analysis	Claude	c748dd80	병합 — data-v3 브랜치 결과(날짜 폴더 초안은 걷은 쪽 유지)
+2026-10-22T08:13:02Z	incheon-port-analysis	github-actions[bot]	84049ba3	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-22T08:29:44Z	incheon-port-analysis	Claude	8952decd	문장 확인 PR 본문 — 바뀐 해석 문장마다 「지금 공개판 문장 → 새 문장」(모의 M3 #87 에서 목록이 비었다) · 모의 요약 외항선 지면 답 추출 고침
+2026-10-22T08:29:45Z	incheon-port-analysis	Claude	c816a763	Merge branch 'claude/busy-lovelace-e073jj-autorefresh' of https://github.com/jisangj03-dev/incheon-port-analysis into claude/busy-lovelace-e073jj-autorefresh
+2026-10-22T09:01:02Z	incheon-port-analysis	Claude	5d80e4f9	live-check ⑦ 홍보 초안 숫자 = 공개판(이름별 · 공개 지면 실물) · 사고 134(예측 원장 add 누락) · 작업기록(판정·모의 3종 결과)
+2026-10-22T09:22:31Z	incheon-port-analysis	github-actions[bot]	75883776	자동 갱신 2026-10-22 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-22T09:23:30Z	incheon-port-analysis	Claude	83dfd85b	채점표 31~33차 — 갱신 무인화 독립 판정(화면 33차 중대 0 · 사실 32차 중대 0)
+2026-10-22T09:35:42Z	incheon-port-analysis	jisangj03-dev	5ae485d1	Merge pull request #85 — 갱신 무인화(과제 3) · 띠 그림 승용차·낮 통일 · 독립 판정 화면 33차·사실 32차 중대 0 · 모의 3종 실행 증명
+2026-10-22T09:42:29Z	incheon-port-analysis	Claude	202d553d	main 합침(#85 갱신 무인화) — 공개 알림 초안은 틀 → live 판(content-queue/live/launch.md)으로 · 옛 손 초안(2026-10-20/launch.md) 걷음 · 대기열 li-12·th-01 문안 경로
+2026-10-22T10:04:16Z	incheon-port-analysis	jisangj03-dev	58f83ac7	Merge pull request #70 from jisangj03-dev/claude/busy-lovelace-e073jj-launch
+2026-10-22T10:19:11Z	incheon-port-analysis	Claude	6298f852	닫기 3건 — 경미 지적 5 · 대기열 채널별 게시 파일 · 실물 점검 ⑧(띠 그림 = 등시선 지면) main
+2026-10-22T10:19:43Z	incheon-port-analysis	Claude	ddc3dcfb	Merge remote-tracking branch 'origin/main' into claude/busy-lovelace-e073jj-closeout
+2026-10-22T10:19:55Z	incheon-port-analysis	Claude	971e9155	대기열 li-12·th-01 → 채널별 게시 파일(content-queue/live/li-12.md · th-01.md) — #70 머지분 위에서 FAIL 2 → 0
+2026-10-22T10:22:27Z	incheon-port-analysis	github-actions[bot]	18c787c4	실물 점검 결과 — live-check 워크플로
+2026-10-22T10:33:15Z	incheon-port-analysis	Claude	d4db8e07	독립 판정 4차 경미 반영 — 지연 상자 자료만 출처 줄 앞으로(전부 펼침 8줄 → 3줄) · 출발 이름표 순서 복원·고리 거리 24·대체 자리 · 도구 초안에 출발 시각
+2026-10-22T10:33:24Z	incheon-port-analysis	Claude	e61cdbdf	Merge remote-tracking branch 'origin/claude/busy-lovelace-e073jj-closeout' into claude/busy-lovelace-e073jj-closeout
+2026-10-22T10:33:40Z	incheon-port-analysis	Claude	c5543b08	배포 전 실물 점검 결과(봇 커밋)를 main 판으로 되돌림 — 옛 공개판 대상이라 어긋남 4는 기대값(⑧ 상태 파일 404 등) · 캡처는 main 에 두지 않는다
+2026-10-22T10:39:37Z	incheon-port-analysis	Claude	a10239f4	채점표 34~35차 · 작업기록 · STATUS — 닫기 3건(화면 35차 중대 0 · 사실 35차 중대 0)
+2026-10-22T11:00:01Z	incheon-port-analysis	jisangj03-dev	66a3f482	Merge pull request #89 — 닫기 3건 · 경미 5 · 대기열 FAIL 0 · 실물 점검 ⑧ · 독립 판정 화면 35차·사실 35차 중대 0
+2026-10-22T11:41:07Z	incheon-port-analysis	Claude	2f0e7a3f	사고 135 — 일시 오류(아직 지연 아님)가 신선도 시험을 빨갛게 해 배포를 막던 빈틈 · 지면 원천이 전부 받기 실패면 「원천 확인」 날짜 없음이 맞다
+2026-10-22T11:53:34Z	incheon-port-analysis	jisangj03-dev	40c88569	Merge pull request #91 — 사고 135 · 일시 오류가 신선도 시험을 빨갛게 해 배포를 막던 빈틈(시험만)
+2026-10-22T12:58:23Z	incheon-port-analysis	Claude	086cb1ff	10/22 마감 — 다음 세션 인계 한 장(docs/다음세션_인계_20261022.md) · li-12·th-01 게시됨(10/22 · 채널·계정 · 게시물 주소 미기록) · STATUS 착수점에 인계 링크
+2026-10-22T13:03:39Z	incheon-port-analysis	Claude	ee1a8ff2	th-01 게시물 주소 기록(10/22 채팅) — li-12 는 미기록 유지(다음 채팅이 넘긴다)
+2026-10-22T13:17:36Z	incheon-port-analysis	jisangj03-dev	226cf6de	Merge pull request #92 — 10/22 마감 · 다음 세션 인계 한 장 · li-12·th-01 게시됨(th-01 주소 기록)
+2026-10-22T13:31:27Z	incheon-port-analysis	Claude	443aaafa	부트 검사 초록 — #11·#12 판정이 선커밋 창 밖 달을 거른다(사고 136) · li-12 게시물 주소 기록 · 11/17 28일 재검토 표 틀
+2026-10-22T13:54:44Z	incheon-port-analysis	jisangj03-dev	06825453	Merge pull request #93 from jisangj03-dev/claude/quirky-dijkstra-85yjak
+2026-10-22T13:57:00Z	incheon-port-analysis	Claude	223dfabd	kosis.py — 첫 실행 진단: 분류 단계 3·2·1 대체 · 응답 모양 한 줄(값 없이) · 표 후보 번호
+2026-10-22T13:58:41Z	incheon-port-analysis	Claude	280b0ff1	kogl_check — KOSIS 이용조건: 첫 화면·OpenAPI 화면의 저작권·약관 고리를 따라가 조건 문장을 옮긴다(Actions · 키 없음)
+2026-10-22T13:59:47Z	incheon-port-analysis	github-actions[bot]	7cf5b19a	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-22T14:01:01Z	incheon-port-analysis	Claude	96604368	kogl_check — KOSIS 「통계정보 이용지침」 고리도 따라간다
+2026-10-22T14:02:10Z	incheon-port-analysis	github-actions[bot]	0b1f2c32	공공누리·이용허락범위 공식 화면 확인 결과 — kogl-check 워크플로
+2026-10-22T14:28:01Z	incheon-port-analysis	Claude	48d78f22	유통 축 = KOSIS 실측 — 수도권(서울·인천·경기) 대형소매점 판매액 + 전국 온라인쇼핑 거래액 · 출처 대장 kostat-kosis(이용지침·활용약관 원문)
+2026-10-22T14:29:41Z	incheon-port-analysis	Claude	89977fe8	사고 137 — KOSIS 키가 들어오자 첫 refresh 가 신선도 시험에서 빨강(받는 쪽만 있고 쓰는 지면이 없음)
+2026-10-22T14:37:19Z	incheon-port-analysis	Claude	9d22d114	유통 줄 판정 반영 — 출처 줄 「외 N」 셈(Trust: 「이용지침」을 이용 조건으로) · 대장 자료 이름 중복 걷음 · 「온라인쇼핑 거래액」 · 전년비 소수 한 자리 · 정의 문장(이 사이트가 계산한 것 · 이 표는 전국 합만 · 유통 달이 다를 수 있음) · 출처 단위에 조 원
+2026-10-22T14:40:54Z	incheon-port-analysis	Claude	79c93b74	home-now CSV — KOSIS 유통 줄이 실릴 때는 지면에서 내린 생활소비재 두 줄을 싣지 않는다(2차 사실 대조 경미)
+2026-10-22T14:41:56Z	incheon-port-analysis	Claude	ab60fc05	채점표 36~37차 — 홈 유통 축 KOSIS(화면 중대 0 · 사실 1차 중대 1 → 2차 중대 0)
+2026-10-22T15:37:30Z	incheon-port-analysis	github-actions[bot]	0f25814c	자동 갱신 2026-10-22 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-22T15:38:26Z	incheon-port-analysis	Claude	a2d3d301	관세환율 주간 파일은 main 판 유지 — 브랜치 refresh 가 포털 빈 응답으로 앞 12주를 잃은 판(146→134주 · 90% 문턱 통과)을 이 PR 로 main 에 넣지 않는다(마지막 주 2026-10-18 은 같다)
+2026-10-22T15:45:24Z	incheon-port-analysis	Claude	e8cbd54f	STATUS·인계·작업기록 — 유통 축 KOSIS 닫힘(#95 · 사고 137) · 관세환율 주간 파일 빈 주 덮어쓰기는 남은 것
+2026-10-22T16:08:51Z	incheon-port-analysis	jisangj03-dev	fdc6873a	Merge pull request #95 — 홈 유통 축 = KOSIS 실측 · 내일 06:17 main refresh 정지 예방(사고 137)
+2026-10-22T16:14:34Z	incheon-port-analysis	Claude	b45f98fc	실물 점검 ⑨ — 공개판 홈 유통 줄 = 파생 파일(KOSIS 값·달 · 없으면 종전 줄) · 갈리면 자동경보
+2026-10-22T16:19:03Z	incheon-port-analysis	github-actions[bot]	82f6135c	실물 점검 결과 — live-check 워크플로
+2026-10-22T16:19:46Z	incheon-port-analysis	Claude	a94d1bbb	Revert "실물 점검 결과 — live-check 워크플로"
+2026-10-22T16:20:04Z	incheon-port-analysis	Claude	217bab96	작업기록·STATUS — #95 머지·배포·실물 점검(⑨ 어긋남 0) · 내일 06:17 main refresh 경로
+2026-10-22T16:30:31Z	incheon-port-analysis	Claude	24c726c4	선커밋 — B8 뉴스레터 리드 장치(지면 끝 꼬리 한 줄 · /go/newsletter-tail) · B10 티스토리·Beehiiv 채널 기준(필명 물류로그 · 측심 링크 UTM · 게시·발송 = 선장님) — 구현 전
+2026-10-22T16:30:57Z	incheon-port-analysis	Claude	f373e699	① li-13 초안(홈 유통 축 KOSIS · 1차 콘텐츠) · 측심 링크 UTM 필수 검사(FAIL) · 필명 채널(티스토리·Beehiiv) 실명 검사 · facts retail.* · 사고 138
+2026-10-22T16:32:19Z	incheon-port-analysis	Claude	98286c1c	② B10 — 티스토리(tb-01)·Beehiiv(nl-01) 게시 초안: launch 틀의 블로그 절을 채널 기준으로 정리(필명 물류로그 · 실명 0 · 측심 링크 UTM) · 뉴스레터 창간호 절 · 대기열 두 행(선장님 손 = 로그인·발행·발송) · drafts.py 「제목:」 줄 → 게시 파일 title
+2026-10-22T16:34:19Z	incheon-port-analysis	Claude	276b6cd4	선커밋 — 채용·지원사업 레이더(제목 낱말이 아니라 원천 분류 칸으로만 고른다 · 기관 고정 목록 · 지원 분야=수출·수도권/전국 · 탐침은 Actions · 행 값 미저장 · 개인정보 0) — 데이터 보기 전
+2026-10-22T16:34:52Z	incheon-port-analysis	Claude	f3800aaa	③ 레이더 탐침 — 공공기관 채용정보·기업마당·K-Startup 원천을 Actions 에서 한 번씩 불러 응답 코드·건수·칸 이름만 남긴다(행 값 0 · 개인정보 0)
+2026-10-22T16:35:24Z	incheon-port-analysis	github-actions[bot]	f8b223f3	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-22T16:41:12Z	incheon-port-analysis	github-actions[bot]	adcebdba	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-22T16:43:10Z	incheon-port-analysis	Claude	6b188fa4	콘텐츠 큐 시험 — 틀 전체 판은 머리 posts: 가 적은 절을 댄다(채널 하나짜리 틀 kosis-retail 이 고정 세 절에 막힘) · 초안 사실 대조 경미 반영(맥주 게임 문장 = 시뮬레이션 쪽 말 · 블로그 제목 달 명시 · 「공개 원천만」 → 카카오 대조 밝힘 · AI 심사관·자동 갱신 구분 · AI 초안 표기)
+2026-10-22T16:43:43Z	incheon-port-analysis	Claude	6c4228ab	Revert "데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)"
+2026-10-22T16:44:31Z	incheon-port-analysis	Claude	a8c4feba	③ 탐침 v3 밖으로(tools-build/v3/** 를 고치면 data-v3 가 깨어나 등시선·입찰 파생을 브랜치에 커밋했다 — 그 봇 커밋은 되돌림 6c4228a) · 2회차: 명세 비동기 조각에서 요청 주소 · 없으면 알려진 후보([미확인])
+2026-10-22T16:44:47Z	incheon-port-analysis	Claude	71eae91c	사고 139 — v3 폴더에 둔 탐침이 data-v3 를 깨웠다(되돌림 · 탐침 이동)
+2026-10-22T16:46:10Z	incheon-port-analysis	Claude	d2211794	레이더 선커밋 바꿈 — 지원사업 원천 공공누리 제3유형(출처표시·변경금지): 원문 항목 그대로 + 출처 링크만 · 요약·재분류·점수화·계산 덧붙임 0 · 사실 대조가 글자 일치를 대조(다르면 중대) — A5(기준 16) · 탐침 1회차 뒤 · 행 값 미열람
+2026-10-22T16:48:04Z	incheon-port-analysis	github-actions[bot]	dd7422ba	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-22T16:48:50Z	incheon-port-analysis	Claude	47db632b	STATUS — 위임 ①~③ 현황 한 줄(레이더 활용신청 대기 · 탐침 2회차 403)
+2026-10-22T17:01:47Z	incheon-port-analysis	jisangj03-dev	47265d2d	Merge pull request #96 — 실물 점검 ⑨ · li-13 초안 · 측심 링크 UTM 필수 · B10 티스토리·Beehiiv 초안 · B8·B10·레이더 선커밋
+2026-10-22T17:02:51Z	incheon-port-analysis	Claude	1f07e5fd	B8 — 지면 끝 꼬리에 뉴스레터 한 줄(/go/newsletter-tail · UTM tail · 새 창 · 필명 물류로그 · PortWatch 지면 0) · 이동 지면 조사 「(으)로」 → 받침으로 고름 · 실물 점검 지면 목록에 이동 지면 · 채점표 38차(화면·사실 중대 0) · 위임문 10/23 · 작업기록·STATUS
+2026-10-22T17:11:06Z	incheon-port-analysis	github-actions[bot]	e1e9daa2	실물 점검 결과 — live-check 워크플로
+2026-10-22T17:24:12Z	incheon-port-analysis	Claude	da014366	되돌림 — 배포 전 실물 점검 봇 커밋(e1e9daa · 새 이동 지면이 아직 404 · 어긋남 1 은 배포 전이라 맞다) · 배포 뒤 다시 잰다
+2026-10-22T17:47:43Z	incheon-port-analysis	jisangj03-dev	898e6a10	Merge pull request #97 — B8 지면 끝 뉴스레터 한 줄 · 이동 지면 조사 · 위임문 10/23
+2026-10-23T00:22:20Z	incheon-port-analysis	github-actions[bot]	59b38dbb	자동 갱신 2026-10-23 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-23T02:27:07Z	incheon-port-analysis	Claude	c700f61d	레이더 탐침 3회차 준비 — 요청 주소 셋을 명세 화면 값으로(채팅 10/23 · 채용 /1051000/recruitment/list · 지원사업 /1421000/bizinfo/pblancBsnsService · K-Startup /B552735/kisedKstartupService01 공고·사업) · 데이터 번호 기준으로만 부른다 · 403 오류 본문 머리를 남겨 「미등록 키」와 「없는 주소」를 가른다
+2026-10-23T02:30:51Z	incheon-port-analysis	github-actions[bot]	46fb1f43	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T02:31:33Z	incheon-port-analysis	Claude	2646e750	기록 — 레이더 탐침 3회차(주소 넷 다 미등록 키 403 · 주소는 맞고 막힌 것은 활용신청뿐) · 11/17 표에 B8 꼬리 클릭·UTM 갈래 두 줄 · 작업기록 10/23 · STATUS 한 줄
+2026-10-23T02:42:51Z	incheon-port-analysis	Claude	6fefcfe7	대기열 — li-13 게시됨(10/23 11:30 KST · 선장님 · 채팅 전달 주소)
+2026-10-23T02:52:57Z	incheon-port-analysis	github-actions[bot]	b23027ff	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T02:53:46Z	incheon-port-analysis	Claude	c6faa0c5	레이더 탐침 — 포털 검색이 끊겨도 아는 주소는 부른다(4회차 b23027f: 검색 셋 다 시간 초과 → 호출 0) · 아는 주소면 비동기 조각 안 읽음 · 포털 불통이면 명세도 안 읽음(잡 한도 15분)
+2026-10-23T02:54:47Z	incheon-port-analysis	github-actions[bot]	4658917b	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T02:56:07Z	incheon-port-analysis	Claude	b5d9f711	레이더 탐침 6회차 — 키가 열렸다(5회차 4658917: 넷 다 200 · 채용 114,931 · 지원사업 1,457 · K-Startup 공고 30,417 · 사업 511) · 채용·K-Startup JSON 꼴을 못 읽어 칸 이름이 비었다 → 가장 긴 사전 목록을 행으로 · 100행 칸 합집합·채움 수 · 분류 꼴 칸만 값 분포(담당자·연락처 이름은 먼저 뺀다)
+2026-10-23T03:08:47Z	incheon-port-analysis	github-actions[bot]	0b1b9be3	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T03:09:17Z	incheon-port-analysis	Claude	1719bb75	레이더 탐침 7회차 — 6회차 넷 다 시간 초과(100행 · 40초) → 30행 · 90초 · 끊기면 한 번 더
+2026-10-23T03:09:52Z	incheon-port-analysis	github-actions[bot]	4b1fd2c8	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T03:11:31Z	incheon-port-analysis	Claude	a7816ff0	레이더 탐침 8회차 — 원천별 요청 변수(지원사업은 perPage·page·30행에서 HTTP_ERROR 04) · 서버 쪽 거르기 변형(채용 ongoingYn=Y · 지원사업 searchLclasId=04 수출 · K-Startup 모집 진행 Y)으로 전체 건수가 주는지 · XML 은 ElementTree(CDATA·HTML 칸) · 지역·분류 칸(supt_regin · supt_biz_clsfc · hashtags · …Lst)도 값 분포 · 아는 주소면 포털 검색 건너뜀
+2026-10-23T03:12:02Z	incheon-port-analysis	github-actions[bot]	26105946	채용·지원사업 레이더 탐침 — radar-probe 워크플로
+2026-10-23T03:13:14Z	incheon-port-analysis	Claude	3a39fa23	레이더 선커밋 §6 — 원천 판정(목록 보기 전): 채용 통과(instNm 고정 목록 · ongoingYn=Y 473건) · 지원사업 통과(수출 searchLclasId=04 187건 · 지역 = hashtags 낱값 서울·인천·경기·전국 글자 그대로 · 없으면 안 싣고 추정 안 함) · K-Startup 미달(분야 칸에 물류·수출 갈래 없음)
+2026-10-23T03:14:54Z	incheon-port-analysis	Claude	82d4574b	레이더 수집기 — tools-build/radar.py(선커밋 §6 그대로 · 채용 진행 중 전부 → 기관 열한 곳 글자 일치 · 지원사업 수출 전부 → hashtags 서울·인천·경기·전국 · 덜 오면 지난 파일 · 담당자·본문 칸 버림 · 자체 시험 9) · radar-probe 가 첫 스냅샷을 브랜치에 받는다
+2026-10-23T03:17:25Z	incheon-port-analysis	github-actions[bot]	4c333417	채용·지원사업 레이더 탐침·스냅샷 — radar-probe 워크플로
+2026-10-23T03:42:45Z	incheon-port-analysis	Claude	b774442f	레이더 지면 — /tools/radar.html(수출 지원사업 72 · 공공기관 채용 5 · 10/23 12:15 스냅샷 · 원문 글자 그대로 · 3건 문 · 마감 지남 흐리게 · 꼬리 끔) · refresh 매일 단계·신선도(recompute 1일) · 출처 대장 둘 · 도구 목록 한 줄·지금 답 · CSV · 시험(원문 대조·규칙·개인정보 칸 0·판단 말 0) · 홍보 틀 도구 수와 목록 맞춤 · 35차 경미(초크포인트 단추 간격 · 운임 「정점」 본문에)
+2026-10-23T03:43:32Z	incheon-port-analysis	Claude	608cc839	작업기록 — 10/23 낮 레이더 탐침 5~8회차 · 선커밋 §6 · 첫 스냅샷 · 지면 · 홍보 틀 · 35차 경미
+2026-10-23T03:44:23Z	incheon-port-analysis	github-actions[bot]	104f3ff0	채용·지원사업 레이더 탐침·스냅샷 — radar-probe 워크플로
+2026-10-23T03:45:29Z	incheon-port-analysis	Claude	4ca35f76	레이더 — 39차 화면 판정 경미 반영(출처 줄을 목록 아래로 · 제목 「항만·공항·무역」으로 이름표와 맞춤 · 지역 단추 겹침 설명 · 채용은 지역으로 안 거른다는 한 줄 · 가운뎃점 줄머리 막음)
+2026-10-23T03:52:43Z	incheon-port-analysis	Claude	ddeddf2b	레이더 — 39차 사실 대조 경미 반영(한계: 비수도권 소관 사업도 셋 다 · 규칙 접기에 §6 문장 · CSV 칸 이름 · 선커밋 §7 바꿈) · 채점표 39차(화면·사실 중대 0) · STATUS · 작업기록
+2026-10-23T04:12:21Z	incheon-port-analysis	jisangj03-dev	0781ff1a	Merge pull request #98 — 채용·지원사업 레이더 공개 · 탐침 3~8회차 · 선커밋 §6·§7 · 35차 경미 둘 · li-13 게시됨
+2026-10-23T04:12:42Z	incheon-port-analysis	Claude	1db07228	실물 점검 지면 목록에 /tools/radar.html(#98 배포 뒤 공개판을 잰다)
+2026-10-23T04:20:56Z	incheon-port-analysis	github-actions[bot]	757d6d29	실물 점검 결과 — live-check 워크플로
+2026-10-23T04:37:28Z	incheon-port-analysis	github-actions[bot]	2a1d7ac7	실물 점검 결과 — live-check 워크플로
+2026-10-23T04:38:17Z	incheon-port-analysis	Claude	70df1b3b	실물 점검 링크 전수 — 연결 실패는 5초 뒤 한 번 더(레이더 기업마당 원문 링크가 회차마다 다른 공고에서 끊김 · 같은 호스트 70건 200 · 다시 끊기면 그대로 깨짐)
+2026-10-23T04:49:09Z	incheon-port-analysis	Claude	50c29d63	위임문 10/24 · STATUS 착수점 가리킴
+2026-10-23T05:02:40Z	incheon-port-analysis	github-actions[bot]	1ae445a8	실물 점검 결과 — live-check 워크플로
+2026-10-23T05:03:14Z	incheon-port-analysis	Claude	63c594d2	기록 — #98 배포 뒤 실물 점검 3회(어긋남 3→2→1 · 남은 1 = incruit 원문 링크 연결 실패 [미확인]) · STATUS
+2026-10-23T05:13:05Z	incheon-port-analysis	jisangj03-dev	629320b7	Merge pull request #99 — 실물 점검 레이더 지면 · 연결 실패 재시도 · #98 배포 뒤 결과 · 위임문 10/24
+2026-10-23T05:37:18Z	incheon-port-analysis	Claude	5ea01b51	선커밋 — 경미 라운드 40차(초크포인트 운임 %·울산·KCCI 주 · 등시선 이천·김포 · 출처 꼬리 이용 조건 출처별 · tb-01/nl-01 레이더 줄 · li-08/09/10 보류 근거)
+2026-10-23T05:43:38Z	incheon-port-analysis	Claude	68c4c5d6	경미 40차 — 초크포인트 운임 % 를 화면 정수로 · 호르무즈 예시 끝점 울산 · 운임 KCCI 마지막 공표 주 따로 · 등시선 틀 끝 이름표 당김(좁은 화면 이천) · 출발 고리 ±20(김포) · 출처 꼬리 이용 조건 출처별 한 줄 · 유형 중복 걷음 · tb-01/nl-01 레이더 줄 · li-03/04/05/08/09/10 보류(링크 지면 내림)
+2026-10-23T05:45:14Z	incheon-port-analysis	Claude	e684078c	실물 점검 — 해외 러너에서만 끊기는 호스트(ygpa.incruit.com · 10/23 한국 접속 정상 채팅 확인)의 「연결 실패」는 「확인 불가」로 · 4xx·5xx 는 그대로 깨짐
+2026-10-23T05:49:21Z	incheon-port-analysis	Claude	e24b6b6b	채널 검사 — 측심 링크가 내린 지면(옮긴 주소)·빌드에 없는 지면이면 FAIL(사고 140 · 내린 지면도 200 이라 --net 이 못 잡았다) · PR 40차 전후 그림
+2026-10-23T05:55:46Z	incheon-port-analysis	github-actions[bot]	aae2c4b5	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-23T05:56:47Z	incheon-port-analysis	Claude	2c4f7d15	기록 — 채점표 40차(화면·사실 중대 0) · 작업기록 10/23 오후 · STATUS 착수점 · 위임문 10/25
+2026-10-23T05:57:04Z	incheon-port-analysis	Claude	81c71bb2	되돌림 — data-v3 봇 커밋 aae2c4b(취소 전에 끝난 잡이 등시선·약관 탐침 등 범위 밖 파생 5파일을 올렸다 · 사고 139 와 같은 처분 · 파생은 main refresh 가 만든다)
+2026-10-23T05:57:04Z	incheon-port-analysis	Claude	dab085c5	Merge remote-tracking branch 'origin/claude/zealous-clarke-2pj0fz' into claude/zealous-clarke-2pj0fz
+2026-10-23T05:57:28Z	incheon-port-analysis	Claude	c2666a80	작업기록 정정 — data-v3 봇 커밋은 0 이 아니었다(aae2c4b · 되돌림 81c71bb)
+2026-10-23T06:09:50Z	incheon-port-analysis	jisangj03-dev	75928b62	Merge pull request #100 — 경미 40차 · 레이더 문안 줄 · 대기열 보류 6 · 내린 지면 링크 검사 · 실물 점검 incruit 분류
+2026-10-23T06:27:13Z	incheon-port-analysis	github-actions[bot]	24bdbe3f	실물 점검 결과 — live-check 워크플로
+2026-10-23T06:32:38Z	incheon-port-analysis	Claude	a93af91d	기록 — #100 배포 뒤 실물 점검 어긋남 0(링크 108 깨짐 0 · incruit = 확인 불가(해외)) · STATUS · 위임문 10/25
+2026-10-23T06:42:35Z	incheon-port-analysis	jisangj03-dev	30d4d5a2	Merge pull request #101 — 기록: #100 배포 뒤 실물 점검 어긋남 0 · STATUS · 위임문 10/25
+2026-10-24T00:17:11Z	incheon-port-analysis	github-actions[bot]	954ddca7	자동 갱신 2026-10-24 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-25T21:14:51Z	incheon-port-analysis	Claude	21ef2711	항공화물 축: 판정 기준 확인 결과(Q2·Q3 PASS · Q1 환적 분리 대기) · iiac_cargo 환적 몫 산출 · 주간 기록
+2026-10-25T21:28:19Z	incheon-port-analysis	github-actions[bot]	0aea416f	데이터 v3 — data-v3 워크플로 결과(PortWatch · 세계은행 밀도 · OSM 등시선 · 공공데이터포털 탐색 · 약관 원문)
+2026-10-26T01:23:36Z	incheon-port-analysis	jisangj03-dev	7576d2ef	Merge pull request #103 from jisangj03-dev/claude/amazing-heisenberg-7gkbxn
+2026-10-26T01:48:11Z	incheon-port-analysis	Claude	e7f99605	refresh 빨강 원인 — 레이더 스냅샷 날짜가 지면에서만 숫자가 됐다(사고 141) · 날짜·건수 우연 통과 걷기
+2026-10-26T01:49:05Z	incheon-port-analysis	github-actions[bot]	63913334	채용·지원사업 레이더 탐침·스냅샷 — radar-probe 워크플로
+2026-10-26T02:46:41Z	incheon-port-analysis	github-actions[bot]	2c9fecd4	자동 갱신 2026-10-26 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-26T02:47:21Z	incheon-port-analysis	Claude	44f8d3d8	작업기록 — refresh 수동 실행 2회 결과(1회차 시험 초록·커밋 경합 · 2회차 초록)
+2026-10-27T01:09:14Z	incheon-port-analysis	github-actions[bot]	3e44a5b3	자동 갱신 2026-10-27 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-30T06:54:58Z	incheon-port-analysis	Claude	169eaee5	main 합침: 데이터 파일 충돌은 main(최신 자동 갱신분)으로 — 본부 정리 10/30
+2026-10-30T07:01:14Z	incheon-port-analysis	jisangj03-dev	09d3b43d	Merge pull request #104 from jisangj03-dev/claude/trusting-maxwell-idk554
+2026-10-30T07:05:42Z	incheon-port-analysis	Claude	61a992b1	radar.json region_n 다시 덧붙임 — main 합침이 옛 스냅샷(region_n 없음)을 들여와 레이더 빌드가 멈추던 것
+2026-10-30T07:46:33Z	incheon-port-analysis	github-actions[bot]	ba595539	자동 갱신 2026-10-30 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-10-30T07:47:26Z	incheon-port-analysis	Claude	e27446bd	main 합침(10/30 자동 갱신)
+2026-10-30T07:47:44Z	incheon-port-analysis	Claude	6937e649	기록 — 사고 142(고침 push 가 머지보다 늦어 main 배포 멈춤) · main refresh 초록·#102 닫힘
+2026-10-30T15:05:35Z	incheon-port-analysis	jisangj03-dev	1dd8d983	Merge pull request #105 from jisangj03-dev/claude/trusting-maxwell-idk554
+2026-10-30T17:53:24Z	incheon-port-analysis	jisangj03-dev	aab18511	npm audit 새 공지(사고 143) — overrides 로 고친 판 · 매일 audit-watch · 11/17 근거 중간 집계 · 12/9 연락 초안 대기열 ct-01~05 (#106)
+2026-10-31T01:48:02Z	incheon-port-analysis	github-actions[bot]	8849dd18	자동 갱신 2026-10-31 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-01T00:35:07Z	incheon-port-analysis	github-actions[bot]	985d959f	자동 갱신 2026-11-01 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-02T00:07:19Z	incheon-port-analysis	jisangj03-dev	dbbe4655	주간 루틴 2026-11-01 — 물동량 페이지에 2026-09 반영 · 4번 축 원천 재확인(막힘) · li-14 초안 (#108)
+2026-11-02T01:24:31Z	incheon-port-analysis	github-actions[bot]	1f8573b4	자동 갱신 2026-11-02 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-03T05:42:37Z	incheon-port-analysis	jisangj03-dev	6b6a39df	원천 정정 감지 → 정정 이력 → 증감 문구 재검토 (#109)
+2026-11-03T06:45:58Z	incheon-port-analysis	jisangj03-dev	c1a091d4	정정 이력 PR 경미 넷 — 수출 두 배 설명 · 예시 줄 억 원 · /data.html 갱신일 · Q9 세는 법 (#110)
+2026-11-03T07:16:01Z	incheon-port-analysis	jisangj03-dev	3c1ea6b9	시도별 지역 기준 — 원천 명세로 확인되는 것만 · 관세청 문의 초안 · /data.html 대장 링크 (#111)
+2026-11-04T02:03:37Z	incheon-port-analysis	github-actions[bot]	37d97f63	자동 갱신 2026-11-04 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-05T02:09:00Z	incheon-port-analysis	github-actions[bot]	25fb116c	자동 갱신 2026-11-05 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-06T02:21:42Z	incheon-port-analysis	github-actions[bot]	4a55b82e	자동 갱신 2026-11-06 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-07T01:34:44Z	incheon-port-analysis	github-actions[bot]	4a965d58	자동 갱신 2026-11-07 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-08T01:17:09Z	incheon-port-analysis	github-actions[bot]	d2625b9a	자동 갱신 2026-11-08 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-09T01:25:01Z	incheon-port-analysis	github-actions[bot]	65072bfb	자동 갱신 2026-11-09 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-11-10T04:11:32Z	incheon-port-analysis	github-actions[bot]	33065207	자동 갱신 2026-11-10 — 원천 공표분 반영(refresh 워크플로 · 시험 통과)
+2026-12-15T09:41:38Z	mok	조타	3129bb93	몫 — AI 기여 영수증 첫 판
+2026-12-15T10:26:21Z	mok	조타	6af5c298	판2: 영수증 디자인 다시 짓기, 검토 둘 반영
+2026-12-15T10:45:10Z	mok	조타	4428c64b	판3: A·B·C 이름 바로잡기, 경계 판정, 결과 링크, 40자 문구
+2026-12-15T10:48:04Z	mok	조타	a279fdd7	판3: 대표 그림 이름 바로잡기
+2026-12-15T11:22:08Z	mok	조타	70ed05aa	판4: 신춘문예 문구 정리, 사람 0단계 판정 일치, 링크 날짜 고정, 예시 이름 칸 비우기, A·B·C 결론 강조
+2026-12-15T11:34:14Z	mok	조타	18ae6734	판4s: 사람이 본문을 쓰고 AI가 보완만 했으면 출판 원칙 제2단계
+2026-12-15T11:44:47Z	mok	조타	39328233	판4s2: 판정 규칙 설명 문단·갈림 문장을 실제 규칙과 맞춤
+2026-12-15T11:52:38Z	mok	조타	b7053838	사람 몫에 대표 그림 선택(후보 3장 중 1장) 더함
+2026-12-15T18:13:59Z	receipts	jisangj03-dev	db61ac96	Receipts: citation existence, detail and claim checker that runs in the browser
+2026-12-15T18:23:08Z	receipts	jisangj03-dev	fbe2cd38	Progress label says loading (cached after first run); results clear the sticky header
+2026-12-15T19:45:59Z	receipts	jisangj03-dev	d2df6ae9	Claim checker: re-choose cut-offs on SciFact train, add 'May disagree'; independent SciFact eval; MLA/Vancouver citations; subtitle and Harvard parsing; Crossref fallback; docs
+2026-12-15T20:13:09Z	receipts	jisangj03-dev	d11d86d9	Do not treat a namesake, review or retraction as the cited paper
+2026-12-15T20:38:46Z	receipts	jisangj03-dev	b3ced270	Evals: count lookup failures separately, fix held-out title generator, add chatbot-written reference test
+2026-12-15T20:38:46Z	receipts	jisangj03-dev	dae4d9d9	Worker checks one claim at a time
+2026-12-15T20:44:03Z	receipts	jisangj03-dev	cfb00c13	Claim settings: choose evidence count and cut-offs on SciFact train with a fixed rule (eval/choose_cutoffs.mjs); full-precision saved scores
+2026-12-15T20:51:02Z	receipts	jisangj03-dev	90170dca	Compare the larger nli-deberta-v3-small on SciFact train (lower macro-F1, not used)
+2026-12-16T00:26:00Z	receipts	jisangj03-dev	3a7506f9	Fix the matcher taking an author's own article for a review; retry when OpenAlex is briefly busy; add a live example; commit the eval cache; reference eval numbers
+2026-12-16T00:57:27Z	receipts	jisangj03-dev	623ab67f	Read BibTeX and RIS reference lists; test the subtitle-author fix
+2026-12-16T01:01:30Z	lost-pet-relay	jisangj03-dev	5d63a54e	Lost Pet Relay and the Shelter Desk Kit
+2026-12-16T01:19:12Z	lost-pet-relay	jisangj03-dev	881a278b	Desk dates in en-US, relay assistant column wider
+2026-12-16T01:38:45Z	receipts	jisangj03-dev	a9eb42e1	Wrong or broken DOI: still check authors and year (namesake, no copy button, no claim check); show every passage the model read; amber 'says otherwise'; demo cache keeps only the abstracts it checks; record the chatbot model and prompt; report support recall
+2026-12-16T01:43:51Z	lost-pet-relay	jisangj03-dev	11888c9e	Check now without a key, request guard in code, recheck, outcomes and hold times
+2026-12-16T01:51:00Z	lost-pet-relay	jisangj03-dev	724d47ec	Fourth desk from the kit: Sonoma County shelter (adapter 26 lines + one config)
+2026-12-16T01:58:46Z	lost-pet-relay	jisangj03-dev	acf1e2e6	Retrieval check on Austin reclaimed animals, stop words in sorting
+2026-12-16T02:01:49Z	lost-pet-relay	jisangj03-dev	cb4ed0e1	README: two ways to ask, code guard, kit costs, eval, counts, licenses
+2026-12-16T02:03:33Z	lost-pet-relay	jisangj03-dev	2b537f8b	Drop unit numbers from areas
+2026-12-16T02:10:04Z	lost-pet-relay	jisangj03-dev	59abf2bd	Fix desk page search and get_record (lost in the round-2 rewrite), smoke checks the page; readable consent, license on desk summary
+2026-12-16T02:15:16Z	lost-pet-relay	jisangj03-dev	c85c4144	City-only desks say so: area label, action description, outcome note; desc line matches facts size
+2026-12-16T02:30:47Z	receipts	jisangj03-dev	9786c7b5	Support needs only on-topic passages to outweigh it (an off-topic sentence hid Vaswani's own abstract); famous-paper regression test in CI; re-score saved SciFact runs; claims eval fetches its abstracts; keep lookup answers for a week; fix stale numbers and wording
+2026-12-16T02:38:12Z	receipts	jisangj03-dev	5c7864d3	Show how many OpenAlex title searches are left when fewer than 50; reset the budget-used-up note on each check
+2026-12-16T02:38:23Z	lost-pet-relay	jisangj03-dev	b36c69b9	Round 3: Check now runs the guard first and names the feed host; outcomes after intake; DST hold; breed words weigh double; King County found+adoptable; honest city eval
+2026-12-16T02:39:50Z	receipts	jisangj03-dev	4d63546d	README: state the on-topic rule for Supported and May disagree
+2026-12-16T03:12:25Z	lost-pet-relay	jisangj03-dev	ff84a9f2	Round 4: guard refuses common address and chip forms (tested in smoke); Check now sorts by nearest place and sex instead of filtering by area; Austin strays+ACO only; first outcome after intake; recheck names first check and feed with no outcomes; clear dialog lists what goes; eval adds the Check now runs
+2026-12-16T03:15:27Z	receipts	jisangj03-dev	28200938	Background sentences ("Many researchers have suggested…") no longer back or contradict a claim; accept the print-issue year; two more chatbot lists (Sonnet, Opus); claims eval fetches abstracts by DOI and stops on errors; fix stale numbers and definitions
+2026-12-16T03:40:13Z	lost-pet-relay	jisangj03-dev	7b358800	Provenance and verification: data_source block in each desk manifest, agency_data link per record (shown only on the known feed host); Austin intake name and recorded birth date; eval adds a name run and how often a name is there within the hold; strict CSP with Trusted Types on the relay page
+2026-12-16T03:52:52Z	lost-pet-relay	jisangj03-dev	9d144cba	Hold Board: a plain page on its own origin that calls the Austin desk's bridge and lists animals still inside the stray hold; make-board.mjs builds it with a strict CSP; Austin records carry intake time; README counts and serve lines
+2026-12-16T03:53:41Z	receipts	jisangj03-dev	83e5a4c2	Summary in three groups (looks fine / read it yourself / problem); compare with a plain existence check (0/34 chimeras, 1/5 wrong DOIs); AI starts unticked on data-saver or slow connections; state Node vs browser score gap; fix famous-test counts (6/5) and 'our' wording; OpenAlex key steps
+2026-12-16T04:36:10Z	lost-pet-relay	jisangj03-dev	e59026e5	Check now fits the search into 140 characters word by word and shows what it left out; refuses with no saved report; whole-word matching; 311 found-animal reports kept; Austin stray cards say how many hours of the hold are left; Hold Board lists oldest holds first in Austin time; eval rerun
+2026-12-16T05:46:19Z	lost-pet-relay	jisangj03-dev	37e52ab6	Check now links a 311 sighting to an Austin intake on the same block within 72 hours; the relay checks the assistant's answer in code for record IDs no desk returned; get_report says the watch list is not a search and names the desk tools to call; local-model assistant runs logged
+2026-12-16T06:22:20Z	lost-pet-relay	jisangj03-dev	43b1b5c7	Same-block join keeps E/W direction; get_report hands the assistant each desk's request; open holds first; read times in the agency's zone; plain glosses in the consent dialog; King County photos; desk page hold-ends line; counts.mjs computes the 311 same-block figure; eval uses Austin's clock; run 8 logged
+2026-12-16T06:42:29Z	lost-pet-relay	jisangj03-dev	c97929d6	Answer check reads the desks' bridge results, not the desk agents' words, and catches four-digit Austin IDs; both paths guard and send the same one-line request; guard catches "1200 E 7th"; results keep the desk's order with open holds named above; officer pickups say "if this was a loose pet"; wording fixes
+2026-12-16T06:53:09Z	lost-pet-relay	jisangj03-dev	3a2fa60f	Log run 9: qwen3 4B makes real desk calls; guard and the runtime's 90-second deadline stop them
+2026-12-17T08:48:51Z	lost-pet-relay	jisangj03-dev	a5a00a17	Deploy the six sites to Cloudflare Workers, each on its own origin
+2026-12-17T09:09:25Z	lost-pet-relay	jisangj03-dev	adc5cfa7	Log the first assistant runs on hosted free models (OpenRouter)
+2026-12-17T09:24:05Z	lost-pet-relay	jisangj03-dev	51cfe3f0	Connect with OpenRouter defaults to nemotron, falls back to gemma on 429; log runs 11-12
+2026-12-17T09:31:59Z	lost-pet-relay	jisangj03-dev	413d9873	Record run 12's one unsupported claim (311 sex); relay page notes the hosted-model result
+2026-12-17T09:59:43Z	receipts	jisangj03-dev	bfac5799	Summary: numbers-match claims get their own line, and references missing only from Crossref (OpenAlex unreachable) move to Read it yourself; show the most on-topic disagreeing passage next to the strongest; state how often dev was watched; external, not independent; famous-test breakdown; first-run time range
+2026-12-17T10:05:11Z	lost-pet-relay	jisangj03-dev	d29ea2fd	Log run 13 (both Austin desks, no slip found against the feeds); README counts six runtime changes
+2026-12-17T10:15:33Z	lost-pet-relay	jisangj03-dev	89bdc456	Relay: say two of the three checked answers had one slip (run 13 had none)
+2026-12-17T10:27:03Z	lost-pet-relay	jisangj03-dev	55e62bd2	Sonoma: the feed has a ZIP only for where the animal went, none for where it was found
+2026-12-17T10:28:13Z	receipts	jisangj03-dev	2c077842	README: say which passages carry scores; count the 9 Sonnet/Opus entries without a DOI
+2026-12-17T10:42:44Z	lost-pet-relay	jisangj03-dev	7309ef0d	Sonoma: describe the feed's city as the one responsible for each intake
+2026-12-17T10:45:33Z	lost-pet-relay	jisangj03-dev	228e4009	README: list where the relay needed the Sonoma region without a count
+2026-12-20T09:45:01Z	passalong	jisangj03-dev	5c0c326c	PassAlong: offline practice quizzes with SMS result codes
+2026-12-20T10:03:49Z	rightreason	jisangj03-dev	e579d26f	RightReason: three-tier forces and motion diagnostic
+2026-12-20T10:12:21Z	passalong	jisangj03-dev	1192c693	Shared-phone reset, answer revealed after a second miss, duplicate-nickname warning, stronger borders; Lighthouse reports in docs/
+2026-12-20T10:17:04Z	passalong	jisangj03-dev	ce957536	Hidden buttons stay hidden (button display rule overrode the hidden attribute); README matches the new behaviour
+2026-12-20T10:22:29Z	passalong	jisangj03-dev	1e730b55	Lighthouse reports re-run on the current deploy
+2026-12-20T10:34:50Z	passalong	jisangj03-dev	7cb45c24	Teacher hint matches the reveal rule, code stays on one line with larger text, nickname hint; README limits
+2026-12-20T10:38:42Z	passalong	jisangj03-dev	c408fe6b	Read my code aloud button; read-aloud switches between questions
+2026-12-20T10:41:08Z	rightreason	jisangj03-dev	754b62f3	Shuffle options per student, lock answers, rewrite correct reasons, add test-wise and duplicate checks
+2026-12-20T10:44:45Z	passalong	jisangj03-dev	86b2222c	README: file size and build check wording match the code; Lighthouse reports re-run on the current deploy
+2026-12-20T10:53:46Z	rightreason	jisangj03-dev	202053f2	Let students write their own reason; CSV export for teachers
+2026-12-20T10:54:26Z	rightreason	jisangj03-dev	b3a0fc41	README: own-words reasons and CSV export
+2026-12-20T11:01:07Z	passalong	jisangj03-dev	789c68e8	README: say no libraries, bundler or compiler instead of no build tools
+2026-12-20T11:02:51Z	rightreason	jisangj03-dev	af45b776	Own-words text box spans the option width
+2026-12-20T11:17:51Z	rightreason	jisangj03-dev	29038ba8	Own-words group out of the score, length-rank balance, second-question check
+2026-12-20T11:38:35Z	rightreason	jisangj03-dev	e7c5441d	Drop the unmeasured time estimate from the start screen
+2026-12-20T11:39:18Z	gil-concierge	jisangj03-dev	e4987786	Gil: Sentry-traced travel concierge on Workers AI
+2026-12-20T11:51:20Z	rightreason	jisangj03-dev	61b5e6cd	Drop the unmeasured time estimate from the home page
+2026-12-20T12:08:00Z	gil-concierge	jisangj03-dev	bea9e7b7	docs: replace screenshots with the traces the post now uses
+2026-12-20T12:46:25Z	gil-concierge	jisangj03-dev	06159dec	eval: repeat script, raw results of every run, three more screenshots
+2026-12-20T15:09:14Z	ai-exposure-checkup	jisangj03-dev	1c84ad2c	서버: GenRank API로 진단서 한 장 만들기 (캐시·호출 한도 보호·가짜 응답 시험)
+2026-12-20T15:15:03Z	ai-exposure-checkup	jisangj03-dev	bf54d236	화면: 업체 찾기와 진단서 한 장 (할 일·AI별 성적·놓친 질문·빈 출처, 인쇄·오류 안내)
+2026-12-20T15:17:40Z	ai-exposure-checkup	jisangj03-dev	336511c4	README: 쓰는 사람·상황, 데이터 쓰는 법, 실행·배포 방법 / 진단서에 분야 순위 출처 링크, GenRank 503도 초읽기 뒤 재시도, 버튼 높이 44px
+2026-12-20T16:19:47Z	ai-exposure-checkup	jisangj03-dev	e5e5cf91	진단서 화면: AI 이름을 실제 측정 이름에 맞춤, 모바일 답 개수 줄바꿈 막음
+2026-12-20T16:44:28Z	ai-exposure-checkup	jisangj03-dev	278b7eb6	2차 판: 사실대로 고친 문구, 업종 전환, 순위 추이, 지역 순위, 순위 밖 업체 안내
+2026-12-20T16:49:27Z	ai-exposure-checkup	jisangj03-dev	15a94f2f	처음 고르는 업종에서 맨 위 업종 제외(AI별 성적이 비어 옴)
+2026-12-20T17:09:25Z	ai-exposure-checkup	jisangj03-dev	b6997837	화면·README: 늦은 응답 거르기, 빈 칸 안내, 문구를 실제 계산에 맞춤
+2026-12-20T17:09:25Z	ai-exposure-checkup	jisangj03-dev	0ffe387f	진단서 계산: 답 글 이름 세기, 업종 고르기, 자기 사이트 빼기, 캐시 v3
+2026-12-20T17:10:41Z	ai-exposure-checkup	jisangj03-dev	313d0195	검색: 이름에 검색어가 든 곳을 이름만 비슷한 곳보다 위로, 캐시 v4
+2026-12-20T17:12:28Z	ai-exposure-checkup	jisangj03-dev	c6f7c808	놓친 질문: 우리 제품·지점 이름은 우리로 세고, 답 글에 이름이 나온 질문은 뒤로·안내
+2026-12-20T17:15:10Z	ai-exposure-checkup	jisangj03-dev	846731b2	업종 고르기: 가장 많은 곳의 3분의 1 이상이면 더 좁은 업종(미용실 등)
+2026-12-20T17:37:04Z	ai-exposure-checkup	jisangj03-dev	1826f47c	4차: 놓친 질문은 답 글에도 이름 없는 것만, 인용은 찾은 이름 위치, 대신 나온 업체는 업종 순위 행만, 문구 정리
+2026-12-20T17:41:06Z	ai-exposure-checkup	jisangj03-dev	e8c8fcc4	4차: '대신 나온 업체'를 '대신 나온 이름'으로 (GenRank 업종 순위에 플랫폼 이름도 있음)
+2026-12-20T18:08:01Z	ai-exposure-checkup	jisangj03-dev	ce5747b4	경쟁자 세기에서 우리 지점·업체 아닌 이름·제품 행 빼기, 검색 AI 한국어 이름, 홈페이지 주소 검색
+2026-12-20T18:09:58Z	ai-exposure-checkup	jisangj03-dev	a362b6d5	검색 AI 팁은 답 두 개 이상이 인용한 곳만, 캐시 판 v6
+2026-12-20T18:11:10Z	ai-exposure-checkup	jisangj03-dev	753029f3	주소로 찾았는데 홈페이지가 같은 곳이 없으면 이름으로 찾은 결과라고 알리기, 캐시 판 v7
+2026-12-20T18:15:51Z	ai-exposure-checkup	jisangj03-dev	025d80e8	사이트 주소 뒤 조사를 끝 도메인 소리로 고름(kurly.com을, unpa.me를)
+2026-12-20T18:32:57Z	ai-exposure-checkup	jisangj03-dev	151c45d9	6차: 제품·지점 이름을 첫 낱말 브랜드로 묶기, 쇼핑·공공 출처 제외, 문구 바로잡기
+2026-12-20T18:34:39Z	ai-exposure-checkup	jisangj03-dev	aa25512e	6차: 영문 브랜드는 자르지 않고, 경쟁 브랜드 사이트·해외 쪽을 빈 출처에서 뺌
+2026-12-20T18:34:58Z	ai-exposure-checkup	jisangj03-dev	ffef14bc	캐시 판 v10
+2026-12-20T19:13:46Z	ai-exposure-checkup	jisangj03-dev	0df07b02	할 일 근거 다듬기: 주제·지역 거르기, 커뮤니티 문구, 답 글 기준 세기
+2026-12-20T19:33:09Z	ai-exposure-checkup	jisangj03-dev	18467389	7차 심사 사실 지적 반영: 설명·주석·화면 문구를 실제 동작에 맞춤
+2026-12-20T19:41:33Z	ai-exposure-checkup	jisangj03-dev	33713120	사실 검수 1회 지적 반영: 대신 나온 이름 세는 법·지점 포함 범위·주소 검색 정렬·안내 문구 인용을 실제와 맞춤, 캐시 판 v12
+2026-12-20T19:50:21Z	ai-exposure-checkup	jisangj03-dev	70c97e2a	사실 검수 2회 지적 반영: README의 되묻기 답 세기·네이버 지도 예외·호환 캡슐·검색 결과 문구 인용을 실제와 맞춤
+2026-12-20T19:58:51Z	ai-exposure-checkup	jisangj03-dev	492250f8	사실 검수 3회 지적 반영: README의 첫 업종 고르는 법·AI 팁 거르기·빈 출처 거르기를 코드와 맞춤
+2026-12-20T20:04:54Z	ai-exposure-checkup	jisangj03-dev	0e5034d8	사실 검수 4회 지적 반영: README의 화면 문구 인용을 실제 화면 글자 그대로 맞춤
+2026-12-22T08:24:40Z	iris-1099-csv-columns	jisangj03-dev	71cc43b8	IRIS TY2025 CSV header rows for 1099-NEC and 1099-MISC
+2026-12-22T17:23:18Z	iris-1099-csv-columns	jisangj03-dev	580e817b	Note the IRS advice on exact header matching
+2026-12-22T17:34:11Z	alibi	jota_kit	eb954e6f	Alibi: send a video call a pulse you pick, and read the far end with SmartSpectra
+2026-12-22T17:34:39Z	alibi	jota_kit	0a8f6e59	Add a page for the demo video
+2026-12-22T17:42:21Z	alibi	jota_kit	d16ff0a0	Add a short clip and a play thumbnail for the write-up
+2026-12-22T18:18:54Z	alibi	jota_kit	178d24c1	Add a browser replay of the recorded run
+2026-12-22T19:20:15Z	alibi	jota_kit	a110b461	New run: hold at 72 while the pulse climbs to 95; hide low-confidence readings; start covered
+2026-12-22T19:22:49Z	alibi	jota_kit	5f66e5a0	Say where the demo video is sped up or skipped
+2026-12-22T19:53:07Z	alibi	jota_kit	c335f069	Add a four minute self-check, a button that speeds up the test heart, and opt-in number logs
+2026-12-24T05:08:31Z	sumbisori	jisangj03-dev	2841196a	SUMBISORI: the breath you keep
+2026-12-25T05:36:38Z	cloudbreak	jisangj03-dev	a9cd9fa5	Cloudbreak: a one-second memory game for the event floor
+2026-12-25T11:28:06Z	cloudbreak	jisangj03-dev	754dc2db	Refine rules, event and start screen; correct facts in the docs
+2026-12-28T06:47:27Z	alibi	jota_kit	47adebb0	Shorter seated check, keep frame rate up, say what the real-face runs did and did not show
+2026-12-28T06:52:34Z	alibi	jota_kit	4e6be166	README: correct the VP8 timings and range
+2026-12-28T06:56:43Z	alibi	jota_kit	4dd1bb19	README: say where the two gaps are
+2026-12-28T07:00:44Z	alibi	jota_kit	dd7b16d4	README: the test is easier than a real heart, and why
+2026-12-28T07:05:55Z	alibi	jota_kit	2661cfc3	Correct the replay's erase caption, note what older logs lack and what stays uncovered
+2026-12-28T07:09:07Z	alibi	jota_kit	57708c0e	Say how often the readers restarted, and that VP8 once gave half the pulse
+2026-12-28T07:12:00Z	alibi	jota_kit	7cfdbaa3	Correct the restart counts for each gap
+2026-12-28T07:17:31Z	alibi	jota_kit	f115bced	Say exactly what the real-face runs did and didn't read
+2026-12-28T18:10:54Z	iris-1099-csv-columns	jisangj03-dev	0899ac0b	Add a script that lists the payees in a FIRE file
+2026-12-28T18:13:01Z	iris-1099-csv-columns	jisangj03-dev	898b6a75	Add a guide to reading FIRE files; handle foreign addresses and corrections
+2026-12-30T04:31:36Z	iris-1099-csv-columns	jisangj03-dev	85a2f7ec	Link the Chrome extension
+2026-12-30T05:27:41Z	efw2-2026-w2-field-positions	jisangj03-dev	b8de8868	EFW2 2026 amount positions for W-2 boxes
+2026-12-30T06:20:41Z	iris-1099-csv-columns	jisangj03-dev	89d1b3cf	Link the CSV upload error checker and the Chrome extension
+2026-12-30T08:25:27Z	iris-1099-csv-columns	jisangj03-dev	f7c1c407	Add states that take the IRIS CSV
+2026-12-30T10:26:56Z	iris-1099-csv-columns	jisangj03-dev	2459ab45	Add QuickBooks Online two-report note
+2026-12-30T11:11:56Z	iris-1099-csv-columns	jisangj03-dev	06ccd73b	Link CSV pages for other information returns
+2026-12-30T11:37:19Z	iris-1099-csv-columns	jisangj03-dev	6a7b2792	Add column lists for 21 more IRIS CSV templates
